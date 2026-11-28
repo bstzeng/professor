@@ -39564,6 +39564,766 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "pagers-mobile",
+      category: "tech",
+      title: "呼叫器與大哥大：從嗶嗶聲到手機的年代",
+      description:
+        "找人的難題、單向廣播與位址碼、呼叫器的起源與台灣的 BB Call；公用電話與電話卡、530 與 0748 的數字暗語、傳呼小姐與排隊理論、呼叫器與各行各業；1973 年第一通手機電話、DynaTAC 磚頭機、蜂巢網路、1989 年台灣大哥大與黑金剛、盜拷與竊聽；GSM 與 SIM 卡、1997 年電信自由化、簡訊與 160 字、Nokia 的興衰；PHS、二哥大、2G 與 3G 關閉、醫院裡至今仍在用的呼叫器、推播通知的演化。附數字暗語、傳呼台話務、蜂巢網路與簡訊字數四個互動練習。",
+      icon: "📟",
+      url: "topics/pagers-mobile/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、規格與名詞",
+          icon: "📋",
+          url: "topics/pagers-mobile/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/pagers-mobile/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜行動通訊前夜",
+          courses: [
+            { title: "找人的難題", url: "topics/pagers-mobile/lesson-01.html" },
+            { title: "無線電呼叫的原理", url: "topics/pagers-mobile/lesson-02.html" },
+            { title: "呼叫器的起源", url: "topics/pagers-mobile/lesson-03.html" },
+            { title: "台灣的 BB Call", url: "topics/pagers-mobile/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜呼叫器文化",
+          courses: [
+            { title: "收到 call 之後", url: "topics/pagers-mobile/lesson-05.html" },
+            { title: "數字暗語", url: "topics/pagers-mobile/lesson-06.html" },
+            { title: "中文呼叫器與傳呼小姐", url: "topics/pagers-mobile/lesson-07.html" },
+            { title: "呼叫器與各行各業", url: "topics/pagers-mobile/lesson-08.html" },
+            { title: "單向的優點", url: "topics/pagers-mobile/lesson-09.html" },
+          ],
+        },
+        {
+          title: "模組 C｜大哥大",
+          courses: [
+            { title: "第一通手機電話", url: "topics/pagers-mobile/lesson-10.html" },
+            { title: "磚頭手機", url: "topics/pagers-mobile/lesson-11.html" },
+            { title: "蜂巢網路", url: "topics/pagers-mobile/lesson-12.html" },
+            { title: "台灣的大哥大", url: "topics/pagers-mobile/lesson-13.html" },
+            { title: "盜拷與竊聽", url: "topics/pagers-mobile/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 D｜數位化",
+          courses: [
+            { title: "GSM 與 SIM 卡", url: "topics/pagers-mobile/lesson-15.html" },
+            { title: "電信自由化", url: "topics/pagers-mobile/lesson-16.html" },
+            { title: "簡訊的誕生", url: "topics/pagers-mobile/lesson-17.html" },
+            { title: "Nokia 的時代", url: "topics/pagers-mobile/lesson-18.html" },
+            { title: "呼叫器的退場", url: "topics/pagers-mobile/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 E｜之後的故事",
+          courses: [
+            { title: "PHS 與小靈通", url: "topics/pagers-mobile/lesson-20.html" },
+            { title: "二哥大", url: "topics/pagers-mobile/lesson-21.html" },
+            { title: "2G 與 3G 的關閉", url: "topics/pagers-mobile/lesson-22.html" },
+            { title: "呼叫器還活著的地方", url: "topics/pagers-mobile/lesson-23.html" },
+            { title: "懷舊與記憶", url: "topics/pagers-mobile/lesson-24.html" },
+            { title: "從呼叫器到即時通訊", url: "topics/pagers-mobile/lesson-25.html" },
+            { title: "總結", url: "topics/pagers-mobile/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "film-photography",
+      category: "tech",
+      title: "底片與暗房：銀鹽攝影的一百五十年",
+      description:
+        "暗箱與尼埃普斯的第一張照片、達蓋爾銀版法、塔爾博特的負片與潛影、濕版與乾版、鹵化銀的化學；柯達的「你按快門」、布朗尼與快照、135 與 120、ISO 與顆粒、特性曲線與寬容度；三層乳劑與減法混色、正片與柯達克羅姆、顯影停影定影、放大機與區域系統、沖印店與即可拍；拍立得、電影膠卷、X 光底片、膠卷回收的間諜衛星；柯達發明數位相機、柯達破產與富士轉型、手機攝影、底片復興與照片保存。附 ISO 與顆粒、特性曲線、減法混色與顯影溫度四個互動練習。",
+      icon: "🎞️",
+      url: "topics/film-photography/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、格式與藥液",
+          icon: "📋",
+          url: "topics/film-photography/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/film-photography/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜銀鹽的誕生",
+          courses: [
+            { title: "暗箱與第一張照片", url: "topics/film-photography/lesson-01.html" },
+            { title: "達蓋爾銀版法", url: "topics/film-photography/lesson-02.html" },
+            { title: "塔爾博特與負片", url: "topics/film-photography/lesson-03.html" },
+            { title: "濕版與乾版", url: "topics/film-photography/lesson-04.html" },
+            { title: "鹵化銀的化學", url: "topics/film-photography/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜柯達的時代",
+          courses: [
+            { title: "你按快門，其餘交給我們", url: "topics/film-photography/lesson-06.html" },
+            { title: "布朗尼與大眾攝影", url: "topics/film-photography/lesson-07.html" },
+            { title: "135 與 120", url: "topics/film-photography/lesson-08.html" },
+            { title: "ISO 與顆粒", url: "topics/film-photography/lesson-09.html" },
+            { title: "曝光寬容度", url: "topics/film-photography/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜色彩與暗房",
+          courses: [
+            { title: "彩色底片", url: "topics/film-photography/lesson-11.html" },
+            { title: "正片與幻燈片", url: "topics/film-photography/lesson-12.html" },
+            { title: "黑白暗房", url: "topics/film-photography/lesson-13.html" },
+            { title: "放大機與相紙", url: "topics/film-photography/lesson-14.html" },
+            { title: "沖印店與一小時快洗", url: "topics/film-photography/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜特殊用途",
+          courses: [
+            { title: "拍立得", url: "topics/film-photography/lesson-16.html" },
+            { title: "電影膠卷", url: "topics/film-photography/lesson-17.html" },
+            { title: "X 光底片", url: "topics/film-photography/lesson-18.html" },
+            { title: "從太空拍下的膠卷", url: "topics/film-photography/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 E｜數位取代",
+          courses: [
+            { title: "柯達發明了數位相機", url: "topics/film-photography/lesson-20.html" },
+            { title: "柯達與富士", url: "topics/film-photography/lesson-21.html" },
+            { title: "手機攝影與沖印店的消失", url: "topics/film-photography/lesson-22.html" },
+            { title: "底片的復興", url: "topics/film-photography/lesson-23.html" },
+            { title: "照片的保存", url: "topics/film-photography/lesson-24.html" },
+            { title: "暗房留下的東西", url: "topics/film-photography/lesson-25.html" },
+            { title: "總結", url: "topics/film-photography/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "cassette-walkman",
+      category: "tech",
+      title: "卡帶與隨身聽：口袋裡的音樂革命",
+      description:
+        "留聲機與唱片、鋼絲錄音、德國磁帶與交流偏壓、磁頭與帶速；飛利浦卡帶與免費授權、A 面與 B 面、嘶聲與杜比降噪、一般帶鉻帶金屬帶、雙卡翻錄與世代損失；Walkman 的誕生、Walkman 效應與聽力保護、自製合輯、鉛筆捲帶與吃帶、8 軌帶與汽車音響；校園民歌與台灣唱片業、盜版卡帶與著作權法、語言學習錄音帶、卡帶與政治、家庭錄音爭議；CD、MD、MP3 與串流、最後的卡帶工廠、卡帶復興、資料中心的 LTO 磁帶。附帶速、杜比、翻錄世代與合輯規劃四個互動練習。",
+      icon: "📼",
+      url: "topics/cassette-walkman/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、規格與磁帶類型",
+          icon: "📋",
+          url: "topics/cassette-walkman/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/cassette-walkman/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜錄音的起源",
+          courses: [
+            { title: "留聲機", url: "topics/cassette-walkman/lesson-01.html" },
+            { title: "鋼絲錄音", url: "topics/cassette-walkman/lesson-02.html" },
+            { title: "德國的磁帶錄音機", url: "topics/cassette-walkman/lesson-03.html" },
+            { title: "磁帶錄音的原理", url: "topics/cassette-walkman/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜卡帶",
+          courses: [
+            { title: "飛利浦的小盒子", url: "topics/cassette-walkman/lesson-05.html" },
+            { title: "卡帶的規格", url: "topics/cassette-walkman/lesson-06.html" },
+            { title: "嘶聲與杜比", url: "topics/cassette-walkman/lesson-07.html" },
+            { title: "一般帶、鉻帶與金屬帶", url: "topics/cassette-walkman/lesson-08.html" },
+            { title: "雙卡與翻錄", url: "topics/cassette-walkman/lesson-09.html" },
+          ],
+        },
+        {
+          title: "模組 C｜隨身聽",
+          courses: [
+            { title: "Walkman 的誕生", url: "topics/cassette-walkman/lesson-10.html" },
+            { title: "耳機與私人空間", url: "topics/cassette-walkman/lesson-11.html" },
+            { title: "合輯", url: "topics/cassette-walkman/lesson-12.html" },
+            { title: "鉛筆與捲帶", url: "topics/cassette-walkman/lesson-13.html" },
+            { title: "汽車音響與 8 軌帶", url: "topics/cassette-walkman/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 D｜社會與台灣",
+          courses: [
+            { title: "校園民歌與唱片業", url: "topics/cassette-walkman/lesson-15.html" },
+            { title: "盜版卡帶", url: "topics/cassette-walkman/lesson-16.html" },
+            { title: "語言學習錄音帶", url: "topics/cassette-walkman/lesson-17.html" },
+            { title: "錄音帶與政治", url: "topics/cassette-walkman/lesson-18.html" },
+            { title: "家庭錄音正在殺死音樂", url: "topics/cassette-walkman/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 E｜退場與重生",
+          courses: [
+            { title: "CD 的挑戰", url: "topics/cassette-walkman/lesson-20.html" },
+            { title: "MD 迷你光碟", url: "topics/cassette-walkman/lesson-21.html" },
+            { title: "MP3 與 iPod", url: "topics/cassette-walkman/lesson-22.html" },
+            { title: "最後的卡帶工廠", url: "topics/cassette-walkman/lesson-23.html" },
+            { title: "卡帶復興", url: "topics/cassette-walkman/lesson-24.html" },
+            { title: "磁帶還沒有死", url: "topics/cassette-walkman/lesson-25.html" },
+            { title: "總結", url: "topics/cassette-walkman/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "vhs-video",
+      category: "tech",
+      title: "錄影帶與格式戰爭：從 VHS 到串流",
+      description:
+        "直播時代的電視、Ampex 四磁頭錄影機、螺旋掃描、U-matic 與失敗的先驅；Betamax 對 VHS、錄影時間之爭、網路效應與贏者全拿、Betamax 案與時間平移；首次銷售原則與錄影帶出租、百視達與拆帳、封面與分級、發行窗口、請倒帶與閃爍的 12:00；台灣的錄影帶店與第四台、盜版與著作權、MTV 包廂、V8 與婚禮錄影；雷射影碟、VCD、DVD、郵寄 DVD 的 Netflix、百視達的倒閉與最後一家店、VHS 的停產與數位化。附螺旋掃描、格式戰爭、租片經濟學與錄影模式四個互動練習。",
+      icon: "📺",
+      url: "topics/vhs-video/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、規格與名詞",
+          icon: "📋",
+          url: "topics/vhs-video/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/vhs-video/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜錄影技術",
+          courses: [
+            { title: "直播的電視", url: "topics/vhs-video/lesson-01.html" },
+            { title: "Ampex 錄影機", url: "topics/vhs-video/lesson-02.html" },
+            { title: "螺旋掃描", url: "topics/vhs-video/lesson-03.html" },
+            { title: "家用錄影機的前夜", url: "topics/vhs-video/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜格式戰爭",
+          courses: [
+            { title: "Betamax", url: "topics/vhs-video/lesson-05.html" },
+            { title: "VHS", url: "topics/vhs-video/lesson-06.html" },
+            { title: "錄影時間之爭", url: "topics/vhs-video/lesson-07.html" },
+            { title: "網路效應", url: "topics/vhs-video/lesson-08.html" },
+            { title: "Betamax 案", url: "topics/vhs-video/lesson-09.html" },
+          ],
+        },
+        {
+          title: "模組 C｜錄影帶店",
+          courses: [
+            { title: "錄影帶出租業", url: "topics/vhs-video/lesson-10.html" },
+            { title: "百視達", url: "topics/vhs-video/lesson-11.html" },
+            { title: "封面、預告與分級", url: "topics/vhs-video/lesson-12.html" },
+            { title: "錄影帶養活電影業", url: "topics/vhs-video/lesson-13.html" },
+            { title: "請倒帶", url: "topics/vhs-video/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 D｜台灣的錄影帶時代",
+          courses: [
+            { title: "台灣的錄影帶店與第四台", url: "topics/vhs-video/lesson-15.html" },
+            { title: "盜版與著作權", url: "topics/vhs-video/lesson-16.html" },
+            { title: "MTV 包廂", url: "topics/vhs-video/lesson-17.html" },
+            { title: "家庭錄影與 V8", url: "topics/vhs-video/lesson-18.html" },
+            { title: "錄影機的其他用途", url: "topics/vhs-video/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 E｜退場",
+          courses: [
+            { title: "雷射影碟", url: "topics/vhs-video/lesson-20.html" },
+            { title: "VCD", url: "topics/vhs-video/lesson-21.html" },
+            { title: "DVD", url: "topics/vhs-video/lesson-22.html" },
+            { title: "郵寄 DVD 的 Netflix", url: "topics/vhs-video/lesson-23.html" },
+            { title: "串流與百視達的倒閉", url: "topics/vhs-video/lesson-24.html" },
+            { title: "最後一台錄影機", url: "topics/vhs-video/lesson-25.html" },
+            { title: "總結", url: "topics/vhs-video/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "typewriter",
+      category: "tech",
+      title: "打字機：機械化的寫字與中文的挑戰",
+      description:
+        "手寫與速記、為盲人造的寫字機器與尼采的寫字球、肖爾斯的 1868 年專利、雷明頓與 Shift 鍵；QWERTY 由來的兩種說法、德沃夏克鍵盤、路徑依賴的經濟學爭論、盲打與 1888 年的比賽；女性打字員、打字池與複寫紙、作家與打字機、IBM Selectric、打字機鑑識與地下出版；漢字的難題、舒式華文打字機、字盤的排列、林語堂的明快打字機、和文打字機、打字行與鋼板油印；修正液、文書處理機、印表機、CR／LF 與 Courier、倉頡與注音輸入法、打字機懷舊。附鍵盤配置、打字速度、複寫紙與中文字盤四個互動練習。",
+      icon: "⌨️",
+      url: "topics/typewriter/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、鍵盤與名詞",
+          icon: "📋",
+          url: "topics/typewriter/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/typewriter/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜打字機的誕生",
+          courses: [
+            { title: "手寫的速度", url: "topics/typewriter/lesson-01.html" },
+            { title: "早期的寫字機器", url: "topics/typewriter/lesson-02.html" },
+            { title: "肖爾斯的打字機", url: "topics/typewriter/lesson-03.html" },
+            { title: "雷明頓", url: "topics/typewriter/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜鍵盤",
+          courses: [
+            { title: "QWERTY 的由來", url: "topics/typewriter/lesson-05.html" },
+            { title: "德沃夏克鍵盤", url: "topics/typewriter/lesson-06.html" },
+            { title: "路徑依賴", url: "topics/typewriter/lesson-07.html" },
+            { title: "盲打與打字比賽", url: "topics/typewriter/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜打字與社會",
+          courses: [
+            { title: "女性打字員", url: "topics/typewriter/lesson-09.html" },
+            { title: "打字池與副本", url: "topics/typewriter/lesson-10.html" },
+            { title: "作家與打字機", url: "topics/typewriter/lesson-11.html" },
+            { title: "電動打字機", url: "topics/typewriter/lesson-12.html" },
+            { title: "打字機與政治", url: "topics/typewriter/lesson-13.html" },
+          ],
+        },
+        {
+          title: "模組 D｜中文打字機",
+          courses: [
+            { title: "漢字的難題", url: "topics/typewriter/lesson-14.html" },
+            { title: "周厚坤與舒震東", url: "topics/typewriter/lesson-15.html" },
+            { title: "字盤", url: "topics/typewriter/lesson-16.html" },
+            { title: "林語堂的明快打字機", url: "topics/typewriter/lesson-17.html" },
+            { title: "和文打字機", url: "topics/typewriter/lesson-18.html" },
+            { title: "打字行與鋼板油印", url: "topics/typewriter/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 E｜退場與遺產",
+          courses: [
+            { title: "修正液", url: "topics/typewriter/lesson-20.html" },
+            { title: "文書處理機", url: "topics/typewriter/lesson-21.html" },
+            { title: "個人電腦與印表機", url: "topics/typewriter/lesson-22.html" },
+            { title: "打字機留下的東西", url: "topics/typewriter/lesson-23.html" },
+            { title: "中文輸入法", url: "topics/typewriter/lesson-24.html" },
+            { title: "打字機的懷舊", url: "topics/typewriter/lesson-25.html" },
+            { title: "總結", url: "topics/typewriter/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "slide-rule",
+      category: "tech",
+      title: "計算尺與機械計算機：電腦出現之前的計算",
+      description:
+        "航海表與計算錯誤、算盤與 1946 年的比賽、納皮爾的對數與骨籌、對數表；甘特與奧特雷德的計算尺、C／D 尺的原理、各種刻度與 E6B、有效數字與小數點、工程師的象徵、阿波羅的計算尺；帕斯卡加法器、萊布尼茲步進輪與二進位、算術計、巴貝奇差分機與愛達、手搖計算機、集中營裡設計的 Curta；哈佛的女性計算員、曼哈頓計畫的計算、NASA 的關鍵少數；電子計算機與 Intel 4004、HP-35、價格戰、計算機進教室、珠心算與對數思考。附對數表、虛擬計算尺、帕斯卡加法器與差分機四個互動練習。",
+      icon: "📏",
+      url: "topics/slide-rule/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、刻度與公式",
+          icon: "📋",
+          url: "topics/slide-rule/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/slide-rule/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜計算的苦工",
+          courses: [
+            { title: "算錯的代價", url: "topics/slide-rule/lesson-01.html" },
+            { title: "算盤", url: "topics/slide-rule/lesson-02.html" },
+            { title: "納皮爾的對數", url: "topics/slide-rule/lesson-03.html" },
+            { title: "對數表", url: "topics/slide-rule/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜計算尺",
+          courses: [
+            { title: "計算尺的發明", url: "topics/slide-rule/lesson-05.html" },
+            { title: "計算尺的原理", url: "topics/slide-rule/lesson-06.html" },
+            { title: "各種刻度", url: "topics/slide-rule/lesson-07.html" },
+            { title: "有效數字與小數點", url: "topics/slide-rule/lesson-08.html" },
+            { title: "工程師的象徵", url: "topics/slide-rule/lesson-09.html" },
+            { title: "阿波羅與計算尺", url: "topics/slide-rule/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜機械計算機",
+          courses: [
+            { title: "帕斯卡加法器", url: "topics/slide-rule/lesson-11.html" },
+            { title: "萊布尼茲", url: "topics/slide-rule/lesson-12.html" },
+            { title: "算術計", url: "topics/slide-rule/lesson-13.html" },
+            { title: "巴貝奇的差分機", url: "topics/slide-rule/lesson-14.html" },
+            { title: "手搖計算機", url: "topics/slide-rule/lesson-15.html" },
+            { title: "Curta", url: "topics/slide-rule/lesson-16.html" },
+          ],
+        },
+        {
+          title: "模組 D｜人類計算員",
+          courses: [
+            { title: "「Computer」是一種職業", url: "topics/slide-rule/lesson-17.html" },
+            { title: "曼哈頓計畫的計算", url: "topics/slide-rule/lesson-18.html" },
+            { title: "NASA 的人類計算員", url: "topics/slide-rule/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 E｜電子取代",
+          courses: [
+            { title: "電子計算機的誕生", url: "topics/slide-rule/lesson-20.html" },
+            { title: "HP-35", url: "topics/slide-rule/lesson-21.html" },
+            { title: "口袋計算機的價格戰", url: "topics/slide-rule/lesson-22.html" },
+            { title: "計算機進教室", url: "topics/slide-rule/lesson-23.html" },
+            { title: "算盤與心算的延續", url: "topics/slide-rule/lesson-24.html" },
+            { title: "計算尺留下的東西", url: "topics/slide-rule/lesson-25.html" },
+            { title: "總結", url: "topics/slide-rule/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "analog-tv",
+      category: "tech",
+      title: "映像管與類比電視：電子束畫出的一個世紀",
+      description:
+        "尼普科夫圓盤與貝爾德的機械電視、法恩斯沃斯與 RCA 的電子電視、映像管與蔭罩、掃描與視覺暫留；隔行掃描、NTSC／PAL／SECAM、與黑白相容的彩色訊號、VHF／UHF 與八木天線、雪花與鬼影；1962 年台視開播、老三台、彩色化與台灣電視工業、測試圖與收播、第四台與有線電視法；遙控器、又重又深的映像管、消磁、光線槍與拍一拍；電漿與液晶、數位電視、2012 年類比停播、含鉛玻璃回收、CRT 懷舊與串流時代。附掃描、彩色相容、頻道天線與雪花鬼影四個互動練習。",
+      icon: "📺",
+      url: "topics/analog-tv/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、制式與頻道",
+          icon: "📋",
+          url: "topics/analog-tv/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/analog-tv/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜電視的誕生",
+          courses: [
+            { title: "機械電視", url: "topics/analog-tv/lesson-01.html" },
+            { title: "電子電視", url: "topics/analog-tv/lesson-02.html" },
+            { title: "映像管的原理", url: "topics/analog-tv/lesson-03.html" },
+            { title: "掃描與視覺暫留", url: "topics/analog-tv/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜類比訊號",
+          courses: [
+            { title: "隔行掃描", url: "topics/analog-tv/lesson-05.html" },
+            { title: "NTSC、PAL 與 SECAM", url: "topics/analog-tv/lesson-06.html" },
+            { title: "彩色電視的相容", url: "topics/analog-tv/lesson-07.html" },
+            { title: "VHF、UHF 與天線", url: "topics/analog-tv/lesson-08.html" },
+            { title: "雪花與鬼影", url: "topics/analog-tv/lesson-09.html" },
+          ],
+        },
+        {
+          title: "模組 C｜台灣的電視",
+          courses: [
+            { title: "台視開播", url: "topics/analog-tv/lesson-10.html" },
+            { title: "老三台", url: "topics/analog-tv/lesson-11.html" },
+            { title: "彩色電視與電視機普及", url: "topics/analog-tv/lesson-12.html" },
+            { title: "測試圖與收播", url: "topics/analog-tv/lesson-13.html" },
+            { title: "第四台與有線電視", url: "topics/analog-tv/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 D｜映像管生活",
+          courses: [
+            { title: "遙控器", url: "topics/analog-tv/lesson-15.html" },
+            { title: "又重又深的映像管", url: "topics/analog-tv/lesson-16.html" },
+            { title: "消磁與磁鐵", url: "topics/analog-tv/lesson-17.html" },
+            { title: "電視遊樂器與光線槍", url: "topics/analog-tv/lesson-18.html" },
+            { title: "拍一拍就好", url: "topics/analog-tv/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 E｜退場",
+          courses: [
+            { title: "液晶與電漿", url: "topics/analog-tv/lesson-20.html" },
+            { title: "數位電視", url: "topics/analog-tv/lesson-21.html" },
+            { title: "類比停播", url: "topics/analog-tv/lesson-22.html" },
+            { title: "映像管的回收", url: "topics/analog-tv/lesson-23.html" },
+            { title: "映像管的懷舊", url: "topics/analog-tv/lesson-24.html" },
+            { title: "電視的未來", url: "topics/analog-tv/lesson-25.html" },
+            { title: "總結", url: "topics/analog-tv/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "dialup-bbs-fax",
+      category: "tech",
+      title: "撥接上網、BBS 與傳真：電話線上的資料",
+      description:
+        "比電話還早的 1843 年傳真、新聞照片與氣象傳真、行程編碼與 Group 3、傳真王國日本、辦公室的傳真機；電話線的頻寬與夏農極限、聲耦合器與卡特電話判決、調變與 AT 指令、鮑率與星座圖、握手聲、56K；第一個 BBS、FidoNet、台灣學術網路與校園 BBS、批踢踢、推文與 ANSI；HiNet 與 Seednet、計時與佔線、AOL 試用光碟、早期網頁、ICQ／MSN／即時通；ADSL、光纖到府、傳真的長尾與最後的撥接。附傳真編碼、數據機握手、下載時間與 BBS 推文四個互動練習。",
+      icon: "📠",
+      url: "topics/dialup-bbs-fax/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、速度與術語",
+          icon: "📋",
+          url: "topics/dialup-bbs-fax/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/dialup-bbs-fax/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜傳真",
+          courses: [
+            { title: "比電話還早的傳真", url: "topics/dialup-bbs-fax/lesson-01.html" },
+            { title: "新聞照片與氣象傳真", url: "topics/dialup-bbs-fax/lesson-02.html" },
+            { title: "傳真機的原理", url: "topics/dialup-bbs-fax/lesson-03.html" },
+            { title: "傳真王國日本", url: "topics/dialup-bbs-fax/lesson-04.html" },
+            { title: "辦公室裡的傳真機", url: "topics/dialup-bbs-fax/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜數據機",
+          courses: [
+            { title: "電話線的限制", url: "topics/dialup-bbs-fax/lesson-06.html" },
+            { title: "聲耦合器", url: "topics/dialup-bbs-fax/lesson-07.html" },
+            { title: "調變", url: "topics/dialup-bbs-fax/lesson-08.html" },
+            { title: "鮑率與位元率", url: "topics/dialup-bbs-fax/lesson-09.html" },
+            { title: "握手的聲音", url: "topics/dialup-bbs-fax/lesson-10.html" },
+            { title: "56K", url: "topics/dialup-bbs-fax/lesson-11.html" },
+          ],
+        },
+        {
+          title: "模組 C｜BBS",
+          courses: [
+            { title: "第一個 BBS", url: "topics/dialup-bbs-fax/lesson-12.html" },
+            { title: "FidoNet", url: "topics/dialup-bbs-fax/lesson-13.html" },
+            { title: "台灣學術網路與校園 BBS", url: "topics/dialup-bbs-fax/lesson-14.html" },
+            { title: "批踢踢", url: "topics/dialup-bbs-fax/lesson-15.html" },
+            { title: "推文、鄉民與 ANSI", url: "topics/dialup-bbs-fax/lesson-16.html" },
+          ],
+        },
+        {
+          title: "模組 D｜撥接上網",
+          courses: [
+            { title: "撥接上網的開始", url: "topics/dialup-bbs-fax/lesson-17.html" },
+            { title: "計時、佔線與斷線", url: "topics/dialup-bbs-fax/lesson-18.html" },
+            { title: "美國線上與試用光碟", url: "topics/dialup-bbs-fax/lesson-19.html" },
+            { title: "早期的網頁", url: "topics/dialup-bbs-fax/lesson-20.html" },
+            { title: "即時通訊", url: "topics/dialup-bbs-fax/lesson-21.html" },
+          ],
+        },
+        {
+          title: "模組 E｜寬頻之後",
+          courses: [
+            { title: "ADSL", url: "topics/dialup-bbs-fax/lesson-22.html" },
+            { title: "光纖到府", url: "topics/dialup-bbs-fax/lesson-23.html" },
+            { title: "傳真還活著", url: "topics/dialup-bbs-fax/lesson-24.html" },
+            { title: "還在撥接的人", url: "topics/dialup-bbs-fax/lesson-25.html" },
+            { title: "總結", url: "topics/dialup-bbs-fax/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "removable-storage",
+      category: "tech",
+      title: "磁碟片、光碟與 MP3：可以拿在手上的資料",
+      description:
+        "8 吋、5.25 吋與 3.5 吋磁碟片、1.44 MB 怎麼算、磁記錄原理、開機磁區病毒與 CIH、存檔圖示；Zip 與死亡之喀、磁光碟與 MD、硬碟從 RAMAC 到 SSD；CD 的誕生、雷射與凹坑、錯誤更正與交錯、CD-ROM、燒錄與台灣光碟片、DVD、藍光與 HD DVD；MP3 與心理聲學、Napster 與 Kuro 案、iPod、快閃記憶體與 USB 隨身碟；雲端儲存、消失的光碟機、數位黑暗時代、3-2-1 備份、復古媒體與 DNA 儲存。附光碟凹坑、刮傷與錯誤更正、MP3 位元率與容量比較四個互動練習。",
+      icon: "💾",
+      url: "topics/removable-storage/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、容量與規格",
+          icon: "📋",
+          url: "topics/removable-storage/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/removable-storage/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜磁碟片",
+          courses: [
+            { title: "8 吋磁碟片", url: "topics/removable-storage/lesson-01.html" },
+            { title: "5.25 吋與 3.5 吋", url: "topics/removable-storage/lesson-02.html" },
+            { title: "磁記錄的原理", url: "topics/removable-storage/lesson-03.html" },
+            { title: "開機片與病毒", url: "topics/removable-storage/lesson-04.html" },
+            { title: "存檔圖示", url: "topics/removable-storage/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜更大的磁碟",
+          courses: [
+            { title: "Zip 與大容量軟碟", url: "topics/removable-storage/lesson-06.html" },
+            { title: "磁光碟與 MD", url: "topics/removable-storage/lesson-07.html" },
+            { title: "硬碟的演進", url: "topics/removable-storage/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜光碟",
+          courses: [
+            { title: "CD 的誕生", url: "topics/removable-storage/lesson-09.html" },
+            { title: "雷射與凹坑", url: "topics/removable-storage/lesson-10.html" },
+            { title: "錯誤更正", url: "topics/removable-storage/lesson-11.html" },
+            { title: "CD-ROM 與多媒體", url: "topics/removable-storage/lesson-12.html" },
+            { title: "燒錄光碟", url: "topics/removable-storage/lesson-13.html" },
+            { title: "DVD", url: "topics/removable-storage/lesson-14.html" },
+            { title: "藍光與 HD DVD", url: "topics/removable-storage/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜數位音樂與隨身碟",
+          courses: [
+            { title: "MP3", url: "topics/removable-storage/lesson-16.html" },
+            { title: "Napster 與 Kuro", url: "topics/removable-storage/lesson-17.html" },
+            { title: "iPod", url: "topics/removable-storage/lesson-18.html" },
+            { title: "USB 隨身碟", url: "topics/removable-storage/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 E｜雲端之後",
+          courses: [
+            { title: "雲端儲存", url: "topics/removable-storage/lesson-20.html" },
+            { title: "消失的光碟機", url: "topics/removable-storage/lesson-21.html" },
+            { title: "數位黑暗時代", url: "topics/removable-storage/lesson-22.html" },
+            { title: "如何保存數位資料", url: "topics/removable-storage/lesson-23.html" },
+            { title: "懷舊與復古媒體", url: "topics/removable-storage/lesson-24.html" },
+            { title: "儲存的未來", url: "topics/removable-storage/lesson-25.html" },
+            { title: "總結", url: "topics/removable-storage/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "airships",
+      category: "tech",
+      title: "飛艇：比空氣輕的航空時代",
+      description:
+        "1783 年的熱氣球與氫氣球、氫與氦、阿基米德原理、可操縱的飛艇、硬式／半硬式／軟式；齊柏林伯爵、LZ1 與齊柏林捐款、骨架與氣囊、金箔匠皮、世界第一家航空公司 DELAG；轟炸倫敦、燃燒子彈與爬高型飛艇、L59 與 R34、美國海軍空中航空母艦；格拉夫齊柏林號環球飛行、興登堡號的空中生活、氣壓航行、1937 年萊克赫斯特、氦氣管制、R101；時代的結束、二戰反潛飛艇、廣告飛艇與現代飛艇。附浮力、壓力高度、尺寸比較與速度航程四個互動練習。",
+      icon: "🎈",
+      url: "topics/airships/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、飛艇與數字",
+          icon: "📋",
+          url: "topics/airships/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/airships/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜比空氣輕",
+          courses: [
+            { title: "1783 年的氣球", url: "topics/airships/lesson-01.html" },
+            { title: "氫氣與氦氣", url: "topics/airships/lesson-02.html" },
+            { title: "浮力原理", url: "topics/airships/lesson-03.html" },
+            { title: "可操縱的飛艇", url: "topics/airships/lesson-04.html" },
+            { title: "三種飛艇", url: "topics/airships/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜齊柏林",
+          courses: [
+            { title: "齊柏林伯爵", url: "topics/airships/lesson-06.html" },
+            { title: "LZ1 與民眾的捐款", url: "topics/airships/lesson-07.html" },
+            { title: "骨架與氣囊", url: "topics/airships/lesson-08.html" },
+            { title: "金箔匠的皮", url: "topics/airships/lesson-09.html" },
+            { title: "DELAG", url: "topics/airships/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜戰爭中的飛艇",
+          courses: [
+            { title: "轟炸倫敦", url: "topics/airships/lesson-11.html" },
+            { title: "燃燒彈與爬高型飛艇", url: "topics/airships/lesson-12.html" },
+            { title: "非洲之船", url: "topics/airships/lesson-13.html" },
+            { title: "R34 飛越大西洋", url: "topics/airships/lesson-14.html" },
+            { title: "空中航空母艦", url: "topics/airships/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜黃金時代",
+          courses: [
+            { title: "格拉夫齊柏林號", url: "topics/airships/lesson-16.html" },
+            { title: "空中的豪華客輪", url: "topics/airships/lesson-17.html" },
+            { title: "速度與航線", url: "topics/airships/lesson-18.html" },
+            { title: "興登堡號", url: "topics/airships/lesson-19.html" },
+            { title: "氫與氦", url: "topics/airships/lesson-20.html" },
+            { title: "R101", url: "topics/airships/lesson-21.html" },
+          ],
+        },
+        {
+          title: "模組 E｜飛艇的退場與回歸",
+          courses: [
+            { title: "時代的結束", url: "topics/airships/lesson-22.html" },
+            { title: "二戰的反潛飛艇", url: "topics/airships/lesson-23.html" },
+            { title: "廣告飛艇", url: "topics/airships/lesson-24.html" },
+            { title: "現代飛艇", url: "topics/airships/lesson-25.html" },
+            { title: "總結", url: "topics/airships/lesson-26.html" },
+          ],
+        },
+      ],
     }
   ]
 };
