@@ -40248,6 +40248,82 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "airships",
+      category: "tech",
+      title: "飛艇：比空氣輕的航空時代",
+      description:
+        "1783 年的熱氣球與氫氣球、氫與氦、阿基米德原理、可操縱的飛艇、硬式／半硬式／軟式；齊柏林伯爵、LZ1 與齊柏林捐款、骨架與氣囊、金箔匠皮、世界第一家航空公司 DELAG；轟炸倫敦、燃燒子彈與爬高型飛艇、L59 與 R34、美國海軍空中航空母艦；格拉夫齊柏林號環球飛行、興登堡號的空中生活、氣壓航行、1937 年萊克赫斯特、氦氣管制、R101；時代的結束、二戰反潛飛艇、廣告飛艇與現代飛艇。附浮力、壓力高度、尺寸比較與速度航程四個互動練習。",
+      icon: "🎈",
+      url: "topics/airships/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、飛艇與數字",
+          icon: "📋",
+          url: "topics/airships/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/airships/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜比空氣輕",
+          courses: [
+            { title: "1783 年的氣球", url: "topics/airships/lesson-01.html" },
+            { title: "氫氣與氦氣", url: "topics/airships/lesson-02.html" },
+            { title: "浮力原理", url: "topics/airships/lesson-03.html" },
+            { title: "可操縱的飛艇", url: "topics/airships/lesson-04.html" },
+            { title: "三種飛艇", url: "topics/airships/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜齊柏林",
+          courses: [
+            { title: "齊柏林伯爵", url: "topics/airships/lesson-06.html" },
+            { title: "LZ1 與民眾的捐款", url: "topics/airships/lesson-07.html" },
+            { title: "骨架與氣囊", url: "topics/airships/lesson-08.html" },
+            { title: "金箔匠的皮", url: "topics/airships/lesson-09.html" },
+            { title: "DELAG", url: "topics/airships/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜戰爭中的飛艇",
+          courses: [
+            { title: "轟炸倫敦", url: "topics/airships/lesson-11.html" },
+            { title: "燃燒彈與爬高型飛艇", url: "topics/airships/lesson-12.html" },
+            { title: "非洲之船", url: "topics/airships/lesson-13.html" },
+            { title: "R34 飛越大西洋", url: "topics/airships/lesson-14.html" },
+            { title: "空中航空母艦", url: "topics/airships/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜黃金時代",
+          courses: [
+            { title: "格拉夫齊柏林號", url: "topics/airships/lesson-16.html" },
+            { title: "空中的豪華客輪", url: "topics/airships/lesson-17.html" },
+            { title: "速度與航線", url: "topics/airships/lesson-18.html" },
+            { title: "興登堡號", url: "topics/airships/lesson-19.html" },
+            { title: "氫與氦", url: "topics/airships/lesson-20.html" },
+            { title: "R101", url: "topics/airships/lesson-21.html" },
+          ],
+        },
+        {
+          title: "模組 E｜飛艇的退場與回歸",
+          courses: [
+            { title: "時代的結束", url: "topics/airships/lesson-22.html" },
+            { title: "二戰的反潛飛艇", url: "topics/airships/lesson-23.html" },
+            { title: "廣告飛艇", url: "topics/airships/lesson-24.html" },
+            { title: "現代飛艇", url: "topics/airships/lesson-25.html" },
+            { title: "總結", url: "topics/airships/lesson-26.html" },
+          ],
+        },
+      ],
     }
   ]
 };
