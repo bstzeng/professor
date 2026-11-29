@@ -40856,6 +40856,82 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "concorde",
+      category: "tech",
+      title: "協和號與超音速客機：比聲音更快的旅行",
+      description:
+        "音速與馬赫數、葉格突破音障、震波與音爆、波阻與面積律、熱障；英法條約、三角翼與渦流升力、下垂機鼻、奧林巴斯引擎與後燃器、燃油轉移；蘇聯圖-144、美國波音 2707、巴黎航展墜機、音爆禁令、石油危機；1976 年首航、三個半小時橫越大西洋、票價與乘客、維修與經濟、紀錄與文化；2000 年巴黎空難、2003 年退役、沒有後繼的原因、X-59 低音爆研究與新一代嘗試。附馬赫錐、熱障、航程時差與每人燃油四個互動練習。",
+      icon: "✈️",
+      url: "topics/concorde/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、規格與名詞",
+          icon: "📋",
+          url: "topics/concorde/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/concorde/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜突破音障",
+          courses: [
+            { title: "音速與馬赫數", url: "topics/concorde/lesson-01.html" },
+            { title: "突破音障", url: "topics/concorde/lesson-02.html" },
+            { title: "震波與音爆", url: "topics/concorde/lesson-03.html" },
+            { title: "超音速的阻力", url: "topics/concorde/lesson-04.html" },
+            { title: "熱障", url: "topics/concorde/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜協和號誕生",
+          courses: [
+            { title: "英法合作", url: "topics/concorde/lesson-06.html" },
+            { title: "三角翼", url: "topics/concorde/lesson-07.html" },
+            { title: "下垂機鼻", url: "topics/concorde/lesson-08.html" },
+            { title: "奧林巴斯引擎與後燃器", url: "topics/concorde/lesson-09.html" },
+            { title: "燃油轉移系統", url: "topics/concorde/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜對手",
+          courses: [
+            { title: "蘇聯的圖-144", url: "topics/concorde/lesson-11.html" },
+            { title: "美國的 SST 計畫", url: "topics/concorde/lesson-12.html" },
+            { title: "巴黎航展的墜機", url: "topics/concorde/lesson-13.html" },
+            { title: "音爆禁令", url: "topics/concorde/lesson-14.html" },
+            { title: "石油危機", url: "topics/concorde/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜服役",
+          courses: [
+            { title: "1976 年的首航", url: "topics/concorde/lesson-16.html" },
+            { title: "三個半小時橫越大西洋", url: "topics/concorde/lesson-17.html" },
+            { title: "票價與乘客", url: "topics/concorde/lesson-18.html" },
+            { title: "維修與經濟", url: "topics/concorde/lesson-19.html" },
+            { title: "協和號的紀錄與文化", url: "topics/concorde/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜退場",
+          courses: [
+            { title: "2000 年巴黎空難", url: "topics/concorde/lesson-21.html" },
+            { title: "2003 年退役", url: "topics/concorde/lesson-22.html" },
+            { title: "為什麼沒有後繼機種", url: "topics/concorde/lesson-23.html" },
+            { title: "低音爆研究", url: "topics/concorde/lesson-24.html" },
+            { title: "新一代超音速客機", url: "topics/concorde/lesson-25.html" },
+            { title: "總結", url: "topics/concorde/lesson-26.html" },
+          ],
+        },
+      ],
     }
   ]
 };
