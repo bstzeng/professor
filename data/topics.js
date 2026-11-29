@@ -40552,6 +40552,82 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "vacuum-tubes",
+      category: "tech",
+      title: "真空管：電子時代的發光玻璃管",
+      description:
+        "愛迪生效應、弗萊明二極管、德福雷斯特三極管、熱電子發射與真空管構造、放大與回授；長途電話與海底電纜、收音機、雷達與磁控管、映像管、振盪器與發射機；巨像、ENIAC、正反器與邏輯閘、故障率、水銀延遲線與威廉斯管；電晶體、數十億倍的差距、積體電路與摩爾定律、米格-25 的真空管、微波爐；吉他音箱的破音、發燒管機、仍在工作的真空管與光電倍增管、老收音機修復、真空通道電晶體。附三極管特性、放大電路、ENIAC 可靠度與元件比較四個互動練習。",
+      icon: "💡",
+      url: "topics/vacuum-tubes/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、種類與名詞",
+          icon: "📋",
+          url: "topics/vacuum-tubes/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/vacuum-tubes/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜電子的閥門",
+          courses: [
+            { title: "愛迪生效應", url: "topics/vacuum-tubes/lesson-01.html" },
+            { title: "弗萊明的二極管", url: "topics/vacuum-tubes/lesson-02.html" },
+            { title: "德福雷斯特的三極管", url: "topics/vacuum-tubes/lesson-03.html" },
+            { title: "熱電子發射與真空管構造", url: "topics/vacuum-tubes/lesson-04.html" },
+            { title: "放大", url: "topics/vacuum-tubes/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜真空管改變世界",
+          courses: [
+            { title: "長途電話", url: "topics/vacuum-tubes/lesson-06.html" },
+            { title: "收音機", url: "topics/vacuum-tubes/lesson-07.html" },
+            { title: "雷達與磁控管", url: "topics/vacuum-tubes/lesson-08.html" },
+            { title: "電視的映像管", url: "topics/vacuum-tubes/lesson-09.html" },
+            { title: "振盪器與發射機", url: "topics/vacuum-tubes/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜第一代電腦",
+          courses: [
+            { title: "巨像電腦", url: "topics/vacuum-tubes/lesson-11.html" },
+            { title: "ENIAC", url: "topics/vacuum-tubes/lesson-12.html" },
+            { title: "真空管當作開關", url: "topics/vacuum-tubes/lesson-13.html" },
+            { title: "故障率與維修", url: "topics/vacuum-tubes/lesson-14.html" },
+            { title: "記憶體", url: "topics/vacuum-tubes/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜被取代",
+          courses: [
+            { title: "電晶體", url: "topics/vacuum-tubes/lesson-16.html" },
+            { title: "真空管與電晶體", url: "topics/vacuum-tubes/lesson-17.html" },
+            { title: "積體電路", url: "topics/vacuum-tubes/lesson-18.html" },
+            { title: "蘇聯的真空管", url: "topics/vacuum-tubes/lesson-19.html" },
+            { title: "微波爐", url: "topics/vacuum-tubes/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜餘暉",
+          courses: [
+            { title: "吉他音箱", url: "topics/vacuum-tubes/lesson-21.html" },
+            { title: "發燒音響的管機", url: "topics/vacuum-tubes/lesson-22.html" },
+            { title: "仍在工作的真空管", url: "topics/vacuum-tubes/lesson-23.html" },
+            { title: "收藏與修復", url: "topics/vacuum-tubes/lesson-24.html" },
+            { title: "從真空管到奈米晶片", url: "topics/vacuum-tubes/lesson-25.html" },
+            { title: "總結", url: "topics/vacuum-tubes/lesson-26.html" },
+          ],
+        },
+      ],
     }
   ]
 };
