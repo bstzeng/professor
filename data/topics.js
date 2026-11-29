@@ -40400,6 +40400,82 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "letterpress",
+      category: "tech",
+      title: "鉛字活版印刷：一千年的活字",
+      description:
+        "雕版與《金剛經》、畢昇泥活字、王禎木活字與轉輪排字架、朝鮮金屬活字、古騰堡；字衝字模與電鍍字模、鉛錫銻合金、號數與點數、明體與楷體、中文字頻的長尾；撿字與還字、行距與綁版、校對與手民之誤、紙型鉛版與輪轉機、報社的夜晚；台灣第一份報紙、報禁與書街、鑄字行與職人、照相排版的衝擊、最後的鑄字行；照相排版、桌上出版、Big5 與 Unicode、活版文創與排版的遺產。附字號換算、鉛字備量、版面排版與報社夜晚四個互動練習。",
+      icon: "🔠",
+      url: "topics/letterpress/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、字號與名詞",
+          icon: "📋",
+          url: "topics/letterpress/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/letterpress/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜活字的發明",
+          courses: [
+            { title: "印刷之前", url: "topics/letterpress/lesson-01.html" },
+            { title: "畢昇的泥活字", url: "topics/letterpress/lesson-02.html" },
+            { title: "王禎的木活字", url: "topics/letterpress/lesson-03.html" },
+            { title: "朝鮮的金屬活字", url: "topics/letterpress/lesson-04.html" },
+            { title: "古騰堡", url: "topics/letterpress/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜鉛字怎麼做",
+          courses: [
+            { title: "字模與鑄字", url: "topics/letterpress/lesson-06.html" },
+            { title: "鉛、錫、銻", url: "topics/letterpress/lesson-07.html" },
+            { title: "字號與點數", url: "topics/letterpress/lesson-08.html" },
+            { title: "宋體、明體與楷體", url: "topics/letterpress/lesson-09.html" },
+            { title: "中文鉛字為什麼難", url: "topics/letterpress/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜排版與印刷",
+          courses: [
+            { title: "撿字", url: "topics/letterpress/lesson-11.html" },
+            { title: "排版", url: "topics/letterpress/lesson-12.html" },
+            { title: "校對與手民之誤", url: "topics/letterpress/lesson-13.html" },
+            { title: "印刷機", url: "topics/letterpress/lesson-14.html" },
+            { title: "報社的夜晚", url: "topics/letterpress/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜台灣的鉛字",
+          courses: [
+            { title: "台灣的第一份報紙", url: "topics/letterpress/lesson-16.html" },
+            { title: "戰後的報業與出版", url: "topics/letterpress/lesson-17.html" },
+            { title: "鑄字行與撿字工", url: "topics/letterpress/lesson-18.html" },
+            { title: "照相排版的衝擊", url: "topics/letterpress/lesson-19.html" },
+            { title: "最後的鑄字行", url: "topics/letterpress/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜之後",
+          courses: [
+            { title: "照相排版", url: "topics/letterpress/lesson-21.html" },
+            { title: "桌上出版", url: "topics/letterpress/lesson-22.html" },
+            { title: "數位字型與 Unicode", url: "topics/letterpress/lesson-23.html" },
+            { title: "活版印刷的文創復興", url: "topics/letterpress/lesson-24.html" },
+            { title: "排版的遺產", url: "topics/letterpress/lesson-25.html" },
+            { title: "總結", url: "topics/letterpress/lesson-26.html" },
+          ],
+        },
+      ],
     }
   ]
 };
