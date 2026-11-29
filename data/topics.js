@@ -40704,6 +40704,82 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "projectors",
+      category: "tech",
+      title: "幻燈機、投影片與電影放映機：一起看的光",
+      description:
+        "暗箱與小孔成像、魔術燈籠、幽靈秀、透鏡與投影亮度、石灰光；盧米埃兄弟、十字輪與間歇運動、遮光葉片與閃爍、碳弧燈、硝酸片的火災；換捲提示點、片盤系統、寬銀幕與 IMAX、露天電影、二輪戲院與手繪看板；柯達旋轉式幻燈機、OHP 與透明投影片、實物投影機、8 毫米家庭電影、視聽教育；LCD 與 DLP、電影院的數位化、PowerPoint、膠卷保存與台語片修復、懷舊放映。附投影距離、十字輪、遮光葉片與環境光對比四個互動練習。",
+      icon: "📽️",
+      url: "topics/projectors/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、格式與名詞",
+          icon: "📋",
+          url: "topics/projectors/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/projectors/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜光的魔術",
+          courses: [
+            { title: "暗箱", url: "topics/projectors/lesson-01.html" },
+            { title: "魔術燈籠", url: "topics/projectors/lesson-02.html" },
+            { title: "幽靈秀", url: "topics/projectors/lesson-03.html" },
+            { title: "透鏡與投影原理", url: "topics/projectors/lesson-04.html" },
+            { title: "光源", url: "topics/projectors/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜電影放映",
+          courses: [
+            { title: "盧米埃兄弟", url: "topics/projectors/lesson-06.html" },
+            { title: "間歇運動與十字輪", url: "topics/projectors/lesson-07.html" },
+            { title: "遮光葉片與閃爍", url: "topics/projectors/lesson-08.html" },
+            { title: "碳弧燈", url: "topics/projectors/lesson-09.html" },
+            { title: "硝酸片的火災", url: "topics/projectors/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜放映師",
+          courses: [
+            { title: "換捲", url: "topics/projectors/lesson-11.html" },
+            { title: "片盤系統", url: "topics/projectors/lesson-12.html" },
+            { title: "寬銀幕與 70 毫米", url: "topics/projectors/lesson-13.html" },
+            { title: "露天電影與廟口電影", url: "topics/projectors/lesson-14.html" },
+            { title: "二輪戲院", url: "topics/projectors/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜教室與會議室",
+          courses: [
+            { title: "柯達旋轉式幻燈機", url: "topics/projectors/lesson-16.html" },
+            { title: "OHP 與透明投影片", url: "topics/projectors/lesson-17.html" },
+            { title: "實物投影機", url: "topics/projectors/lesson-18.html" },
+            { title: "家庭電影與 8 毫米", url: "topics/projectors/lesson-19.html" },
+            { title: "視聽教育", url: "topics/projectors/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜數位投影",
+          courses: [
+            { title: "LCD 與 DLP 投影機", url: "topics/projectors/lesson-21.html" },
+            { title: "電影院的數位化", url: "topics/projectors/lesson-22.html" },
+            { title: "PowerPoint", url: "topics/projectors/lesson-23.html" },
+            { title: "膠卷電影的保存", url: "topics/projectors/lesson-24.html" },
+            { title: "懷舊放映", url: "topics/projectors/lesson-25.html" },
+            { title: "總結", url: "topics/projectors/lesson-26.html" },
+          ],
+        },
+      ],
     }
   ]
 };
