@@ -40476,6 +40476,82 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "steam-locomotive",
+      category: "tech",
+      title: "蒸汽火車：煤、水與鐵軌的兩百年",
+      description:
+        "紐科門與瓦特、高壓蒸汽與特里維西克、史蒂芬生與火箭號、利物浦—曼徹斯特鐵路、鐵路與標準時間；鍋爐與過熱器、汽缸與締切、動輪配置與台鐵命名、閥動裝置與排汽、熱效率；司機與司爐、煤與水、坡度與黏著、轉車台與彰化扇形車庫、鍋爐爆炸；劉銘傳與騰雲號、縱貫線、阿里山齒輪式機車、糖業五分車、柴油化與電氣化；世界的蒸汽退場、最後的蒸汽機車、觀光復駛、鐵道博物館與蒸汽的遺產。附汽缸締切、熱效率、煤水消耗與坡度牽引力四個互動練習。",
+      icon: "🚂",
+      url: "topics/steam-locomotive/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、機車與名詞",
+          icon: "📋",
+          url: "topics/steam-locomotive/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/steam-locomotive/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜蒸汽機",
+          courses: [
+            { title: "紐科門與瓦特", url: "topics/steam-locomotive/lesson-01.html" },
+            { title: "高壓蒸汽", url: "topics/steam-locomotive/lesson-02.html" },
+            { title: "史蒂芬生與火箭號", url: "topics/steam-locomotive/lesson-03.html" },
+            { title: "利物浦—曼徹斯特鐵路", url: "topics/steam-locomotive/lesson-04.html" },
+            { title: "鐵路與時間", url: "topics/steam-locomotive/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜機車怎麼動",
+          courses: [
+            { title: "鍋爐", url: "topics/steam-locomotive/lesson-06.html" },
+            { title: "汽缸與活塞", url: "topics/steam-locomotive/lesson-07.html" },
+            { title: "動輪配置", url: "topics/steam-locomotive/lesson-08.html" },
+            { title: "閥動裝置與排汽", url: "topics/steam-locomotive/lesson-09.html" },
+            { title: "熱效率", url: "topics/steam-locomotive/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜駕駛與維護",
+          courses: [
+            { title: "司機與司爐", url: "topics/steam-locomotive/lesson-11.html" },
+            { title: "煤與水", url: "topics/steam-locomotive/lesson-12.html" },
+            { title: "坡度、黏著與牽引力", url: "topics/steam-locomotive/lesson-13.html" },
+            { title: "轉車台與扇形車庫", url: "topics/steam-locomotive/lesson-14.html" },
+            { title: "鍋爐爆炸與安全", url: "topics/steam-locomotive/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜台灣的蒸汽火車",
+          courses: [
+            { title: "劉銘傳的鐵路", url: "topics/steam-locomotive/lesson-16.html" },
+            { title: "縱貫線", url: "topics/steam-locomotive/lesson-17.html" },
+            { title: "阿里山的齒輪式機車", url: "topics/steam-locomotive/lesson-18.html" },
+            { title: "糖業小火車", url: "topics/steam-locomotive/lesson-19.html" },
+            { title: "台灣蒸汽機車的退場", url: "topics/steam-locomotive/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜退場與保存",
+          courses: [
+            { title: "柴油化與電氣化", url: "topics/steam-locomotive/lesson-21.html" },
+            { title: "最後的蒸汽機車", url: "topics/steam-locomotive/lesson-22.html" },
+            { title: "觀光復駛", url: "topics/steam-locomotive/lesson-23.html" },
+            { title: "鐵道迷與博物館", url: "topics/steam-locomotive/lesson-24.html" },
+            { title: "蒸汽的遺產", url: "topics/steam-locomotive/lesson-25.html" },
+            { title: "總結", url: "topics/steam-locomotive/lesson-26.html" },
+          ],
+        },
+      ],
     }
   ]
 };
