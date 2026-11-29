@@ -40932,6 +40932,82 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "pneumatic-pigeon",
+      category: "tech",
+      title: "氣送管與信鴿：用翅膀與空氣傳遞訊息",
+      description:
+        "古代鴿信與飛奴、鴿子如何找路、路透的鴿子、巴黎圍城縮微鴿郵、一戰英雄鴿；二戰鴿子與迪金勳章、鴿子相機、賽鴿運動、台灣賽鴿與海翔、導航研究；氣送管原理、倫敦氣動鐵路、巴黎小藍信與布拉格、紐約地下郵件管、電報局與現金鐵路；醫院檢體、得來速銀行、工廠與超市、速度與限制、超迴路列車；電話與電子郵件、最後的城市氣送管、城市鴿子、最後一哩與「一連串的管子」。附鴿子歸巢、氣送管物理、城市網路路由與傳訊方式比較四個互動練習。",
+      icon: "📨",
+      url: "topics/pneumatic-pigeon/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、數字與名詞",
+          icon: "📋",
+          url: "topics/pneumatic-pigeon/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/pneumatic-pigeon/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜信鴿",
+          courses: [
+            { title: "古代的鴿信", url: "topics/pneumatic-pigeon/lesson-01.html" },
+            { title: "鴿子如何找到回家的路", url: "topics/pneumatic-pigeon/lesson-02.html" },
+            { title: "路透的鴿子", url: "topics/pneumatic-pigeon/lesson-03.html" },
+            { title: "巴黎圍城的鴿郵", url: "topics/pneumatic-pigeon/lesson-04.html" },
+            { title: "一戰的英雄鴿", url: "topics/pneumatic-pigeon/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜軍鴿與賽鴿",
+          courses: [
+            { title: "二戰的鴿子", url: "topics/pneumatic-pigeon/lesson-06.html" },
+            { title: "鴿子相機", url: "topics/pneumatic-pigeon/lesson-07.html" },
+            { title: "賽鴿運動", url: "topics/pneumatic-pigeon/lesson-08.html" },
+            { title: "台灣的賽鴿", url: "topics/pneumatic-pigeon/lesson-09.html" },
+            { title: "鴿子導航的研究", url: "topics/pneumatic-pigeon/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜氣送管",
+          courses: [
+            { title: "氣送管的原理", url: "topics/pneumatic-pigeon/lesson-11.html" },
+            { title: "倫敦的氣送管", url: "topics/pneumatic-pigeon/lesson-12.html" },
+            { title: "巴黎、柏林與布拉格", url: "topics/pneumatic-pigeon/lesson-13.html" },
+            { title: "紐約的地下郵件管", url: "topics/pneumatic-pigeon/lesson-14.html" },
+            { title: "電報局、交易所與百貨公司", url: "topics/pneumatic-pigeon/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜仍在使用",
+          courses: [
+            { title: "醫院的氣送管", url: "topics/pneumatic-pigeon/lesson-16.html" },
+            { title: "銀行的得來速", url: "topics/pneumatic-pigeon/lesson-17.html" },
+            { title: "工廠與超市", url: "topics/pneumatic-pigeon/lesson-18.html" },
+            { title: "速度與限制", url: "topics/pneumatic-pigeon/lesson-19.html" },
+            { title: "超迴路列車", url: "topics/pneumatic-pigeon/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜退場",
+          courses: [
+            { title: "電話與電子郵件", url: "topics/pneumatic-pigeon/lesson-21.html" },
+            { title: "最後的城市氣送管", url: "topics/pneumatic-pigeon/lesson-22.html" },
+            { title: "鴿子的現在", url: "topics/pneumatic-pigeon/lesson-23.html" },
+            { title: "最後一哩", url: "topics/pneumatic-pigeon/lesson-24.html" },
+            { title: "從實體訊息到數位訊息", url: "topics/pneumatic-pigeon/lesson-25.html" },
+            { title: "總結", url: "topics/pneumatic-pigeon/lesson-26.html" },
+          ],
+        },
+      ],
     }
   ]
 };
