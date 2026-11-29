@@ -41008,6 +41008,82 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "pda-blackberry",
+      category: "tech",
+      title: "PDA 與黑莓機：智慧型手機之前的掌上裝置",
+      description:
+        "電子記事本與 Psion、蘋果 Newton、Palm Pilot 與木塊原型、Graffiti 單筆畫、HotSync 同步；Windows CE 與 Pocket PC、電阻式觸控與觸控筆、紅外線射名片、台灣代工與宏達電、智慧型手機雛形；RIM 與雙向傳呼機、全鍵盤與軌跡球、推送郵件、BBM、企業安全與加密；CrackBerry、總統的黑莓機、2011 年服務中斷、諾基亞與 Symbian、台灣手機品牌；iPhone、App Store 與生態系、黑莓的衰落、實體鍵盤懷舊與掌上裝置的遺產。附單筆畫手寫、打字速度、推送與輪詢、作業系統市占率四個互動練習。",
+      icon: "📱",
+      url: "topics/pda-blackberry/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、名詞與比較",
+          icon: "📋",
+          url: "topics/pda-blackberry/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/pda-blackberry/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜掌上電腦",
+          courses: [
+            { title: "電子記事本", url: "topics/pda-blackberry/lesson-01.html" },
+            { title: "蘋果 Newton", url: "topics/pda-blackberry/lesson-02.html" },
+            { title: "Palm Pilot", url: "topics/pda-blackberry/lesson-03.html" },
+            { title: "Graffiti 手寫", url: "topics/pda-blackberry/lesson-04.html" },
+            { title: "同步底座", url: "topics/pda-blackberry/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜PDA 時代",
+          courses: [
+            { title: "Windows CE 與 Pocket PC", url: "topics/pda-blackberry/lesson-06.html" },
+            { title: "觸控筆與電阻式螢幕", url: "topics/pda-blackberry/lesson-07.html" },
+            { title: "紅外線傳輸", url: "topics/pda-blackberry/lesson-08.html" },
+            { title: "台灣廠商的代工", url: "topics/pda-blackberry/lesson-09.html" },
+            { title: "智慧型手機的雛形", url: "topics/pda-blackberry/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜黑莓機",
+          courses: [
+            { title: "RIM 與雙向傳呼機", url: "topics/pda-blackberry/lesson-11.html" },
+            { title: "全鍵盤與軌跡球", url: "topics/pda-blackberry/lesson-12.html" },
+            { title: "推送郵件", url: "topics/pda-blackberry/lesson-13.html" },
+            { title: "BBM", url: "topics/pda-blackberry/lesson-14.html" },
+            { title: "企業安全與加密", url: "topics/pda-blackberry/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜巔峰",
+          courses: [
+            { title: "黑莓上癮", url: "topics/pda-blackberry/lesson-16.html" },
+            { title: "總統的黑莓機", url: "topics/pda-blackberry/lesson-17.html" },
+            { title: "2011 年的服務中斷", url: "topics/pda-blackberry/lesson-18.html" },
+            { title: "諾基亞與 Symbian", url: "topics/pda-blackberry/lesson-19.html" },
+            { title: "台灣的智慧型手機品牌", url: "topics/pda-blackberry/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜退場",
+          courses: [
+            { title: "2007 年的 iPhone", url: "topics/pda-blackberry/lesson-21.html" },
+            { title: "電容式觸控與 App Store", url: "topics/pda-blackberry/lesson-22.html" },
+            { title: "黑莓的衰落", url: "topics/pda-blackberry/lesson-23.html" },
+            { title: "實體鍵盤的懷舊", url: "topics/pda-blackberry/lesson-24.html" },
+            { title: "掌上裝置的遺產", url: "topics/pda-blackberry/lesson-25.html" },
+            { title: "總結", url: "topics/pda-blackberry/lesson-26.html" },
+          ],
+        },
+      ],
     }
   ]
 };
