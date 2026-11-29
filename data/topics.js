@@ -40324,6 +40324,82 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "phonograph-vinyl",
+      category: "tech",
+      title: "留聲機與黑膠唱片：刻在螺旋線上的聲音",
+      description:
+        "聲波記錄器、愛迪生的錫箔留聲機、蠟筒、柏林納圓盤、溝槽如何記錄聲音；蟲膠與 78 轉、號角與發條、電氣錄音與麥克風、唱片明星、一面三分鐘；LP 與 45 轉的轉速之戰、微紋與 PVC、45/45 立體聲、RIAA 等化、唱針與唱盤；封面藝術、台灣唱片工業與〈望春風〉、點唱機與 DJ、刷碟與嘻哈、翻版與骨頭唱片；卡帶與 CD、類比與數位之爭、黑膠復興、光學掃描與壓片工廠。附溝槽放大、播放時間、立體聲溝槽與 RIAA 等化四個互動練習。",
+      icon: "📀",
+      url: "topics/phonograph-vinyl/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、規格與名詞",
+          icon: "📋",
+          url: "topics/phonograph-vinyl/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/phonograph-vinyl/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜把聲音刻下來",
+          courses: [
+            { title: "聲波記錄器", url: "topics/phonograph-vinyl/lesson-01.html" },
+            { title: "愛迪生的錫箔留聲機", url: "topics/phonograph-vinyl/lesson-02.html" },
+            { title: "蠟筒與留聲機的商業化", url: "topics/phonograph-vinyl/lesson-03.html" },
+            { title: "柏林納的圓盤唱片", url: "topics/phonograph-vinyl/lesson-04.html" },
+            { title: "聲音怎麼刻進溝槽", url: "topics/phonograph-vinyl/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜78 轉的時代",
+          courses: [
+            { title: "蟲膠唱片與 78 轉", url: "topics/phonograph-vinyl/lesson-06.html" },
+            { title: "號角與機械放音", url: "topics/phonograph-vinyl/lesson-07.html" },
+            { title: "電氣錄音", url: "topics/phonograph-vinyl/lesson-08.html" },
+            { title: "唱片工業與明星", url: "topics/phonograph-vinyl/lesson-09.html" },
+            { title: "一面三分鐘", url: "topics/phonograph-vinyl/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜LP 與 45 轉",
+          courses: [
+            { title: "LP 與 45 轉", url: "topics/phonograph-vinyl/lesson-11.html" },
+            { title: "微紋與黑膠", url: "topics/phonograph-vinyl/lesson-12.html" },
+            { title: "立體聲", url: "topics/phonograph-vinyl/lesson-13.html" },
+            { title: "RIAA 等化曲線", url: "topics/phonograph-vinyl/lesson-14.html" },
+            { title: "唱針、唱臂與唱頭", url: "topics/phonograph-vinyl/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜唱片與文化",
+          courses: [
+            { title: "專輯與封面藝術", url: "topics/phonograph-vinyl/lesson-16.html" },
+            { title: "台灣的唱片工業", url: "topics/phonograph-vinyl/lesson-17.html" },
+            { title: "點唱機與電台 DJ", url: "topics/phonograph-vinyl/lesson-18.html" },
+            { title: "DJ 刷碟與嘻哈", url: "topics/phonograph-vinyl/lesson-19.html" },
+            { title: "盜版、翻版與骨頭唱片", url: "topics/phonograph-vinyl/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜退場與復興",
+          courses: [
+            { title: "卡帶與 CD 的衝擊", url: "topics/phonograph-vinyl/lesson-21.html" },
+            { title: "類比與數位之爭", url: "topics/phonograph-vinyl/lesson-22.html" },
+            { title: "黑膠復興", url: "topics/phonograph-vinyl/lesson-23.html" },
+            { title: "唱片的保存與清潔", url: "topics/phonograph-vinyl/lesson-24.html" },
+            { title: "黑膠工廠的現在", url: "topics/phonograph-vinyl/lesson-25.html" },
+            { title: "總結", url: "topics/phonograph-vinyl/lesson-26.html" },
+          ],
+        },
+      ],
     }
   ]
 };
