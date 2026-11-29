@@ -40780,6 +40780,82 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "card-catalog-microfilm",
+      category: "tech",
+      title: "卡片目錄與縮微膠片：搜尋引擎之前的檢索",
+      description:
+        "亞歷山大圖書館與《書目》、七略與經史子集、書本式目錄、卡片目錄的誕生、排卡規則；杜威十進分類法、國會圖書館分類法、中國圖書分類法、主題詞與控制詞彙、索書號；巴黎圍城的縮微鴿信、縮微捲片與單片、報紙保存的爭議、閱讀機、各種媒體的壽命；參考館員、期刊索引與 PubMed、引文索引與 PageRank、打孔卡檢索、館際合作與 WorldCat；MARC 與線上目錄、卡片目錄的退場、數位典藏、資訊素養與北極程式碼保險庫。附排卡規則、分類號、縮微容量與媒體壽命四個互動練習。",
+      icon: "🗂️",
+      url: "topics/card-catalog-microfilm/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、分類與名詞",
+          icon: "📋",
+          url: "topics/card-catalog-microfilm/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/card-catalog-microfilm/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜整理知識",
+          courses: [
+            { title: "亞歷山大圖書館與卷軸", url: "topics/card-catalog-microfilm/lesson-01.html" },
+            { title: "中國的目錄學", url: "topics/card-catalog-microfilm/lesson-02.html" },
+            { title: "書本式目錄", url: "topics/card-catalog-microfilm/lesson-03.html" },
+            { title: "卡片目錄的誕生", url: "topics/card-catalog-microfilm/lesson-04.html" },
+            { title: "卡片的格式與排列", url: "topics/card-catalog-microfilm/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜分類法",
+          courses: [
+            { title: "杜威十進分類法", url: "topics/card-catalog-microfilm/lesson-06.html" },
+            { title: "美國國會圖書館分類法", url: "topics/card-catalog-microfilm/lesson-07.html" },
+            { title: "中國圖書分類法", url: "topics/card-catalog-microfilm/lesson-08.html" },
+            { title: "主題詞與檢索", url: "topics/card-catalog-microfilm/lesson-09.html" },
+            { title: "索書號與書架排列", url: "topics/card-catalog-microfilm/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜縮微膠片",
+          courses: [
+            { title: "巴黎圍城的鴿子郵件", url: "topics/card-catalog-microfilm/lesson-11.html" },
+            { title: "縮微捲片與縮微單片", url: "topics/card-catalog-microfilm/lesson-12.html" },
+            { title: "報紙與檔案保存", url: "topics/card-catalog-microfilm/lesson-13.html" },
+            { title: "閱讀機", url: "topics/card-catalog-microfilm/lesson-14.html" },
+            { title: "保存年限", url: "topics/card-catalog-microfilm/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜檢索的工作",
+          courses: [
+            { title: "參考館員", url: "topics/card-catalog-microfilm/lesson-16.html" },
+            { title: "期刊索引", url: "topics/card-catalog-microfilm/lesson-17.html" },
+            { title: "引文索引", url: "topics/card-catalog-microfilm/lesson-18.html" },
+            { title: "打孔卡檢索", url: "topics/card-catalog-microfilm/lesson-19.html" },
+            { title: "館際合作", url: "topics/card-catalog-microfilm/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜線上之後",
+          courses: [
+            { title: "機讀編目與線上目錄", url: "topics/card-catalog-microfilm/lesson-21.html" },
+            { title: "卡片目錄的退場", url: "topics/card-catalog-microfilm/lesson-22.html" },
+            { title: "數位化與數位典藏", url: "topics/card-catalog-microfilm/lesson-23.html" },
+            { title: "搜尋引擎時代的圖書館", url: "topics/card-catalog-microfilm/lesson-24.html" },
+            { title: "縮微膠片還沒死", url: "topics/card-catalog-microfilm/lesson-25.html" },
+            { title: "總結", url: "topics/card-catalog-microfilm/lesson-26.html" },
+          ],
+        },
+      ],
     }
   ]
 };
