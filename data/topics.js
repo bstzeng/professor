@@ -40324,6 +40324,766 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "phonograph-vinyl",
+      category: "tech",
+      title: "留聲機與黑膠唱片：刻在螺旋線上的聲音",
+      description:
+        "聲波記錄器、愛迪生的錫箔留聲機、蠟筒、柏林納圓盤、溝槽如何記錄聲音；蟲膠與 78 轉、號角與發條、電氣錄音與麥克風、唱片明星、一面三分鐘；LP 與 45 轉的轉速之戰、微紋與 PVC、45/45 立體聲、RIAA 等化、唱針與唱盤；封面藝術、台灣唱片工業與〈望春風〉、點唱機與 DJ、刷碟與嘻哈、翻版與骨頭唱片；卡帶與 CD、類比與數位之爭、黑膠復興、光學掃描與壓片工廠。附溝槽放大、播放時間、立體聲溝槽與 RIAA 等化四個互動練習。",
+      icon: "📀",
+      url: "topics/phonograph-vinyl/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、規格與名詞",
+          icon: "📋",
+          url: "topics/phonograph-vinyl/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/phonograph-vinyl/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜把聲音刻下來",
+          courses: [
+            { title: "聲波記錄器", url: "topics/phonograph-vinyl/lesson-01.html" },
+            { title: "愛迪生的錫箔留聲機", url: "topics/phonograph-vinyl/lesson-02.html" },
+            { title: "蠟筒與留聲機的商業化", url: "topics/phonograph-vinyl/lesson-03.html" },
+            { title: "柏林納的圓盤唱片", url: "topics/phonograph-vinyl/lesson-04.html" },
+            { title: "聲音怎麼刻進溝槽", url: "topics/phonograph-vinyl/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜78 轉的時代",
+          courses: [
+            { title: "蟲膠唱片與 78 轉", url: "topics/phonograph-vinyl/lesson-06.html" },
+            { title: "號角與機械放音", url: "topics/phonograph-vinyl/lesson-07.html" },
+            { title: "電氣錄音", url: "topics/phonograph-vinyl/lesson-08.html" },
+            { title: "唱片工業與明星", url: "topics/phonograph-vinyl/lesson-09.html" },
+            { title: "一面三分鐘", url: "topics/phonograph-vinyl/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜LP 與 45 轉",
+          courses: [
+            { title: "LP 與 45 轉", url: "topics/phonograph-vinyl/lesson-11.html" },
+            { title: "微紋與黑膠", url: "topics/phonograph-vinyl/lesson-12.html" },
+            { title: "立體聲", url: "topics/phonograph-vinyl/lesson-13.html" },
+            { title: "RIAA 等化曲線", url: "topics/phonograph-vinyl/lesson-14.html" },
+            { title: "唱針、唱臂與唱頭", url: "topics/phonograph-vinyl/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜唱片與文化",
+          courses: [
+            { title: "專輯與封面藝術", url: "topics/phonograph-vinyl/lesson-16.html" },
+            { title: "台灣的唱片工業", url: "topics/phonograph-vinyl/lesson-17.html" },
+            { title: "點唱機與電台 DJ", url: "topics/phonograph-vinyl/lesson-18.html" },
+            { title: "DJ 刷碟與嘻哈", url: "topics/phonograph-vinyl/lesson-19.html" },
+            { title: "盜版、翻版與骨頭唱片", url: "topics/phonograph-vinyl/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜退場與復興",
+          courses: [
+            { title: "卡帶與 CD 的衝擊", url: "topics/phonograph-vinyl/lesson-21.html" },
+            { title: "類比與數位之爭", url: "topics/phonograph-vinyl/lesson-22.html" },
+            { title: "黑膠復興", url: "topics/phonograph-vinyl/lesson-23.html" },
+            { title: "唱片的保存與清潔", url: "topics/phonograph-vinyl/lesson-24.html" },
+            { title: "黑膠工廠的現在", url: "topics/phonograph-vinyl/lesson-25.html" },
+            { title: "總結", url: "topics/phonograph-vinyl/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "letterpress",
+      category: "tech",
+      title: "鉛字活版印刷：一千年的活字",
+      description:
+        "雕版與《金剛經》、畢昇泥活字、王禎木活字與轉輪排字架、朝鮮金屬活字、古騰堡；字衝字模與電鍍字模、鉛錫銻合金、號數與點數、明體與楷體、中文字頻的長尾；撿字與還字、行距與綁版、校對與手民之誤、紙型鉛版與輪轉機、報社的夜晚；台灣第一份報紙、報禁與書街、鑄字行與職人、照相排版的衝擊、最後的鑄字行；照相排版、桌上出版、Big5 與 Unicode、活版文創與排版的遺產。附字號換算、鉛字備量、版面排版與報社夜晚四個互動練習。",
+      icon: "🔠",
+      url: "topics/letterpress/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、字號與名詞",
+          icon: "📋",
+          url: "topics/letterpress/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/letterpress/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜活字的發明",
+          courses: [
+            { title: "印刷之前", url: "topics/letterpress/lesson-01.html" },
+            { title: "畢昇的泥活字", url: "topics/letterpress/lesson-02.html" },
+            { title: "王禎的木活字", url: "topics/letterpress/lesson-03.html" },
+            { title: "朝鮮的金屬活字", url: "topics/letterpress/lesson-04.html" },
+            { title: "古騰堡", url: "topics/letterpress/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜鉛字怎麼做",
+          courses: [
+            { title: "字模與鑄字", url: "topics/letterpress/lesson-06.html" },
+            { title: "鉛、錫、銻", url: "topics/letterpress/lesson-07.html" },
+            { title: "字號與點數", url: "topics/letterpress/lesson-08.html" },
+            { title: "宋體、明體與楷體", url: "topics/letterpress/lesson-09.html" },
+            { title: "中文鉛字為什麼難", url: "topics/letterpress/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜排版與印刷",
+          courses: [
+            { title: "撿字", url: "topics/letterpress/lesson-11.html" },
+            { title: "排版", url: "topics/letterpress/lesson-12.html" },
+            { title: "校對與手民之誤", url: "topics/letterpress/lesson-13.html" },
+            { title: "印刷機", url: "topics/letterpress/lesson-14.html" },
+            { title: "報社的夜晚", url: "topics/letterpress/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜台灣的鉛字",
+          courses: [
+            { title: "台灣的第一份報紙", url: "topics/letterpress/lesson-16.html" },
+            { title: "戰後的報業與出版", url: "topics/letterpress/lesson-17.html" },
+            { title: "鑄字行與撿字工", url: "topics/letterpress/lesson-18.html" },
+            { title: "照相排版的衝擊", url: "topics/letterpress/lesson-19.html" },
+            { title: "最後的鑄字行", url: "topics/letterpress/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜之後",
+          courses: [
+            { title: "照相排版", url: "topics/letterpress/lesson-21.html" },
+            { title: "桌上出版", url: "topics/letterpress/lesson-22.html" },
+            { title: "數位字型與 Unicode", url: "topics/letterpress/lesson-23.html" },
+            { title: "活版印刷的文創復興", url: "topics/letterpress/lesson-24.html" },
+            { title: "排版的遺產", url: "topics/letterpress/lesson-25.html" },
+            { title: "總結", url: "topics/letterpress/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "steam-locomotive",
+      category: "tech",
+      title: "蒸汽火車：煤、水與鐵軌的兩百年",
+      description:
+        "紐科門與瓦特、高壓蒸汽與特里維西克、史蒂芬生與火箭號、利物浦—曼徹斯特鐵路、鐵路與標準時間；鍋爐與過熱器、汽缸與締切、動輪配置與台鐵命名、閥動裝置與排汽、熱效率；司機與司爐、煤與水、坡度與黏著、轉車台與彰化扇形車庫、鍋爐爆炸；劉銘傳與騰雲號、縱貫線、阿里山齒輪式機車、糖業五分車、柴油化與電氣化；世界的蒸汽退場、最後的蒸汽機車、觀光復駛、鐵道博物館與蒸汽的遺產。附汽缸締切、熱效率、煤水消耗與坡度牽引力四個互動練習。",
+      icon: "🚂",
+      url: "topics/steam-locomotive/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、機車與名詞",
+          icon: "📋",
+          url: "topics/steam-locomotive/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/steam-locomotive/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜蒸汽機",
+          courses: [
+            { title: "紐科門與瓦特", url: "topics/steam-locomotive/lesson-01.html" },
+            { title: "高壓蒸汽", url: "topics/steam-locomotive/lesson-02.html" },
+            { title: "史蒂芬生與火箭號", url: "topics/steam-locomotive/lesson-03.html" },
+            { title: "利物浦—曼徹斯特鐵路", url: "topics/steam-locomotive/lesson-04.html" },
+            { title: "鐵路與時間", url: "topics/steam-locomotive/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜機車怎麼動",
+          courses: [
+            { title: "鍋爐", url: "topics/steam-locomotive/lesson-06.html" },
+            { title: "汽缸與活塞", url: "topics/steam-locomotive/lesson-07.html" },
+            { title: "動輪配置", url: "topics/steam-locomotive/lesson-08.html" },
+            { title: "閥動裝置與排汽", url: "topics/steam-locomotive/lesson-09.html" },
+            { title: "熱效率", url: "topics/steam-locomotive/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜駕駛與維護",
+          courses: [
+            { title: "司機與司爐", url: "topics/steam-locomotive/lesson-11.html" },
+            { title: "煤與水", url: "topics/steam-locomotive/lesson-12.html" },
+            { title: "坡度、黏著與牽引力", url: "topics/steam-locomotive/lesson-13.html" },
+            { title: "轉車台與扇形車庫", url: "topics/steam-locomotive/lesson-14.html" },
+            { title: "鍋爐爆炸與安全", url: "topics/steam-locomotive/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜台灣的蒸汽火車",
+          courses: [
+            { title: "劉銘傳的鐵路", url: "topics/steam-locomotive/lesson-16.html" },
+            { title: "縱貫線", url: "topics/steam-locomotive/lesson-17.html" },
+            { title: "阿里山的齒輪式機車", url: "topics/steam-locomotive/lesson-18.html" },
+            { title: "糖業小火車", url: "topics/steam-locomotive/lesson-19.html" },
+            { title: "台灣蒸汽機車的退場", url: "topics/steam-locomotive/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜退場與保存",
+          courses: [
+            { title: "柴油化與電氣化", url: "topics/steam-locomotive/lesson-21.html" },
+            { title: "最後的蒸汽機車", url: "topics/steam-locomotive/lesson-22.html" },
+            { title: "觀光復駛", url: "topics/steam-locomotive/lesson-23.html" },
+            { title: "鐵道迷與博物館", url: "topics/steam-locomotive/lesson-24.html" },
+            { title: "蒸汽的遺產", url: "topics/steam-locomotive/lesson-25.html" },
+            { title: "總結", url: "topics/steam-locomotive/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "vacuum-tubes",
+      category: "tech",
+      title: "真空管：電子時代的發光玻璃管",
+      description:
+        "愛迪生效應、弗萊明二極管、德福雷斯特三極管、熱電子發射與真空管構造、放大與回授；長途電話與海底電纜、收音機、雷達與磁控管、映像管、振盪器與發射機；巨像、ENIAC、正反器與邏輯閘、故障率、水銀延遲線與威廉斯管；電晶體、數十億倍的差距、積體電路與摩爾定律、米格-25 的真空管、微波爐；吉他音箱的破音、發燒管機、仍在工作的真空管與光電倍增管、老收音機修復、真空通道電晶體。附三極管特性、放大電路、ENIAC 可靠度與元件比較四個互動練習。",
+      icon: "💡",
+      url: "topics/vacuum-tubes/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、種類與名詞",
+          icon: "📋",
+          url: "topics/vacuum-tubes/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/vacuum-tubes/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜電子的閥門",
+          courses: [
+            { title: "愛迪生效應", url: "topics/vacuum-tubes/lesson-01.html" },
+            { title: "弗萊明的二極管", url: "topics/vacuum-tubes/lesson-02.html" },
+            { title: "德福雷斯特的三極管", url: "topics/vacuum-tubes/lesson-03.html" },
+            { title: "熱電子發射與真空管構造", url: "topics/vacuum-tubes/lesson-04.html" },
+            { title: "放大", url: "topics/vacuum-tubes/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜真空管改變世界",
+          courses: [
+            { title: "長途電話", url: "topics/vacuum-tubes/lesson-06.html" },
+            { title: "收音機", url: "topics/vacuum-tubes/lesson-07.html" },
+            { title: "雷達與磁控管", url: "topics/vacuum-tubes/lesson-08.html" },
+            { title: "電視的映像管", url: "topics/vacuum-tubes/lesson-09.html" },
+            { title: "振盪器與發射機", url: "topics/vacuum-tubes/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜第一代電腦",
+          courses: [
+            { title: "巨像電腦", url: "topics/vacuum-tubes/lesson-11.html" },
+            { title: "ENIAC", url: "topics/vacuum-tubes/lesson-12.html" },
+            { title: "真空管當作開關", url: "topics/vacuum-tubes/lesson-13.html" },
+            { title: "故障率與維修", url: "topics/vacuum-tubes/lesson-14.html" },
+            { title: "記憶體", url: "topics/vacuum-tubes/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜被取代",
+          courses: [
+            { title: "電晶體", url: "topics/vacuum-tubes/lesson-16.html" },
+            { title: "真空管與電晶體", url: "topics/vacuum-tubes/lesson-17.html" },
+            { title: "積體電路", url: "topics/vacuum-tubes/lesson-18.html" },
+            { title: "蘇聯的真空管", url: "topics/vacuum-tubes/lesson-19.html" },
+            { title: "微波爐", url: "topics/vacuum-tubes/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜餘暉",
+          courses: [
+            { title: "吉他音箱", url: "topics/vacuum-tubes/lesson-21.html" },
+            { title: "發燒音響的管機", url: "topics/vacuum-tubes/lesson-22.html" },
+            { title: "仍在工作的真空管", url: "topics/vacuum-tubes/lesson-23.html" },
+            { title: "收藏與修復", url: "topics/vacuum-tubes/lesson-24.html" },
+            { title: "從真空管到奈米晶片", url: "topics/vacuum-tubes/lesson-25.html" },
+            { title: "總結", url: "topics/vacuum-tubes/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "radio-broadcasting",
+      category: "tech",
+      title: "收音機與廣播黃金時代：空中傳來的聲音",
+      description:
+        "馬可尼的無線電報、費森登的語音廣播、礦石收音機、調幅、LC 調諧；KDKA 與廣播的誕生、廣播網與 BBC、廣告與肥皂劇、《世界大戰》、爐邊談話與戰爭廣播；超外差、阿姆斯壯與調頻、短波與電離層、電晶體收音機、立體聲 FM；台北放送局、中廣與戰後電台、廣播劇講古與點播、兩岸廣播戰、地下電台與頻率開放；電視的衝擊、汽車與路況報導、數位廣播、Podcast 與災難時的收音機。附調幅調頻、調諧電路、收聽範圍與短波電離層四個互動練習。",
+      icon: "📻",
+      url: "topics/radio-broadcasting/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、波段與名詞",
+          icon: "📋",
+          url: "topics/radio-broadcasting/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/radio-broadcasting/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜無線電",
+          courses: [
+            { title: "馬可尼", url: "topics/radio-broadcasting/lesson-01.html" },
+            { title: "費森登", url: "topics/radio-broadcasting/lesson-02.html" },
+            { title: "礦石收音機", url: "topics/radio-broadcasting/lesson-03.html" },
+            { title: "調幅", url: "topics/radio-broadcasting/lesson-04.html" },
+            { title: "調諧電路", url: "topics/radio-broadcasting/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜廣播的誕生",
+          courses: [
+            { title: "KDKA", url: "topics/radio-broadcasting/lesson-06.html" },
+            { title: "廣播網與公共廣播", url: "topics/radio-broadcasting/lesson-07.html" },
+            { title: "廣告與贊助", url: "topics/radio-broadcasting/lesson-08.html" },
+            { title: "廣播劇與《世界大戰》", url: "topics/radio-broadcasting/lesson-09.html" },
+            { title: "爐邊談話與戰爭廣播", url: "topics/radio-broadcasting/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜技術進步",
+          courses: [
+            { title: "超外差收音機", url: "topics/radio-broadcasting/lesson-11.html" },
+            { title: "調頻廣播", url: "topics/radio-broadcasting/lesson-12.html" },
+            { title: "短波與電離層", url: "topics/radio-broadcasting/lesson-13.html" },
+            { title: "電晶體收音機", url: "topics/radio-broadcasting/lesson-14.html" },
+            { title: "立體聲調頻", url: "topics/radio-broadcasting/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜台灣的廣播",
+          courses: [
+            { title: "日治時期的放送局", url: "topics/radio-broadcasting/lesson-16.html" },
+            { title: "中廣與戰後廣播", url: "topics/radio-broadcasting/lesson-17.html" },
+            { title: "廣播劇、講古與點播", url: "topics/radio-broadcasting/lesson-18.html" },
+            { title: "兩岸的廣播戰", url: "topics/radio-broadcasting/lesson-19.html" },
+            { title: "地下電台與頻率開放", url: "topics/radio-broadcasting/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜之後",
+          courses: [
+            { title: "電視的衝擊", url: "topics/radio-broadcasting/lesson-21.html" },
+            { title: "汽車與通勤", url: "topics/radio-broadcasting/lesson-22.html" },
+            { title: "數位廣播與網路電台", url: "topics/radio-broadcasting/lesson-23.html" },
+            { title: "Podcast", url: "topics/radio-broadcasting/lesson-24.html" },
+            { title: "災難時的收音機", url: "topics/radio-broadcasting/lesson-25.html" },
+            { title: "總結", url: "topics/radio-broadcasting/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "projectors",
+      category: "tech",
+      title: "幻燈機、投影片與電影放映機：一起看的光",
+      description:
+        "暗箱與小孔成像、魔術燈籠、幽靈秀、透鏡與投影亮度、石灰光；盧米埃兄弟、十字輪與間歇運動、遮光葉片與閃爍、碳弧燈、硝酸片的火災；換捲提示點、片盤系統、寬銀幕與 IMAX、露天電影、二輪戲院與手繪看板；柯達旋轉式幻燈機、OHP 與透明投影片、實物投影機、8 毫米家庭電影、視聽教育；LCD 與 DLP、電影院的數位化、PowerPoint、膠卷保存與台語片修復、懷舊放映。附投影距離、十字輪、遮光葉片與環境光對比四個互動練習。",
+      icon: "📽️",
+      url: "topics/projectors/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、格式與名詞",
+          icon: "📋",
+          url: "topics/projectors/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/projectors/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜光的魔術",
+          courses: [
+            { title: "暗箱", url: "topics/projectors/lesson-01.html" },
+            { title: "魔術燈籠", url: "topics/projectors/lesson-02.html" },
+            { title: "幽靈秀", url: "topics/projectors/lesson-03.html" },
+            { title: "透鏡與投影原理", url: "topics/projectors/lesson-04.html" },
+            { title: "光源", url: "topics/projectors/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜電影放映",
+          courses: [
+            { title: "盧米埃兄弟", url: "topics/projectors/lesson-06.html" },
+            { title: "間歇運動與十字輪", url: "topics/projectors/lesson-07.html" },
+            { title: "遮光葉片與閃爍", url: "topics/projectors/lesson-08.html" },
+            { title: "碳弧燈", url: "topics/projectors/lesson-09.html" },
+            { title: "硝酸片的火災", url: "topics/projectors/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜放映師",
+          courses: [
+            { title: "換捲", url: "topics/projectors/lesson-11.html" },
+            { title: "片盤系統", url: "topics/projectors/lesson-12.html" },
+            { title: "寬銀幕與 70 毫米", url: "topics/projectors/lesson-13.html" },
+            { title: "露天電影與廟口電影", url: "topics/projectors/lesson-14.html" },
+            { title: "二輪戲院", url: "topics/projectors/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜教室與會議室",
+          courses: [
+            { title: "柯達旋轉式幻燈機", url: "topics/projectors/lesson-16.html" },
+            { title: "OHP 與透明投影片", url: "topics/projectors/lesson-17.html" },
+            { title: "實物投影機", url: "topics/projectors/lesson-18.html" },
+            { title: "家庭電影與 8 毫米", url: "topics/projectors/lesson-19.html" },
+            { title: "視聽教育", url: "topics/projectors/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜數位投影",
+          courses: [
+            { title: "LCD 與 DLP 投影機", url: "topics/projectors/lesson-21.html" },
+            { title: "電影院的數位化", url: "topics/projectors/lesson-22.html" },
+            { title: "PowerPoint", url: "topics/projectors/lesson-23.html" },
+            { title: "膠卷電影的保存", url: "topics/projectors/lesson-24.html" },
+            { title: "懷舊放映", url: "topics/projectors/lesson-25.html" },
+            { title: "總結", url: "topics/projectors/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "card-catalog-microfilm",
+      category: "tech",
+      title: "卡片目錄與縮微膠片：搜尋引擎之前的檢索",
+      description:
+        "亞歷山大圖書館與《書目》、七略與經史子集、書本式目錄、卡片目錄的誕生、排卡規則；杜威十進分類法、國會圖書館分類法、中國圖書分類法、主題詞與控制詞彙、索書號；巴黎圍城的縮微鴿信、縮微捲片與單片、報紙保存的爭議、閱讀機、各種媒體的壽命；參考館員、期刊索引與 PubMed、引文索引與 PageRank、打孔卡檢索、館際合作與 WorldCat；MARC 與線上目錄、卡片目錄的退場、數位典藏、資訊素養與北極程式碼保險庫。附排卡規則、分類號、縮微容量與媒體壽命四個互動練習。",
+      icon: "🗂️",
+      url: "topics/card-catalog-microfilm/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、分類與名詞",
+          icon: "📋",
+          url: "topics/card-catalog-microfilm/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/card-catalog-microfilm/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜整理知識",
+          courses: [
+            { title: "亞歷山大圖書館與卷軸", url: "topics/card-catalog-microfilm/lesson-01.html" },
+            { title: "中國的目錄學", url: "topics/card-catalog-microfilm/lesson-02.html" },
+            { title: "書本式目錄", url: "topics/card-catalog-microfilm/lesson-03.html" },
+            { title: "卡片目錄的誕生", url: "topics/card-catalog-microfilm/lesson-04.html" },
+            { title: "卡片的格式與排列", url: "topics/card-catalog-microfilm/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜分類法",
+          courses: [
+            { title: "杜威十進分類法", url: "topics/card-catalog-microfilm/lesson-06.html" },
+            { title: "美國國會圖書館分類法", url: "topics/card-catalog-microfilm/lesson-07.html" },
+            { title: "中國圖書分類法", url: "topics/card-catalog-microfilm/lesson-08.html" },
+            { title: "主題詞與檢索", url: "topics/card-catalog-microfilm/lesson-09.html" },
+            { title: "索書號與書架排列", url: "topics/card-catalog-microfilm/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜縮微膠片",
+          courses: [
+            { title: "巴黎圍城的鴿子郵件", url: "topics/card-catalog-microfilm/lesson-11.html" },
+            { title: "縮微捲片與縮微單片", url: "topics/card-catalog-microfilm/lesson-12.html" },
+            { title: "報紙與檔案保存", url: "topics/card-catalog-microfilm/lesson-13.html" },
+            { title: "閱讀機", url: "topics/card-catalog-microfilm/lesson-14.html" },
+            { title: "保存年限", url: "topics/card-catalog-microfilm/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜檢索的工作",
+          courses: [
+            { title: "參考館員", url: "topics/card-catalog-microfilm/lesson-16.html" },
+            { title: "期刊索引", url: "topics/card-catalog-microfilm/lesson-17.html" },
+            { title: "引文索引", url: "topics/card-catalog-microfilm/lesson-18.html" },
+            { title: "打孔卡檢索", url: "topics/card-catalog-microfilm/lesson-19.html" },
+            { title: "館際合作", url: "topics/card-catalog-microfilm/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜線上之後",
+          courses: [
+            { title: "機讀編目與線上目錄", url: "topics/card-catalog-microfilm/lesson-21.html" },
+            { title: "卡片目錄的退場", url: "topics/card-catalog-microfilm/lesson-22.html" },
+            { title: "數位化與數位典藏", url: "topics/card-catalog-microfilm/lesson-23.html" },
+            { title: "搜尋引擎時代的圖書館", url: "topics/card-catalog-microfilm/lesson-24.html" },
+            { title: "縮微膠片還沒死", url: "topics/card-catalog-microfilm/lesson-25.html" },
+            { title: "總結", url: "topics/card-catalog-microfilm/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "concorde",
+      category: "tech",
+      title: "協和號與超音速客機：比聲音更快的旅行",
+      description:
+        "音速與馬赫數、葉格突破音障、震波與音爆、波阻與面積律、熱障；英法條約、三角翼與渦流升力、下垂機鼻、奧林巴斯引擎與後燃器、燃油轉移；蘇聯圖-144、美國波音 2707、巴黎航展墜機、音爆禁令、石油危機；1976 年首航、三個半小時橫越大西洋、票價與乘客、維修與經濟、紀錄與文化；2000 年巴黎空難、2003 年退役、沒有後繼的原因、X-59 低音爆研究與新一代嘗試。附馬赫錐、熱障、航程時差與每人燃油四個互動練習。",
+      icon: "✈️",
+      url: "topics/concorde/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、規格與名詞",
+          icon: "📋",
+          url: "topics/concorde/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/concorde/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜突破音障",
+          courses: [
+            { title: "音速與馬赫數", url: "topics/concorde/lesson-01.html" },
+            { title: "突破音障", url: "topics/concorde/lesson-02.html" },
+            { title: "震波與音爆", url: "topics/concorde/lesson-03.html" },
+            { title: "超音速的阻力", url: "topics/concorde/lesson-04.html" },
+            { title: "熱障", url: "topics/concorde/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜協和號誕生",
+          courses: [
+            { title: "英法合作", url: "topics/concorde/lesson-06.html" },
+            { title: "三角翼", url: "topics/concorde/lesson-07.html" },
+            { title: "下垂機鼻", url: "topics/concorde/lesson-08.html" },
+            { title: "奧林巴斯引擎與後燃器", url: "topics/concorde/lesson-09.html" },
+            { title: "燃油轉移系統", url: "topics/concorde/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜對手",
+          courses: [
+            { title: "蘇聯的圖-144", url: "topics/concorde/lesson-11.html" },
+            { title: "美國的 SST 計畫", url: "topics/concorde/lesson-12.html" },
+            { title: "巴黎航展的墜機", url: "topics/concorde/lesson-13.html" },
+            { title: "音爆禁令", url: "topics/concorde/lesson-14.html" },
+            { title: "石油危機", url: "topics/concorde/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜服役",
+          courses: [
+            { title: "1976 年的首航", url: "topics/concorde/lesson-16.html" },
+            { title: "三個半小時橫越大西洋", url: "topics/concorde/lesson-17.html" },
+            { title: "票價與乘客", url: "topics/concorde/lesson-18.html" },
+            { title: "維修與經濟", url: "topics/concorde/lesson-19.html" },
+            { title: "協和號的紀錄與文化", url: "topics/concorde/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜退場",
+          courses: [
+            { title: "2000 年巴黎空難", url: "topics/concorde/lesson-21.html" },
+            { title: "2003 年退役", url: "topics/concorde/lesson-22.html" },
+            { title: "為什麼沒有後繼機種", url: "topics/concorde/lesson-23.html" },
+            { title: "低音爆研究", url: "topics/concorde/lesson-24.html" },
+            { title: "新一代超音速客機", url: "topics/concorde/lesson-25.html" },
+            { title: "總結", url: "topics/concorde/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "pneumatic-pigeon",
+      category: "tech",
+      title: "氣送管與信鴿：用翅膀與空氣傳遞訊息",
+      description:
+        "古代鴿信與飛奴、鴿子如何找路、路透的鴿子、巴黎圍城縮微鴿郵、一戰英雄鴿；二戰鴿子與迪金勳章、鴿子相機、賽鴿運動、台灣賽鴿與海翔、導航研究；氣送管原理、倫敦氣動鐵路、巴黎小藍信與布拉格、紐約地下郵件管、電報局與現金鐵路；醫院檢體、得來速銀行、工廠與超市、速度與限制、超迴路列車；電話與電子郵件、最後的城市氣送管、城市鴿子、最後一哩與「一連串的管子」。附鴿子歸巢、氣送管物理、城市網路路由與傳訊方式比較四個互動練習。",
+      icon: "📨",
+      url: "topics/pneumatic-pigeon/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、數字與名詞",
+          icon: "📋",
+          url: "topics/pneumatic-pigeon/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/pneumatic-pigeon/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜信鴿",
+          courses: [
+            { title: "古代的鴿信", url: "topics/pneumatic-pigeon/lesson-01.html" },
+            { title: "鴿子如何找到回家的路", url: "topics/pneumatic-pigeon/lesson-02.html" },
+            { title: "路透的鴿子", url: "topics/pneumatic-pigeon/lesson-03.html" },
+            { title: "巴黎圍城的鴿郵", url: "topics/pneumatic-pigeon/lesson-04.html" },
+            { title: "一戰的英雄鴿", url: "topics/pneumatic-pigeon/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜軍鴿與賽鴿",
+          courses: [
+            { title: "二戰的鴿子", url: "topics/pneumatic-pigeon/lesson-06.html" },
+            { title: "鴿子相機", url: "topics/pneumatic-pigeon/lesson-07.html" },
+            { title: "賽鴿運動", url: "topics/pneumatic-pigeon/lesson-08.html" },
+            { title: "台灣的賽鴿", url: "topics/pneumatic-pigeon/lesson-09.html" },
+            { title: "鴿子導航的研究", url: "topics/pneumatic-pigeon/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜氣送管",
+          courses: [
+            { title: "氣送管的原理", url: "topics/pneumatic-pigeon/lesson-11.html" },
+            { title: "倫敦的氣送管", url: "topics/pneumatic-pigeon/lesson-12.html" },
+            { title: "巴黎、柏林與布拉格", url: "topics/pneumatic-pigeon/lesson-13.html" },
+            { title: "紐約的地下郵件管", url: "topics/pneumatic-pigeon/lesson-14.html" },
+            { title: "電報局、交易所與百貨公司", url: "topics/pneumatic-pigeon/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜仍在使用",
+          courses: [
+            { title: "醫院的氣送管", url: "topics/pneumatic-pigeon/lesson-16.html" },
+            { title: "銀行的得來速", url: "topics/pneumatic-pigeon/lesson-17.html" },
+            { title: "工廠與超市", url: "topics/pneumatic-pigeon/lesson-18.html" },
+            { title: "速度與限制", url: "topics/pneumatic-pigeon/lesson-19.html" },
+            { title: "超迴路列車", url: "topics/pneumatic-pigeon/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜退場",
+          courses: [
+            { title: "電話與電子郵件", url: "topics/pneumatic-pigeon/lesson-21.html" },
+            { title: "最後的城市氣送管", url: "topics/pneumatic-pigeon/lesson-22.html" },
+            { title: "鴿子的現在", url: "topics/pneumatic-pigeon/lesson-23.html" },
+            { title: "最後一哩", url: "topics/pneumatic-pigeon/lesson-24.html" },
+            { title: "從實體訊息到數位訊息", url: "topics/pneumatic-pigeon/lesson-25.html" },
+            { title: "總結", url: "topics/pneumatic-pigeon/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "pda-blackberry",
+      category: "tech",
+      title: "PDA 與黑莓機：智慧型手機之前的掌上裝置",
+      description:
+        "電子記事本與 Psion、蘋果 Newton、Palm Pilot 與木塊原型、Graffiti 單筆畫、HotSync 同步；Windows CE 與 Pocket PC、電阻式觸控與觸控筆、紅外線射名片、台灣代工與宏達電、智慧型手機雛形；RIM 與雙向傳呼機、全鍵盤與軌跡球、推送郵件、BBM、企業安全與加密；CrackBerry、總統的黑莓機、2011 年服務中斷、諾基亞與 Symbian、台灣手機品牌；iPhone、App Store 與生態系、黑莓的衰落、實體鍵盤懷舊與掌上裝置的遺產。附單筆畫手寫、打字速度、推送與輪詢、作業系統市占率四個互動練習。",
+      icon: "📱",
+      url: "topics/pda-blackberry/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、名詞與比較",
+          icon: "📋",
+          url: "topics/pda-blackberry/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/pda-blackberry/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜掌上電腦",
+          courses: [
+            { title: "電子記事本", url: "topics/pda-blackberry/lesson-01.html" },
+            { title: "蘋果 Newton", url: "topics/pda-blackberry/lesson-02.html" },
+            { title: "Palm Pilot", url: "topics/pda-blackberry/lesson-03.html" },
+            { title: "Graffiti 手寫", url: "topics/pda-blackberry/lesson-04.html" },
+            { title: "同步底座", url: "topics/pda-blackberry/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜PDA 時代",
+          courses: [
+            { title: "Windows CE 與 Pocket PC", url: "topics/pda-blackberry/lesson-06.html" },
+            { title: "觸控筆與電阻式螢幕", url: "topics/pda-blackberry/lesson-07.html" },
+            { title: "紅外線傳輸", url: "topics/pda-blackberry/lesson-08.html" },
+            { title: "台灣廠商的代工", url: "topics/pda-blackberry/lesson-09.html" },
+            { title: "智慧型手機的雛形", url: "topics/pda-blackberry/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜黑莓機",
+          courses: [
+            { title: "RIM 與雙向傳呼機", url: "topics/pda-blackberry/lesson-11.html" },
+            { title: "全鍵盤與軌跡球", url: "topics/pda-blackberry/lesson-12.html" },
+            { title: "推送郵件", url: "topics/pda-blackberry/lesson-13.html" },
+            { title: "BBM", url: "topics/pda-blackberry/lesson-14.html" },
+            { title: "企業安全與加密", url: "topics/pda-blackberry/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜巔峰",
+          courses: [
+            { title: "黑莓上癮", url: "topics/pda-blackberry/lesson-16.html" },
+            { title: "總統的黑莓機", url: "topics/pda-blackberry/lesson-17.html" },
+            { title: "2011 年的服務中斷", url: "topics/pda-blackberry/lesson-18.html" },
+            { title: "諾基亞與 Symbian", url: "topics/pda-blackberry/lesson-19.html" },
+            { title: "台灣的智慧型手機品牌", url: "topics/pda-blackberry/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜退場",
+          courses: [
+            { title: "2007 年的 iPhone", url: "topics/pda-blackberry/lesson-21.html" },
+            { title: "電容式觸控與 App Store", url: "topics/pda-blackberry/lesson-22.html" },
+            { title: "黑莓的衰落", url: "topics/pda-blackberry/lesson-23.html" },
+            { title: "實體鍵盤的懷舊", url: "topics/pda-blackberry/lesson-24.html" },
+            { title: "掌上裝置的遺產", url: "topics/pda-blackberry/lesson-25.html" },
+            { title: "總結", url: "topics/pda-blackberry/lesson-26.html" },
+          ],
+        },
+      ],
     }
   ]
 };
