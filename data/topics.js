@@ -40628,6 +40628,82 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "radio-broadcasting",
+      category: "tech",
+      title: "收音機與廣播黃金時代：空中傳來的聲音",
+      description:
+        "馬可尼的無線電報、費森登的語音廣播、礦石收音機、調幅、LC 調諧；KDKA 與廣播的誕生、廣播網與 BBC、廣告與肥皂劇、《世界大戰》、爐邊談話與戰爭廣播；超外差、阿姆斯壯與調頻、短波與電離層、電晶體收音機、立體聲 FM；台北放送局、中廣與戰後電台、廣播劇講古與點播、兩岸廣播戰、地下電台與頻率開放；電視的衝擊、汽車與路況報導、數位廣播、Podcast 與災難時的收音機。附調幅調頻、調諧電路、收聽範圍與短波電離層四個互動練習。",
+      icon: "📻",
+      url: "topics/radio-broadcasting/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、波段與名詞",
+          icon: "📋",
+          url: "topics/radio-broadcasting/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/radio-broadcasting/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜無線電",
+          courses: [
+            { title: "馬可尼", url: "topics/radio-broadcasting/lesson-01.html" },
+            { title: "費森登", url: "topics/radio-broadcasting/lesson-02.html" },
+            { title: "礦石收音機", url: "topics/radio-broadcasting/lesson-03.html" },
+            { title: "調幅", url: "topics/radio-broadcasting/lesson-04.html" },
+            { title: "調諧電路", url: "topics/radio-broadcasting/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜廣播的誕生",
+          courses: [
+            { title: "KDKA", url: "topics/radio-broadcasting/lesson-06.html" },
+            { title: "廣播網與公共廣播", url: "topics/radio-broadcasting/lesson-07.html" },
+            { title: "廣告與贊助", url: "topics/radio-broadcasting/lesson-08.html" },
+            { title: "廣播劇與《世界大戰》", url: "topics/radio-broadcasting/lesson-09.html" },
+            { title: "爐邊談話與戰爭廣播", url: "topics/radio-broadcasting/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜技術進步",
+          courses: [
+            { title: "超外差收音機", url: "topics/radio-broadcasting/lesson-11.html" },
+            { title: "調頻廣播", url: "topics/radio-broadcasting/lesson-12.html" },
+            { title: "短波與電離層", url: "topics/radio-broadcasting/lesson-13.html" },
+            { title: "電晶體收音機", url: "topics/radio-broadcasting/lesson-14.html" },
+            { title: "立體聲調頻", url: "topics/radio-broadcasting/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜台灣的廣播",
+          courses: [
+            { title: "日治時期的放送局", url: "topics/radio-broadcasting/lesson-16.html" },
+            { title: "中廣與戰後廣播", url: "topics/radio-broadcasting/lesson-17.html" },
+            { title: "廣播劇、講古與點播", url: "topics/radio-broadcasting/lesson-18.html" },
+            { title: "兩岸的廣播戰", url: "topics/radio-broadcasting/lesson-19.html" },
+            { title: "地下電台與頻率開放", url: "topics/radio-broadcasting/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜之後",
+          courses: [
+            { title: "電視的衝擊", url: "topics/radio-broadcasting/lesson-21.html" },
+            { title: "汽車與通勤", url: "topics/radio-broadcasting/lesson-22.html" },
+            { title: "數位廣播與網路電台", url: "topics/radio-broadcasting/lesson-23.html" },
+            { title: "Podcast", url: "topics/radio-broadcasting/lesson-24.html" },
+            { title: "災難時的收音機", url: "topics/radio-broadcasting/lesson-25.html" },
+            { title: "總結", url: "topics/radio-broadcasting/lesson-26.html" },
+          ],
+        },
+      ],
     }
   ]
 };
