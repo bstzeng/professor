@@ -41387,6 +41387,100 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "tea-coffee",
+      category: "life",
+      title: "茶與咖啡：從葉子、豆子到一杯飲料",
+      description:
+        "茶樹品種、發酵光譜、製茶流程、茶葉外形與茶湯顏色；高山烏龍、凍頂、文山包種、東方美人、木柵鐵觀音、日月潭紅茶與其他台灣茶；中國六大茶類、龍井碧螺春普洱、日本茶、大吉嶺阿薩姆錫蘭、花草茶；泡茶三變數、茶具與珍珠奶茶；咖啡果與品種、處理法、烘焙度、產區與台灣咖啡；研磨與萃取、手沖、法壓、愛樂壓、虹吸、摩卡壺、義式濃縮；咖啡飲品、冷萃、咖啡因與品嚐。附插圖與發酵烘焙色階、飲品調配器、沖煮計算機、認茶認咖啡測驗四個互動練習。",
+      icon: "☕",
+      url: "topics/tea-coffee/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "台灣茶、沖煮參數與飲品比例",
+          icon: "📋",
+          url: "topics/tea-coffee/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/tea-coffee/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜茶的基礎",
+          courses: [
+            { title: "茶從哪裡來", url: "topics/tea-coffee/lesson-01.html" },
+            { title: "發酵程度光譜", url: "topics/tea-coffee/lesson-02.html" },
+            { title: "製茶流程", url: "topics/tea-coffee/lesson-03.html" },
+            { title: "看茶葉外形", url: "topics/tea-coffee/lesson-04.html" },
+            { title: "看茶湯顏色", url: "topics/tea-coffee/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜台灣茶",
+          courses: [
+            { title: "高山烏龍", url: "topics/tea-coffee/lesson-06.html" },
+            { title: "凍頂烏龍", url: "topics/tea-coffee/lesson-07.html" },
+            { title: "文山包種", url: "topics/tea-coffee/lesson-08.html" },
+            { title: "東方美人", url: "topics/tea-coffee/lesson-09.html" },
+            { title: "木柵鐵觀音", url: "topics/tea-coffee/lesson-10.html" },
+            { title: "日月潭紅茶", url: "topics/tea-coffee/lesson-11.html" },
+            { title: "蜜香紅茶、碧螺春與其他台灣茶", url: "topics/tea-coffee/lesson-12.html" },
+          ],
+        },
+        {
+          title: "模組 C｜世界的茶",
+          courses: [
+            { title: "中國六大茶類", url: "topics/tea-coffee/lesson-13.html" },
+            { title: "龍井、碧螺春與普洱", url: "topics/tea-coffee/lesson-14.html" },
+            { title: "日本茶", url: "topics/tea-coffee/lesson-15.html" },
+            { title: "印度與斯里蘭卡紅茶", url: "topics/tea-coffee/lesson-16.html" },
+            { title: "花草茶與調味茶", url: "topics/tea-coffee/lesson-17.html" },
+          ],
+        },
+        {
+          title: "模組 D｜泡茶與飲茶文化",
+          courses: [
+            { title: "水溫、茶量與時間", url: "topics/tea-coffee/lesson-18.html" },
+            { title: "茶具", url: "topics/tea-coffee/lesson-19.html" },
+            { title: "珍珠奶茶與手搖飲", url: "topics/tea-coffee/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜咖啡的基礎",
+          courses: [
+            { title: "咖啡樹與咖啡果", url: "topics/tea-coffee/lesson-21.html" },
+            { title: "生豆處理法", url: "topics/tea-coffee/lesson-22.html" },
+            { title: "烘焙度", url: "topics/tea-coffee/lesson-23.html" },
+            { title: "產區風味地圖", url: "topics/tea-coffee/lesson-24.html" },
+            { title: "台灣咖啡", url: "topics/tea-coffee/lesson-25.html" },
+          ],
+        },
+        {
+          title: "模組 F｜咖啡的沖煮",
+          courses: [
+            { title: "研磨粗細與萃取", url: "topics/tea-coffee/lesson-26.html" },
+            { title: "手沖與濾杯", url: "topics/tea-coffee/lesson-27.html" },
+            { title: "其他沖煮器具", url: "topics/tea-coffee/lesson-28.html" },
+            { title: "義式濃縮的原理", url: "topics/tea-coffee/lesson-29.html" },
+          ],
+        },
+        {
+          title: "模組 G｜咖啡飲品與比較",
+          courses: [
+            { title: "濃縮咖啡家族", url: "topics/tea-coffee/lesson-30.html" },
+            { title: "冷萃與冰滴", url: "topics/tea-coffee/lesson-31.html" },
+            { title: "咖啡因：茶與咖啡哪個多", url: "topics/tea-coffee/lesson-32.html" },
+            { title: "怎麼品嚐", url: "topics/tea-coffee/lesson-33.html" },
+            { title: "總結", url: "topics/tea-coffee/lesson-34.html" },
+          ],
+        },
+      ],
     }
   ]
 };
