@@ -41287,6 +41287,106 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "dog-cat-breeds",
+      category: "life",
+      title: "狗與貓的品種：從外型認出牠是誰",
+      description:
+        "品種是什麼、看體型比例、耳朵、臉型、毛型毛色與尾巴；貴賓、博美、吉娃娃、約克夏、馬爾濟斯、西施、北京犬、法鬥、巴哥、臘腸、柯基；柴犬、秋田、米格魯、邊境牧羊犬、鬥牛犬、雪納瑞、比熊；黃金獵犬、拉布拉多、哈士奇、阿拉斯加、德國牧羊犬、杜賓、羅威那、薩摩耶、大白熊、伯恩山、大丹狗；台灣犬與米克斯；米克斯貓、英短、美短、波斯、異國短毛、布偶、緬因、摺耳、暹羅、東方、俄羅斯藍貓、孟加拉、無毛貓與曼赤肯；遺傳疾病、選擇與認養。每個品種附特徵插畫，並有剪影測驗、特徵篩選器、體型比較與生活適合度四個互動練習。",
+      icon: "🐾",
+      url: "topics/dog-cat-breeds/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "原產地、體型與壽命",
+          icon: "📋",
+          url: "topics/dog-cat-breeds/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/dog-cat-breeds/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜怎麼認品種",
+          courses: [
+            { title: "品種是什麼", url: "topics/dog-cat-breeds/lesson-01.html" },
+            { title: "看體型與比例", url: "topics/dog-cat-breeds/lesson-02.html" },
+            { title: "看耳朵", url: "topics/dog-cat-breeds/lesson-03.html" },
+            { title: "看臉型", url: "topics/dog-cat-breeds/lesson-04.html" },
+            { title: "看毛型與毛色", url: "topics/dog-cat-breeds/lesson-05.html" },
+            { title: "看尾巴", url: "topics/dog-cat-breeds/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 B｜小型犬",
+          courses: [
+            { title: "貴賓犬", url: "topics/dog-cat-breeds/lesson-07.html" },
+            { title: "博美犬", url: "topics/dog-cat-breeds/lesson-08.html" },
+            { title: "吉娃娃", url: "topics/dog-cat-breeds/lesson-09.html" },
+            { title: "約克夏與馬爾濟斯", url: "topics/dog-cat-breeds/lesson-10.html" },
+            { title: "西施與北京犬", url: "topics/dog-cat-breeds/lesson-11.html" },
+            { title: "法國鬥牛犬與巴哥", url: "topics/dog-cat-breeds/lesson-12.html" },
+            { title: "臘腸犬", url: "topics/dog-cat-breeds/lesson-13.html" },
+            { title: "柯基犬", url: "topics/dog-cat-breeds/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 C｜中型犬",
+          courses: [
+            { title: "柴犬與秋田犬", url: "topics/dog-cat-breeds/lesson-15.html" },
+            { title: "米格魯", url: "topics/dog-cat-breeds/lesson-16.html" },
+            { title: "邊境牧羊犬", url: "topics/dog-cat-breeds/lesson-17.html" },
+            { title: "鬥牛犬家族", url: "topics/dog-cat-breeds/lesson-18.html" },
+            { title: "雪納瑞與比熊", url: "topics/dog-cat-breeds/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 D｜大型犬",
+          courses: [
+            { title: "黃金獵犬與拉布拉多", url: "topics/dog-cat-breeds/lesson-20.html" },
+            { title: "哈士奇與阿拉斯加", url: "topics/dog-cat-breeds/lesson-21.html" },
+            { title: "德國牧羊犬", url: "topics/dog-cat-breeds/lesson-22.html" },
+            { title: "杜賓與羅威那", url: "topics/dog-cat-breeds/lesson-23.html" },
+            { title: "薩摩耶、大白熊、伯恩山與大丹狗", url: "topics/dog-cat-breeds/lesson-24.html" },
+          ],
+        },
+        {
+          title: "模組 E｜台灣犬與米克斯",
+          courses: [
+            { title: "台灣犬", url: "topics/dog-cat-breeds/lesson-25.html" },
+            { title: "米克斯", url: "topics/dog-cat-breeds/lesson-26.html" },
+          ],
+        },
+        {
+          title: "模組 F｜貓",
+          courses: [
+            { title: "怎麼認貓", url: "topics/dog-cat-breeds/lesson-27.html" },
+            { title: "米克斯貓與台灣街貓", url: "topics/dog-cat-breeds/lesson-28.html" },
+            { title: "英國短毛貓與美國短毛貓", url: "topics/dog-cat-breeds/lesson-29.html" },
+            { title: "波斯貓與異國短毛貓", url: "topics/dog-cat-breeds/lesson-30.html" },
+            { title: "布偶貓與緬因貓", url: "topics/dog-cat-breeds/lesson-31.html" },
+            { title: "蘇格蘭摺耳貓", url: "topics/dog-cat-breeds/lesson-32.html" },
+            { title: "暹羅貓與東方系", url: "topics/dog-cat-breeds/lesson-33.html" },
+            { title: "俄羅斯藍貓與孟加拉貓", url: "topics/dog-cat-breeds/lesson-34.html" },
+            { title: "無毛貓與曼赤肯", url: "topics/dog-cat-breeds/lesson-35.html" },
+          ],
+        },
+        {
+          title: "模組 G｜飼養與責任",
+          courses: [
+            { title: "品種與遺傳疾病", url: "topics/dog-cat-breeds/lesson-36.html" },
+            { title: "選擇適合自己的狗或貓", url: "topics/dog-cat-breeds/lesson-37.html" },
+            { title: "認養不棄養", url: "topics/dog-cat-breeds/lesson-38.html" },
+            { title: "混種與健康", url: "topics/dog-cat-breeds/lesson-39.html" },
+            { title: "總結", url: "topics/dog-cat-breeds/lesson-40.html" },
+          ],
+        },
+      ],
     }
   ]
 };
