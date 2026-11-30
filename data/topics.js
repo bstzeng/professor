@@ -41481,6 +41481,102 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "red-alert-2",
+      category: "gameguide",
+      title: "紅色警戒 2：戰略與戰術（含尤里的復仇）",
+      description:
+        "遊戲背景、操作、經濟、電力與偵察；盟軍兵種、五國特色、開局與超時空、天氣控制；蘇軍兵種、四國特色、坦克海與鐵幕、核彈；兵種相剋、工程師、快攻、騷擾採礦車、微操、空軍、海戰與超級武器；尤里的復仇的尤里陣營、新兵種與對抗方法；對戰地圖、一對一節奏、團隊戰、對電腦與戰役；觀戰檢討、社群與進步路線。附科技樹、相剋、地圖與基地布局示意圖，以及兵種相剋查詢、建造順序模擬、電力計算機與戰鬥模擬四個互動練習。",
+      icon: "🎮",
+      url: "topics/red-alert-2/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "單位、建築與超級武器",
+          icon: "📋",
+          url: "topics/red-alert-2/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/red-alert-2/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜基礎",
+          courses: [
+            { title: "遊戲背景與兩大陣營", url: "topics/red-alert-2/lesson-01.html" },
+            { title: "介面、快捷鍵與操作習慣", url: "topics/red-alert-2/lesson-02.html" },
+            { title: "經濟系統", url: "topics/red-alert-2/lesson-03.html" },
+            { title: "電力與建築順序", url: "topics/red-alert-2/lesson-04.html" },
+            { title: "偵察與地圖控制", url: "topics/red-alert-2/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜盟軍",
+          courses: [
+            { title: "盟軍基本兵種", url: "topics/red-alert-2/lesson-06.html" },
+            { title: "盟軍進階兵種", url: "topics/red-alert-2/lesson-07.html" },
+            { title: "盟軍五國", url: "topics/red-alert-2/lesson-08.html" },
+            { title: "盟軍的開局", url: "topics/red-alert-2/lesson-09.html" },
+            { title: "超時空傳送儀與天氣控制機", url: "topics/red-alert-2/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜蘇軍",
+          courses: [
+            { title: "蘇軍基本兵種", url: "topics/red-alert-2/lesson-11.html" },
+            { title: "蘇軍進階兵種", url: "topics/red-alert-2/lesson-12.html" },
+            { title: "蘇軍四國", url: "topics/red-alert-2/lesson-13.html" },
+            { title: "蘇軍的開局與坦克海", url: "topics/red-alert-2/lesson-14.html" },
+            { title: "鐵幕裝置與核彈發射井", url: "topics/red-alert-2/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜戰術",
+          courses: [
+            { title: "兵種相剋表", url: "topics/red-alert-2/lesson-16.html" },
+            { title: "工程師搶建築", url: "topics/red-alert-2/lesson-17.html" },
+            { title: "快攻與防快攻", url: "topics/red-alert-2/lesson-18.html" },
+            { title: "騷擾採礦車", url: "topics/red-alert-2/lesson-19.html" },
+            { title: "坦克大戰的微操作", url: "topics/red-alert-2/lesson-20.html" },
+            { title: "空軍與防空", url: "topics/red-alert-2/lesson-21.html" },
+            { title: "海戰與兩棲作戰", url: "topics/red-alert-2/lesson-22.html" },
+            { title: "超級武器的使用時機與防禦", url: "topics/red-alert-2/lesson-23.html" },
+          ],
+        },
+        {
+          title: "模組 E｜尤里的復仇",
+          courses: [
+            { title: "尤里陣營", url: "topics/red-alert-2/lesson-24.html" },
+            { title: "尤里的兵種", url: "topics/red-alert-2/lesson-25.html" },
+            { title: "資料片的新兵種", url: "topics/red-alert-2/lesson-26.html" },
+            { title: "對抗尤里的方法", url: "topics/red-alert-2/lesson-27.html" },
+            { title: "新的超級武器", url: "topics/red-alert-2/lesson-28.html" },
+          ],
+        },
+        {
+          title: "模組 F｜對戰與地圖",
+          courses: [
+            { title: "常見的對戰地圖與地形", url: "topics/red-alert-2/lesson-29.html" },
+            { title: "一對一的節奏", url: "topics/red-alert-2/lesson-30.html" },
+            { title: "二對二與團隊配合", url: "topics/red-alert-2/lesson-31.html" },
+            { title: "對電腦 AI 的打法", url: "topics/red-alert-2/lesson-32.html" },
+            { title: "戰役模式的攻略重點", url: "topics/red-alert-2/lesson-33.html" },
+          ],
+        },
+        {
+          title: "模組 G｜進階",
+          courses: [
+            { title: "觀戰與檢討", url: "topics/red-alert-2/lesson-34.html" },
+            { title: "社群、模組與線上對戰", url: "topics/red-alert-2/lesson-35.html" },
+            { title: "總結", url: "topics/red-alert-2/lesson-36.html" },
+          ],
+        },
+      ],
     }
   ]
 };
