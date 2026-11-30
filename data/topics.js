@@ -41084,6 +41084,107 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "taiwan-car-brands",
+      category: "life",
+      title: "台灣常見的汽車品牌：車標、車型與價格",
+      description:
+        "台灣車市概況、車身類型、價格怎麼看、車標設計語言與動力類型；Toyota、Lexus、Honda、Nissan、Mazda、Mitsubishi、中華汽車、Subaru、Suzuki；Mercedes-Benz、BMW、MINI、Audi、Volkswagen、Porsche；Volvo、Škoda、Peugeot、Citroën、Land Rover、Jaguar；Hyundai、Kia、Ford、Jeep、Tesla、BYD、Luxgen、MG；Ferrari、Lamborghini、Maserati、Bentley、Rolls-Royce、McLaren、Aston Martin、Lotus；商用車、依預算找車與持有成本。每個品牌附車標示意圖、由來與在台主力車型價格（2026 年 11 月整理）。附猜車標、品牌價格帶、預算找車與持有成本四個互動練習。",
+      icon: "🚗",
+      url: "topics/taiwan-car-brands/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "品牌、代理商、價格帶與稅額",
+          icon: "📋",
+          url: "topics/taiwan-car-brands/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/taiwan-car-brands/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜看懂台灣車市",
+          courses: [
+            { title: "台灣車市概況", url: "topics/taiwan-car-brands/lesson-01.html" },
+            { title: "車身類型", url: "topics/taiwan-car-brands/lesson-02.html" },
+            { title: "價格怎麼看", url: "topics/taiwan-car-brands/lesson-03.html" },
+            { title: "車標的設計語言", url: "topics/taiwan-car-brands/lesson-04.html" },
+            { title: "動力類型", url: "topics/taiwan-car-brands/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜日系品牌",
+          courses: [
+            { title: "Toyota（豐田）", url: "topics/taiwan-car-brands/lesson-06.html" },
+            { title: "Lexus（凌志）", url: "topics/taiwan-car-brands/lesson-07.html" },
+            { title: "Honda（本田）", url: "topics/taiwan-car-brands/lesson-08.html" },
+            { title: "Nissan（日產）", url: "topics/taiwan-car-brands/lesson-09.html" },
+            { title: "Mazda（馬自達）", url: "topics/taiwan-car-brands/lesson-10.html" },
+            { title: "Mitsubishi（三菱）", url: "topics/taiwan-car-brands/lesson-11.html" },
+            { title: "CMC（中華汽車）", url: "topics/taiwan-car-brands/lesson-12.html" },
+            { title: "Subaru（速霸陸）", url: "topics/taiwan-car-brands/lesson-13.html" },
+            { title: "Suzuki（鈴木）", url: "topics/taiwan-car-brands/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 C｜德系品牌",
+          courses: [
+            { title: "Mercedes-Benz（賓士）", url: "topics/taiwan-car-brands/lesson-15.html" },
+            { title: "BMW（寶馬）", url: "topics/taiwan-car-brands/lesson-16.html" },
+            { title: "MINI（迷你）", url: "topics/taiwan-car-brands/lesson-17.html" },
+            { title: "Audi（奧迪）", url: "topics/taiwan-car-brands/lesson-18.html" },
+            { title: "Volkswagen（福斯）", url: "topics/taiwan-car-brands/lesson-19.html" },
+            { title: "Porsche（保時捷）", url: "topics/taiwan-car-brands/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 D｜其他歐系品牌",
+          courses: [
+            { title: "Volvo（富豪）", url: "topics/taiwan-car-brands/lesson-21.html" },
+            { title: "Škoda（斯柯達）", url: "topics/taiwan-car-brands/lesson-22.html" },
+            { title: "Peugeot 與 Citroën", url: "topics/taiwan-car-brands/lesson-23.html" },
+            { title: "Land Rover 與 Jaguar", url: "topics/taiwan-car-brands/lesson-24.html" },
+          ],
+        },
+        {
+          title: "模組 E｜韓系、美系、中國與台灣品牌",
+          courses: [
+            { title: "Hyundai（現代）", url: "topics/taiwan-car-brands/lesson-25.html" },
+            { title: "Kia（起亞）", url: "topics/taiwan-car-brands/lesson-26.html" },
+            { title: "Ford（福特）", url: "topics/taiwan-car-brands/lesson-27.html" },
+            { title: "Jeep（吉普）", url: "topics/taiwan-car-brands/lesson-28.html" },
+            { title: "Tesla（特斯拉）", url: "topics/taiwan-car-brands/lesson-29.html" },
+            { title: "BYD（比亞迪）", url: "topics/taiwan-car-brands/lesson-30.html" },
+            { title: "Luxgen（納智捷）", url: "topics/taiwan-car-brands/lesson-31.html" },
+            { title: "MG（名爵）", url: "topics/taiwan-car-brands/lesson-32.html" },
+          ],
+        },
+        {
+          title: "模組 F｜超跑與頂級豪華",
+          courses: [
+            { title: "Ferrari（法拉利）", url: "topics/taiwan-car-brands/lesson-33.html" },
+            { title: "Lamborghini（藍寶堅尼）", url: "topics/taiwan-car-brands/lesson-34.html" },
+            { title: "Maserati（瑪莎拉蒂）", url: "topics/taiwan-car-brands/lesson-35.html" },
+            { title: "Bentley 與 Rolls-Royce", url: "topics/taiwan-car-brands/lesson-36.html" },
+            { title: "McLaren、Aston Martin 與 Lotus", url: "topics/taiwan-car-brands/lesson-37.html" },
+          ],
+        },
+        {
+          title: "模組 G｜選車實務",
+          courses: [
+            { title: "商用車", url: "topics/taiwan-car-brands/lesson-38.html" },
+            { title: "依預算找車", url: "topics/taiwan-car-brands/lesson-39.html" },
+            { title: "持有成本", url: "topics/taiwan-car-brands/lesson-40.html" },
+            { title: "總結", url: "topics/taiwan-car-brands/lesson-41.html" },
+          ],
+        },
+      ],
     }
   ]
 };
