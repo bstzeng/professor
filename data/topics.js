@@ -41185,6 +41185,108 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "aircraft-spotting",
+      category: "tech",
+      title: "認識飛機機型：從特徵認出天上的飛機",
+      description:
+        "機型命名、看機身、引擎、機翼與翼尖、機頭與駕駛艙窗、尾翼與起落架；A320 家族、A321neo、A330、A350、A380 等空巴機型；737、747、757／767、777、787 等波音機型；華航、長榮、星宇、虎航、國內線 ATR 與外籍航空、貨機與彩繪機；麥道 MD-80／MD-90、DC-10／MD-11、灣流與其他商務機、支線噴射機與中國商飛；萊特飛行者、DC-3、星座式、彗星號與 707、協和號、An-225、Beluga 與 Dreamlifter、未來的飛機；賞機地點與註冊號碼。每種機型附三視圖示意與標號辨識重點，並有剪影測驗、機頭比較、特徵篩選器與尺寸比較四個互動練習。",
+      icon: "✈️",
+      url: "topics/aircraft-spotting/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "各機型的辨識重點、尺寸與代碼",
+          icon: "📋",
+          url: "topics/aircraft-spotting/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/aircraft-spotting/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜辨識入門：看哪裡",
+          courses: [
+            { title: "機型怎麼命名", url: "topics/aircraft-spotting/lesson-01.html" },
+            { title: "看機身", url: "topics/aircraft-spotting/lesson-02.html" },
+            { title: "看引擎", url: "topics/aircraft-spotting/lesson-03.html" },
+            { title: "看機翼", url: "topics/aircraft-spotting/lesson-04.html" },
+            { title: "看機頭與駕駛艙窗", url: "topics/aircraft-spotting/lesson-05.html" },
+            { title: "看尾翼與起落架", url: "topics/aircraft-spotting/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 B｜空中巴士家族",
+          courses: [
+            { title: "A320 家族", url: "topics/aircraft-spotting/lesson-07.html" },
+            { title: "A321neo 與長程版", url: "topics/aircraft-spotting/lesson-08.html" },
+            { title: "A330 與 A330neo", url: "topics/aircraft-spotting/lesson-09.html" },
+            { title: "A350", url: "topics/aircraft-spotting/lesson-10.html" },
+            { title: "A380", url: "topics/aircraft-spotting/lesson-11.html" },
+            { title: "A220、A300 與 A340", url: "topics/aircraft-spotting/lesson-12.html" },
+          ],
+        },
+        {
+          title: "模組 C｜波音家族",
+          courses: [
+            { title: "737", url: "topics/aircraft-spotting/lesson-13.html" },
+            { title: "747", url: "topics/aircraft-spotting/lesson-14.html" },
+            { title: "757 與 767", url: "topics/aircraft-spotting/lesson-15.html" },
+            { title: "777 與 777X", url: "topics/aircraft-spotting/lesson-16.html" },
+            { title: "787 夢幻客機", url: "topics/aircraft-spotting/lesson-17.html" },
+            { title: "比較課：一眼分出波音與空巴", url: "topics/aircraft-spotting/lesson-18.html" },
+          ],
+        },
+        {
+          title: "模組 D｜台灣天空常見的民航機",
+          courses: [
+            { title: "中華航空的機隊", url: "topics/aircraft-spotting/lesson-19.html" },
+            { title: "長榮航空的機隊", url: "topics/aircraft-spotting/lesson-20.html" },
+            { title: "星宇航空的機隊", url: "topics/aircraft-spotting/lesson-21.html" },
+            { title: "台灣虎航與廉價航空", url: "topics/aircraft-spotting/lesson-22.html" },
+            { title: "國內線與 ATR 72", url: "topics/aircraft-spotting/lesson-23.html" },
+            { title: "桃園機場常見的外籍航空機型", url: "topics/aircraft-spotting/lesson-24.html" },
+            { title: "貨機、彩繪機與特殊塗裝", url: "topics/aircraft-spotting/lesson-25.html" },
+          ],
+        },
+        {
+          title: "模組 E｜麥道、灣流與其他製造商",
+          courses: [
+            { title: "麥道 MD-80 與 MD-90", url: "topics/aircraft-spotting/lesson-26.html" },
+            { title: "DC-10 與 MD-11", url: "topics/aircraft-spotting/lesson-27.html" },
+            { title: "灣流 Gulfstream", url: "topics/aircraft-spotting/lesson-28.html" },
+            { title: "其他商務機", url: "topics/aircraft-spotting/lesson-29.html" },
+            { title: "支線噴射機", url: "topics/aircraft-spotting/lesson-30.html" },
+            { title: "中國商飛 C919 與 ARJ21", url: "topics/aircraft-spotting/lesson-31.html" },
+          ],
+        },
+        {
+          title: "模組 F｜著名的飛機",
+          courses: [
+            { title: "萊特飛行者", url: "topics/aircraft-spotting/lesson-32.html" },
+            { title: "DC-3", url: "topics/aircraft-spotting/lesson-33.html" },
+            { title: "洛克希德星座式", url: "topics/aircraft-spotting/lesson-34.html" },
+            { title: "彗星號與波音 707", url: "topics/aircraft-spotting/lesson-35.html" },
+            { title: "協和號與 Tu-144", url: "topics/aircraft-spotting/lesson-36.html" },
+            { title: "An-225 夢想式", url: "topics/aircraft-spotting/lesson-37.html" },
+            { title: "Beluga 與 Dreamlifter", url: "topics/aircraft-spotting/lesson-38.html" },
+            { title: "未來的飛機", url: "topics/aircraft-spotting/lesson-39.html" },
+          ],
+        },
+        {
+          title: "模組 G｜實戰練習",
+          courses: [
+            { title: "去哪裡賞機", url: "topics/aircraft-spotting/lesson-40.html" },
+            { title: "綜合辨識練習", url: "topics/aircraft-spotting/lesson-41.html" },
+            { title: "總結", url: "topics/aircraft-spotting/lesson-42.html" },
+          ],
+        },
+      ],
     }
   ]
 };
