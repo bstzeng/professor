@@ -41577,6 +41577,117 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "bridge-advanced",
+      category: "life",
+      title: "橋牌進階：叫牌系統、坐莊技術與防守推理",
+      description:
+        "牌力評估修正、失墩計算、分配機率、空位法與限制選擇；二蓋一逼局制、1NT 逼叫、快速到達、Bergen、Jacoby 2NT、爆裂叫、反向低花、新低花逼叫、XYZ、第四門與反序叫；Stayman、轉移、Texas、Smolen、Puppet、Lebensohl；Michaels、不尋常 2NT、DONT、Cappelletti、加倍家族、總墩數定律、五階與局況；RKCB、排除式、扣叫、Serious 3NT、Last Train 與大滿貫；精準制與台灣的百慕達盃；坐莊計畫、安全打法、迴避、莫頓叉、投入、王牌技巧、緊逼與欺敵；首攻、信號、數牌防守、防守技巧與比賽策略。附牌例圖與六個互動練習。",
+      icon: "🃏",
+      url: "topics/bridge-advanced/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "機率、約定叫與計分",
+          icon: "📋",
+          url: "topics/bridge-advanced/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/bridge-advanced/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜進階牌力評估與機率",
+          courses: [
+            { title: "牌力評估的修正", url: "topics/bridge-advanced/lesson-01.html" },
+            { title: "失墩計算法", url: "topics/bridge-advanced/lesson-02.html" },
+            { title: "先驗機率", url: "topics/bridge-advanced/lesson-03.html" },
+            { title: "空位法", url: "topics/bridge-advanced/lesson-04.html" },
+            { title: "限制選擇原則", url: "topics/bridge-advanced/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜二蓋一逼局制",
+          courses: [
+            { title: "二蓋一系統總覽", url: "topics/bridge-advanced/lesson-06.html" },
+            { title: "1NT 逼叫與後續", url: "topics/bridge-advanced/lesson-07.html" },
+            { title: "二蓋一逼局後的叫牌", url: "topics/bridge-advanced/lesson-08.html" },
+            { title: "高花加叫", url: "topics/bridge-advanced/lesson-09.html" },
+            { title: "低花的約定", url: "topics/bridge-advanced/lesson-10.html" },
+            { title: "第四門逼叫", url: "topics/bridge-advanced/lesson-11.html" },
+            { title: "反序叫與跳叫再叫", url: "topics/bridge-advanced/lesson-12.html" },
+          ],
+        },
+        {
+          title: "模組 C｜無王叫牌體系",
+          courses: [
+            { title: "1NT 後的完整架構", url: "topics/bridge-advanced/lesson-13.html" },
+            { title: "Smolen 與其他變化", url: "topics/bridge-advanced/lesson-14.html" },
+            { title: "2NT 開叫後的叫牌", url: "topics/bridge-advanced/lesson-15.html" },
+            { title: "Lebensohl", url: "topics/bridge-advanced/lesson-16.html" },
+          ],
+        },
+        {
+          title: "模組 D｜競爭叫牌與判斷",
+          courses: [
+            { title: "Michaels 與不尋常 2NT", url: "topics/bridge-advanced/lesson-17.html" },
+            { title: "對抗 1NT 的爭叫", url: "topics/bridge-advanced/lesson-18.html" },
+            { title: "加倍家族", url: "topics/bridge-advanced/lesson-19.html" },
+            { title: "總墩數定律", url: "topics/bridge-advanced/lesson-20.html" },
+            { title: "五階屬於對方", url: "topics/bridge-advanced/lesson-21.html" },
+            { title: "阻擊叫的對策與局況戰術", url: "topics/bridge-advanced/lesson-22.html" },
+          ],
+        },
+        {
+          title: "模組 E｜滿貫叫牌",
+          courses: [
+            { title: "羅馬關鍵張問叫", url: "topics/bridge-advanced/lesson-23.html" },
+            { title: "排除式問叫與其他變化", url: "topics/bridge-advanced/lesson-24.html" },
+            { title: "扣叫控制", url: "topics/bridge-advanced/lesson-25.html" },
+            { title: "Serious 3NT 與 Last Train", url: "topics/bridge-advanced/lesson-26.html" },
+            { title: "大滿貫的判斷", url: "topics/bridge-advanced/lesson-27.html" },
+          ],
+        },
+        {
+          title: "模組 F｜精準制",
+          courses: [
+            { title: "精準制的結構", url: "topics/bridge-advanced/lesson-28.html" },
+            { title: "1♣ 之後的應叫與接力", url: "topics/bridge-advanced/lesson-29.html" },
+            { title: "精準制的 2♣、2♦ 與 1♦", url: "topics/bridge-advanced/lesson-30.html" },
+            { title: "台灣與精準制", url: "topics/bridge-advanced/lesson-31.html" },
+          ],
+        },
+        {
+          title: "模組 G｜坐莊技術",
+          courses: [
+            { title: "做計畫", url: "topics/bridge-advanced/lesson-32.html" },
+            { title: "安全打法與花色組合", url: "topics/bridge-advanced/lesson-33.html" },
+            { title: "迴避打法", url: "topics/bridge-advanced/lesson-34.html" },
+            { title: "輸墩墊輸墩與莫頓叉", url: "topics/bridge-advanced/lesson-35.html" },
+            { title: "投入", url: "topics/bridge-advanced/lesson-36.html" },
+            { title: "王牌技巧", url: "topics/bridge-advanced/lesson-37.html" },
+            { title: "簡單緊逼與雙重緊逼", url: "topics/bridge-advanced/lesson-38.html" },
+            { title: "進階緊逼", url: "topics/bridge-advanced/lesson-39.html" },
+            { title: "欺敵打法", url: "topics/bridge-advanced/lesson-40.html" },
+          ],
+        },
+        {
+          title: "模組 H｜防守推理",
+          courses: [
+            { title: "首攻的策略", url: "topics/bridge-advanced/lesson-41.html" },
+            { title: "信號系統", url: "topics/bridge-advanced/lesson-42.html" },
+            { title: "數牌防守", url: "topics/bridge-advanced/lesson-43.html" },
+            { title: "防守技巧", url: "topics/bridge-advanced/lesson-44.html" },
+            { title: "比賽策略", url: "topics/bridge-advanced/lesson-45.html" },
+            { title: "總結", url: "topics/bridge-advanced/lesson-46.html" },
+          ],
+        },
+      ],
     }
   ]
 };
