@@ -47,7 +47,8 @@ window.SITE_DATA = {
     { id: "mythology", label: "神話與傳說", icon: "🏺" },
     { id: "divination", label: "命理與占卜", icon: "🔮" },
     { id: "history", label: "歷史", icon: "📜" },
-    { id: "geography", label: "地理與旅遊", icon: "🗺️" }
+    { id: "geography", label: "地理與旅遊", icon: "🗺️" },
+    { id: "bio", label: "人物傳記", icon: "👤" }
   ],
   topics: [
     {
@@ -41685,6 +41686,482 @@ window.SITE_DATA = {
             { title: "防守技巧", url: "topics/bridge-advanced/lesson-44.html" },
             { title: "比賽策略", url: "topics/bridge-advanced/lesson-45.html" },
             { title: "總結", url: "topics/bridge-advanced/lesson-46.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "warren-buffett",
+      category: "bio",
+      title: "華倫・巴菲特：奧馬哈的先知",
+      description:
+        "奧馬哈的少年、葛拉漢與《智慧型股票投資人》；巴菲特合夥事業、菸屁股投資法、美國運通、1969 年解散；波克夏紡織廠、保險浮存金、查理・蒙格、喜詩糖果、可口可樂、所羅門兄弟事件；護城河、能力圈、安全邊際、市場先生、複利與致股東信；網路泡沫、2008 金融海嘯、蘋果、股東大會、交棒 Greg Abel 與捐出財富。附生平時間軸、複利計算機、內在價值試算與市場先生模擬。",
+      icon: "💰",
+      url: "topics/warren-buffett/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、名言與投資",
+          icon: "📋",
+          url: "topics/warren-buffett/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/warren-buffett/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜成長",
+          courses: [
+            { title: "奧馬哈的少年", url: "topics/warren-buffett/lesson-01.html" },
+            { title: "葛拉漢與《智慧型股票投資人》", url: "topics/warren-buffett/lesson-02.html" },
+            { title: "從哥倫比亞到葛拉漢－紐曼", url: "topics/warren-buffett/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜合夥事業時期",
+          courses: [
+            { title: "巴菲特合夥事業", url: "topics/warren-buffett/lesson-04.html" },
+            { title: "「菸屁股」投資法", url: "topics/warren-buffett/lesson-05.html" },
+            { title: "美國運通的沙拉油醜聞", url: "topics/warren-buffett/lesson-06.html" },
+            { title: "1969 年解散合夥事業", url: "topics/warren-buffett/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜波克夏・海瑟威",
+          courses: [
+            { title: "一家紡織廠", url: "topics/warren-buffett/lesson-08.html" },
+            { title: "保險浮存金", url: "topics/warren-buffett/lesson-09.html" },
+            { title: "查理・蒙格", url: "topics/warren-buffett/lesson-10.html" },
+            { title: "喜詩糖果", url: "topics/warren-buffett/lesson-11.html" },
+            { title: "華盛頓郵報、可口可樂與吉列", url: "topics/warren-buffett/lesson-12.html" },
+            { title: "1987 年股災與所羅門兄弟事件", url: "topics/warren-buffett/lesson-13.html" },
+          ],
+        },
+        {
+          title: "模組 D｜投資思想",
+          courses: [
+            { title: "護城河", url: "topics/warren-buffett/lesson-14.html" },
+            { title: "能力圈", url: "topics/warren-buffett/lesson-15.html" },
+            { title: "安全邊際與內在價值", url: "topics/warren-buffett/lesson-16.html" },
+            { title: "市場先生", url: "topics/warren-buffett/lesson-17.html" },
+            { title: "複利", url: "topics/warren-buffett/lesson-18.html" },
+            { title: "致股東信", url: "topics/warren-buffett/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 E｜危機與晚年",
+          courses: [
+            { title: "網路泡沫", url: "topics/warren-buffett/lesson-20.html" },
+            { title: "2008 年金融海嘯", url: "topics/warren-buffett/lesson-21.html" },
+            { title: "蘋果", url: "topics/warren-buffett/lesson-22.html" },
+            { title: "波克夏股東大會", url: "topics/warren-buffett/lesson-23.html" },
+            { title: "傳承", url: "topics/warren-buffett/lesson-24.html" },
+            { title: "捐出財富", url: "topics/warren-buffett/lesson-25.html" },
+            { title: "總結", url: "topics/warren-buffett/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "michael-jackson",
+      category: "bio",
+      title: "麥可・傑克森：流行之王",
+      description:
+        "蓋瑞市的童年與傑克森五兄弟、Motown 四連冠；《Off the Wall》、《Thriller》、月球漫步與 MTV；We Are the World、ATV 版權、《Bad》、夢幻莊園、《Dangerous》與 1993 年台北演唱會；1993 年和解、婚姻、2005 年無罪判決、財務困境；This Is It、2009 年驟逝、莫瑞醫生審判、《離開夢幻莊園》爭議、影響與 2026 年傳記電影。附生平時間軸、專輯比較、月球漫步分解與歌曲小測驗。",
+      icon: "🎤",
+      url: "topics/michael-jackson/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、專輯與經典 MV",
+          icon: "📋",
+          url: "topics/michael-jackson/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/michael-jackson/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜傑克森五兄弟",
+          courses: [
+            { title: "蓋瑞市的童年", url: "topics/michael-jackson/lesson-01.html" },
+            { title: "Motown 與四連冠", url: "topics/michael-jackson/lesson-02.html" },
+            { title: "從童星到獨立", url: "topics/michael-jackson/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜成為巨星",
+          courses: [
+            { title: "Off the Wall", url: "topics/michael-jackson/lesson-04.html" },
+            { title: "Thriller", url: "topics/michael-jackson/lesson-05.html" },
+            { title: "月球漫步", url: "topics/michael-jackson/lesson-06.html" },
+            { title: "MTV 與種族藩籬", url: "topics/michael-jackson/lesson-07.html" },
+            { title: "1984 年", url: "topics/michael-jackson/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜流行之王",
+          courses: [
+            { title: "We Are the World", url: "topics/michael-jackson/lesson-09.html" },
+            { title: "ATV 音樂版權", url: "topics/michael-jackson/lesson-10.html" },
+            { title: "Bad", url: "topics/michael-jackson/lesson-11.html" },
+            { title: "夢幻莊園", url: "topics/michael-jackson/lesson-12.html" },
+            { title: "Dangerous", url: "topics/michael-jackson/lesson-13.html" },
+            { title: "1993 年台北演唱會", url: "topics/michael-jackson/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 D｜爭議與困境",
+          courses: [
+            { title: "1993 年的指控", url: "topics/michael-jackson/lesson-15.html" },
+            { title: "兩段婚姻與三個孩子", url: "topics/michael-jackson/lesson-16.html" },
+            { title: "2005 年審判", url: "topics/michael-jackson/lesson-17.html" },
+            { title: "財務困境", url: "topics/michael-jackson/lesson-18.html" },
+            { title: "HIStory 與 Invincible", url: "topics/michael-jackson/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 E｜最後的日子與遺產",
+          courses: [
+            { title: "This Is It", url: "topics/michael-jackson/lesson-20.html" },
+            { title: "2009 年 6 月 25 日", url: "topics/michael-jackson/lesson-21.html" },
+            { title: "莫瑞醫生的審判", url: "topics/michael-jackson/lesson-22.html" },
+            { title: "《離開夢幻莊園》", url: "topics/michael-jackson/lesson-23.html" },
+            { title: "音樂與舞蹈的影響", url: "topics/michael-jackson/lesson-24.html" },
+            { title: "傳記電影《Michael》", url: "topics/michael-jackson/lesson-25.html" },
+            { title: "總結", url: "topics/michael-jackson/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "morris-chang",
+      category: "bio",
+      title: "張忠謀：晶圓代工之父",
+      description:
+        "寧波出生、戰亂中的童年、哈佛與 MIT、博士資格考兩度失利；希凡尼亞、德州儀器、史丹佛博士、學習曲線定價與離開德儀；通用器材、工研院院長、晶圓代工構想與 1987 年創立台積電；英特爾認證、上市、0.13 微米之戰、2009 年回任、蘋果訂單與製程領先；ICIC、不與客戶競爭、人才與管理觀點；交棒、APEC、全球設廠、自傳與影響。附生平時間軸、學習曲線定價、晶圓代工 vs IDM、製程節點演進與小測驗。",
+      icon: "🏭",
+      url: "topics/morris-chang/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表與製程節點",
+          icon: "📋",
+          url: "topics/morris-chang/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/morris-chang/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜離亂中的少年",
+          courses: [
+            { title: "寧波出生", url: "topics/morris-chang/lesson-01.html" },
+            { title: "從上海到美國", url: "topics/morris-chang/lesson-02.html" },
+            { title: "MIT 與兩次失敗", url: "topics/morris-chang/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜德州儀器",
+          courses: [
+            { title: "希凡尼亞", url: "topics/morris-chang/lesson-04.html" },
+            { title: "加入德州儀器", url: "topics/morris-chang/lesson-05.html" },
+            { title: "史丹佛博士與學習曲線", url: "topics/morris-chang/lesson-06.html" },
+            { title: "離開德儀", url: "topics/morris-chang/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜回到台灣",
+          courses: [
+            { title: "通用器材", url: "topics/morris-chang/lesson-08.html" },
+            { title: "工研院院長", url: "topics/morris-chang/lesson-09.html" },
+            { title: "晶圓代工的構想", url: "topics/morris-chang/lesson-10.html" },
+            { title: "1987 年：台積電誕生", url: "topics/morris-chang/lesson-11.html" },
+          ],
+        },
+        {
+          title: "模組 D｜台積電崛起",
+          courses: [
+            { title: "艱難的開始", url: "topics/morris-chang/lesson-12.html" },
+            { title: "上市與擴張", url: "topics/morris-chang/lesson-13.html" },
+            { title: "0.13 微米之戰", url: "topics/morris-chang/lesson-14.html" },
+            { title: "2009 年回任", url: "topics/morris-chang/lesson-15.html" },
+            { title: "蘋果訂單", url: "topics/morris-chang/lesson-16.html" },
+            { title: "製程領先", url: "topics/morris-chang/lesson-17.html" },
+          ],
+        },
+        {
+          title: "模組 E｜經營哲學",
+          courses: [
+            { title: "誠信", url: "topics/morris-chang/lesson-18.html" },
+            { title: "不與客戶競爭", url: "topics/morris-chang/lesson-19.html" },
+            { title: "人才與紀律", url: "topics/morris-chang/lesson-20.html" },
+            { title: "管理之道", url: "topics/morris-chang/lesson-21.html" },
+          ],
+        },
+        {
+          title: "模組 F｜晚年與影響",
+          courses: [
+            { title: "交棒", url: "topics/morris-chang/lesson-22.html" },
+            { title: "APEC 領袖代表", url: "topics/morris-chang/lesson-23.html" },
+            { title: "全球化與地緣政治", url: "topics/morris-chang/lesson-24.html" },
+            { title: "自傳", url: "topics/morris-chang/lesson-25.html" },
+            { title: "總結", url: "topics/morris-chang/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "steve-jobs",
+      category: "bio",
+      title: "史蒂夫・賈伯斯：改變世界的瘋子",
+      description:
+        "被領養的孩子、沃茲尼克與藍盒子、里德學院書法課、雅達利與印度；車庫創業、Apple II、全錄 PARC、麥金塔與「1984」、史考利、被趕出蘋果；NeXT、皮克斯與家庭；回歸、微軟投資與 Think Different、產品四象限、iMac、Mac OS X 與庫克；iPod、iPhone、App Store、iPad；病魔、史丹佛演講、告別、遺產與爭議。附生平時間軸、產品時間軸、產品四象限與名言小測驗。",
+      icon: "🍎",
+      url: "topics/steve-jobs/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、產品與名言",
+          icon: "📋",
+          url: "topics/steve-jobs/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/steve-jobs/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜成長",
+          courses: [
+            { title: "被領養的孩子", url: "topics/steve-jobs/lesson-01.html" },
+            { title: "兩個史蒂夫", url: "topics/steve-jobs/lesson-02.html" },
+            { title: "里德學院與書法課", url: "topics/steve-jobs/lesson-03.html" },
+            { title: "雅達利與印度", url: "topics/steve-jobs/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜蘋果誕生",
+          courses: [
+            { title: "車庫裡的蘋果", url: "topics/steve-jobs/lesson-05.html" },
+            { title: "Apple II", url: "topics/steve-jobs/lesson-06.html" },
+            { title: "全錄 PARC 與 Lisa", url: "topics/steve-jobs/lesson-07.html" },
+            { title: "麥金塔", url: "topics/steve-jobs/lesson-08.html" },
+            { title: "史考利", url: "topics/steve-jobs/lesson-09.html" },
+            { title: "被趕出蘋果", url: "topics/steve-jobs/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜荒野十二年",
+          courses: [
+            { title: "NeXT", url: "topics/steve-jobs/lesson-11.html" },
+            { title: "皮克斯", url: "topics/steve-jobs/lesson-12.html" },
+            { title: "家庭", url: "topics/steve-jobs/lesson-13.html" },
+          ],
+        },
+        {
+          title: "模組 D｜回歸",
+          courses: [
+            { title: "回到蘋果", url: "topics/steve-jobs/lesson-14.html" },
+            { title: "微軟的投資與 Think Different", url: "topics/steve-jobs/lesson-15.html" },
+            { title: "產品四象限", url: "topics/steve-jobs/lesson-16.html" },
+            { title: "iMac", url: "topics/steve-jobs/lesson-17.html" },
+            { title: "Mac OS X 與提姆・庫克", url: "topics/steve-jobs/lesson-18.html" },
+          ],
+        },
+        {
+          title: "模組 E｜iPhone 時代",
+          courses: [
+            { title: "iPod 與 iTunes", url: "topics/steve-jobs/lesson-19.html" },
+            { title: "iPhone", url: "topics/steve-jobs/lesson-20.html" },
+            { title: "App Store 與 MacBook Air", url: "topics/steve-jobs/lesson-21.html" },
+            { title: "iPad", url: "topics/steve-jobs/lesson-22.html" },
+          ],
+        },
+        {
+          title: "模組 F｜最後與遺產",
+          courses: [
+            { title: "病魔", url: "topics/steve-jobs/lesson-23.html" },
+            { title: "史丹佛演講", url: "topics/steve-jobs/lesson-24.html" },
+            { title: "告別", url: "topics/steve-jobs/lesson-25.html" },
+            { title: "遺產與爭議", url: "topics/steve-jobs/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "bill-gates",
+      category: "bio",
+      title: "比爾・蓋茲：每張桌上一台電腦",
+      description:
+        "西雅圖的家庭、湖濱中學、Traf-O-Data、哈佛與煎餅排序論文；Altair BASIC、微軟創立、給電腦玩家的公開信、IBM 與 DOS；微軟上市、Windows、Office、Windows 95 與網際網路浪潮；美國反壟斷訴訟、錄影證詞、判決與和解、歐盟；交棒、錯過的手機與搜尋、雲端與 AI 重生；蓋茲基金會、疫苗與全球衛生、疫情預言、氣候能源、離婚與艾普斯坦爭議、2045 落日計畫。附生平時間軸、煎餅排序、授權模式、Windows 版本時間軸、基金會落日試算與小測驗。",
+      icon: "💻",
+      url: "topics/bill-gates/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、Windows 版本與人物",
+          icon: "📋",
+          url: "topics/bill-gates/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/bill-gates/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜成長",
+          courses: [
+            { title: "西雅圖的家庭", url: "topics/bill-gates/lesson-01.html" },
+            { title: "湖濱中學", url: "topics/bill-gates/lesson-02.html" },
+            { title: "Traf-O-Data", url: "topics/bill-gates/lesson-03.html" },
+            { title: "哈佛與煎餅問題", url: "topics/bill-gates/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜微軟誕生",
+          courses: [
+            { title: "Altair BASIC", url: "topics/bill-gates/lesson-05.html" },
+            { title: "微軟創立", url: "topics/bill-gates/lesson-06.html" },
+            { title: "給電腦玩家的公開信", url: "topics/bill-gates/lesson-07.html" },
+            { title: "IBM 與 DOS", url: "topics/bill-gates/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜Windows 帝國",
+          courses: [
+            { title: "微軟上市", url: "topics/bill-gates/lesson-09.html" },
+            { title: "Windows", url: "topics/bill-gates/lesson-10.html" },
+            { title: "Office", url: "topics/bill-gates/lesson-11.html" },
+            { title: "Windows 95", url: "topics/bill-gates/lesson-12.html" },
+            { title: "網際網路浪潮", url: "topics/bill-gates/lesson-13.html" },
+          ],
+        },
+        {
+          title: "模組 D｜反壟斷",
+          courses: [
+            { title: "美國政府提告", url: "topics/bill-gates/lesson-14.html" },
+            { title: "錄影證詞", url: "topics/bill-gates/lesson-15.html" },
+            { title: "判決與和解", url: "topics/bill-gates/lesson-16.html" },
+            { title: "歐盟", url: "topics/bill-gates/lesson-17.html" },
+          ],
+        },
+        {
+          title: "模組 E｜錯過與轉型",
+          courses: [
+            { title: "交棒", url: "topics/bill-gates/lesson-18.html" },
+            { title: "錯過的機會", url: "topics/bill-gates/lesson-19.html" },
+            { title: "微軟的重生", url: "topics/bill-gates/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 F｜慈善與晚年",
+          courses: [
+            { title: "蓋茲基金會", url: "topics/bill-gates/lesson-21.html" },
+            { title: "疫苗與全球衛生", url: "topics/bill-gates/lesson-22.html" },
+            { title: "疫情的預言", url: "topics/bill-gates/lesson-23.html" },
+            { title: "氣候與能源", url: "topics/bill-gates/lesson-24.html" },
+            { title: "離婚與艾普斯坦爭議", url: "topics/bill-gates/lesson-25.html" },
+            { title: "2045 落日計畫與總結", url: "topics/bill-gates/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "albert-einstein",
+      category: "bio",
+      title: "愛因斯坦：想像力比知識更重要",
+      description:
+        "烏爾姆與慕尼黑、指南針與幾何書、叛逆的學生與追光的思想實驗、蘇黎世聯邦理工學院；伯恩專利局與 1905 奇蹟年：光量子、布朗運動、狹義相對論與 E＝mc²；等效原理、格羅斯曼與黎曼幾何、1915 場方程式、1919 日食；諾貝爾獎、量子先驅、與波耳的論戰、EPR 與統一場論；納粹與流亡、致羅斯福的信、和平與民權、以色列總統邀請、家庭；最後的日子、GPS／重力波／黑洞的驗證。附生平時間軸、時間膨脹（雙生子與 GPS）、E＝mc² 換算、光線偏折與小測驗。",
+      icon: "🧠",
+      url: "topics/albert-einstein/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、論文與驗證",
+          icon: "📋",
+          url: "topics/albert-einstein/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/albert-einstein/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜成長",
+          courses: [
+            { title: "烏爾姆與慕尼黑", url: "topics/albert-einstein/lesson-01.html" },
+            { title: "叛逆的學生", url: "topics/albert-einstein/lesson-02.html" },
+            { title: "蘇黎世聯邦理工學院", url: "topics/albert-einstein/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜奇蹟年",
+          courses: [
+            { title: "伯恩專利局", url: "topics/albert-einstein/lesson-04.html" },
+            { title: "1905：奇蹟年", url: "topics/albert-einstein/lesson-05.html" },
+            { title: "光量子", url: "topics/albert-einstein/lesson-06.html" },
+            { title: "布朗運動", url: "topics/albert-einstein/lesson-07.html" },
+            { title: "狹義相對論", url: "topics/albert-einstein/lesson-08.html" },
+            { title: "E＝mc²", url: "topics/albert-einstein/lesson-09.html" },
+          ],
+        },
+        {
+          title: "模組 C｜廣義相對論",
+          courses: [
+            { title: "最快樂的念頭", url: "topics/albert-einstein/lesson-10.html" },
+            { title: "從伯恩到柏林", url: "topics/albert-einstein/lesson-11.html" },
+            { title: "格羅斯曼與黎曼幾何", url: "topics/albert-einstein/lesson-12.html" },
+            { title: "1915：場方程式", url: "topics/albert-einstein/lesson-13.html" },
+            { title: "1919 年日食", url: "topics/albert-einstein/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 D｜量子與爭論",
+          courses: [
+            { title: "諾貝爾獎", url: "topics/albert-einstein/lesson-15.html" },
+            { title: "量子力學的先驅", url: "topics/albert-einstein/lesson-16.html" },
+            { title: "與波耳的論戰", url: "topics/albert-einstein/lesson-17.html" },
+            { title: "EPR 與統一場論", url: "topics/albert-einstein/lesson-18.html" },
+          ],
+        },
+        {
+          title: "模組 E｜時代與人生",
+          courses: [
+            { title: "納粹與流亡", url: "topics/albert-einstein/lesson-19.html" },
+            { title: "致羅斯福的信", url: "topics/albert-einstein/lesson-20.html" },
+            { title: "和平與民權", url: "topics/albert-einstein/lesson-21.html" },
+            { title: "以色列總統的邀請", url: "topics/albert-einstein/lesson-22.html" },
+            { title: "家庭與私生活", url: "topics/albert-einstein/lesson-23.html" },
+          ],
+        },
+        {
+          title: "模組 F｜遺產",
+          courses: [
+            { title: "最後的日子", url: "topics/albert-einstein/lesson-24.html" },
+            { title: "百年後的驗證", url: "topics/albert-einstein/lesson-25.html" },
+            { title: "總結", url: "topics/albert-einstein/lesson-26.html" },
           ],
         },
       ],
