@@ -20,12 +20,32 @@ TL_JS = r"""
       inf.innerHTML = '<b>' + e[0] + ' 年｜' + e[1] + '</b><br>' + e[2] + '<br><span style="font-size:0.88em;color:var(--text-muted)">類別：' + cats[e[3]] + '。拖動滑桿逐一瀏覽，或用上面的按鈕只看某一類事件。</span>'; }
     u1();
   }
+
+  /* 問答小測驗：cfg.qs = [[題目, [選項...], 正解索引, 說明], ...] */
+  function initQuiz(root, cfg) { head(root, cfg.q);
+    var Q = cfg.qs, k = 0, got = 0, done = {}, box = el('div'), nav = el('div', 'margin-top:8px');
+    root.appendChild(box); root.appendChild(nav); var inf = info(root);
+    var bp = btn('上一題', 'qp'), bn = btn('下一題', 'qn'), br = btn('重新開始', 'qr'); nav.appendChild(bp); nav.appendChild(bn); nav.appendChild(br);
+    bp.onclick = function () { k = (k + Q.length - 1) % Q.length; draw(); };
+    bn.onclick = function () { k = (k + 1) % Q.length; draw(); };
+    br.onclick = function () { k = 0; got = 0; done = {}; draw(); };
+    function draw() { var q = Q[k]; box.innerHTML = '<div style="margin:6px 0 8px;font-weight:600">第 ' + (k + 1) + '／' + Q.length + ' 題：' + q[0] + '</div>';
+      var g = el('div', 'display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:6px'); box.appendChild(g);
+      q[1].forEach(function (o, i) { var b = btn(o, 'q' + i); b.style.textAlign = 'left';
+        if (k in done) { if (i === q[2]) b.style.background = 'rgba(60,160,90,0.25)'; else if (i === done[k]) b.style.background = 'rgba(210,70,60,0.22)'; }
+        b.onclick = function () { if (!(k in done)) { done[k] = i; if (i === q[2]) got++; } draw(); }; g.appendChild(b); });
+      var n = Object.keys(done).length;
+      inf.innerHTML = (k in done ? (done[k] === q[2] ? '✅ 答對了！' : '❌ 正確答案是「' + q[1][q[2]] + '」。') + '<br>' + q[3] + '<br>' : '點選一個答案。<br>') +
+        '<span style="font-size:0.88em;color:var(--text-muted)">已作答 ' + n + '／' + Q.length + ' 題，答對 ' + got + ' 題。</span>'; }
+    draw();
+  }
 """
 
 
 def make(prefix, icon, js, names, note):
     full = dict(names)
     full["timeline"] = "initTimeline"
+    full["quiz"] = "initQuiz"
     LIB = lib(prefix + "-w", "__%sLib" % prefix, TL_JS + js, full)
     lesson, W = kit(icon, prefix + "-w", LIB, note)
 

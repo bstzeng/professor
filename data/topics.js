@@ -41765,6 +41765,82 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "michael-jackson",
+      category: "bio",
+      title: "麥可・傑克森：流行之王",
+      description:
+        "蓋瑞市的童年與傑克森五兄弟、Motown 四連冠；《Off the Wall》、《Thriller》、月球漫步與 MTV；We Are the World、ATV 版權、《Bad》、夢幻莊園、《Dangerous》與 1993 年台北演唱會；1993 年和解、婚姻、2005 年無罪判決、財務困境；This Is It、2009 年驟逝、莫瑞醫生審判、《離開夢幻莊園》爭議、影響與 2026 年傳記電影。附生平時間軸、專輯比較、月球漫步分解與歌曲小測驗。",
+      icon: "🎤",
+      url: "topics/michael-jackson/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、專輯與經典 MV",
+          icon: "📋",
+          url: "topics/michael-jackson/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/michael-jackson/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜傑克森五兄弟",
+          courses: [
+            { title: "蓋瑞市的童年", url: "topics/michael-jackson/lesson-01.html" },
+            { title: "Motown 與四連冠", url: "topics/michael-jackson/lesson-02.html" },
+            { title: "從童星到獨立", url: "topics/michael-jackson/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜成為巨星",
+          courses: [
+            { title: "Off the Wall", url: "topics/michael-jackson/lesson-04.html" },
+            { title: "Thriller", url: "topics/michael-jackson/lesson-05.html" },
+            { title: "月球漫步", url: "topics/michael-jackson/lesson-06.html" },
+            { title: "MTV 與種族藩籬", url: "topics/michael-jackson/lesson-07.html" },
+            { title: "1984 年", url: "topics/michael-jackson/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜流行之王",
+          courses: [
+            { title: "We Are the World", url: "topics/michael-jackson/lesson-09.html" },
+            { title: "ATV 音樂版權", url: "topics/michael-jackson/lesson-10.html" },
+            { title: "Bad", url: "topics/michael-jackson/lesson-11.html" },
+            { title: "夢幻莊園", url: "topics/michael-jackson/lesson-12.html" },
+            { title: "Dangerous", url: "topics/michael-jackson/lesson-13.html" },
+            { title: "1993 年台北演唱會", url: "topics/michael-jackson/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 D｜爭議與困境",
+          courses: [
+            { title: "1993 年的指控", url: "topics/michael-jackson/lesson-15.html" },
+            { title: "兩段婚姻與三個孩子", url: "topics/michael-jackson/lesson-16.html" },
+            { title: "2005 年審判", url: "topics/michael-jackson/lesson-17.html" },
+            { title: "財務困境", url: "topics/michael-jackson/lesson-18.html" },
+            { title: "HIStory 與 Invincible", url: "topics/michael-jackson/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 E｜最後的日子與遺產",
+          courses: [
+            { title: "This Is It", url: "topics/michael-jackson/lesson-20.html" },
+            { title: "2009 年 6 月 25 日", url: "topics/michael-jackson/lesson-21.html" },
+            { title: "莫瑞醫生的審判", url: "topics/michael-jackson/lesson-22.html" },
+            { title: "《離開夢幻莊園》", url: "topics/michael-jackson/lesson-23.html" },
+            { title: "音樂與舞蹈的影響", url: "topics/michael-jackson/lesson-24.html" },
+            { title: "傳記電影《Michael》", url: "topics/michael-jackson/lesson-25.html" },
+            { title: "總結", url: "topics/michael-jackson/lesson-26.html" },
+          ],
+        },
+      ],
     }
   ]
 };
