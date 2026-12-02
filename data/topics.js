@@ -42084,6 +42084,87 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "albert-einstein",
+      category: "bio",
+      title: "愛因斯坦：想像力比知識更重要",
+      description:
+        "烏爾姆與慕尼黑、指南針與幾何書、叛逆的學生與追光的思想實驗、蘇黎世聯邦理工學院；伯恩專利局與 1905 奇蹟年：光量子、布朗運動、狹義相對論與 E＝mc²；等效原理、格羅斯曼與黎曼幾何、1915 場方程式、1919 日食；諾貝爾獎、量子先驅、與波耳的論戰、EPR 與統一場論；納粹與流亡、致羅斯福的信、和平與民權、以色列總統邀請、家庭；最後的日子、GPS／重力波／黑洞的驗證。附生平時間軸、時間膨脹（雙生子與 GPS）、E＝mc² 換算、光線偏折與小測驗。",
+      icon: "🧠",
+      url: "topics/albert-einstein/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、論文與驗證",
+          icon: "📋",
+          url: "topics/albert-einstein/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/albert-einstein/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜成長",
+          courses: [
+            { title: "烏爾姆與慕尼黑", url: "topics/albert-einstein/lesson-01.html" },
+            { title: "叛逆的學生", url: "topics/albert-einstein/lesson-02.html" },
+            { title: "蘇黎世聯邦理工學院", url: "topics/albert-einstein/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜奇蹟年",
+          courses: [
+            { title: "伯恩專利局", url: "topics/albert-einstein/lesson-04.html" },
+            { title: "1905：奇蹟年", url: "topics/albert-einstein/lesson-05.html" },
+            { title: "光量子", url: "topics/albert-einstein/lesson-06.html" },
+            { title: "布朗運動", url: "topics/albert-einstein/lesson-07.html" },
+            { title: "狹義相對論", url: "topics/albert-einstein/lesson-08.html" },
+            { title: "E＝mc²", url: "topics/albert-einstein/lesson-09.html" },
+          ],
+        },
+        {
+          title: "模組 C｜廣義相對論",
+          courses: [
+            { title: "最快樂的念頭", url: "topics/albert-einstein/lesson-10.html" },
+            { title: "從伯恩到柏林", url: "topics/albert-einstein/lesson-11.html" },
+            { title: "格羅斯曼與黎曼幾何", url: "topics/albert-einstein/lesson-12.html" },
+            { title: "1915：場方程式", url: "topics/albert-einstein/lesson-13.html" },
+            { title: "1919 年日食", url: "topics/albert-einstein/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 D｜量子與爭論",
+          courses: [
+            { title: "諾貝爾獎", url: "topics/albert-einstein/lesson-15.html" },
+            { title: "量子力學的先驅", url: "topics/albert-einstein/lesson-16.html" },
+            { title: "與波耳的論戰", url: "topics/albert-einstein/lesson-17.html" },
+            { title: "EPR 與統一場論", url: "topics/albert-einstein/lesson-18.html" },
+          ],
+        },
+        {
+          title: "模組 E｜時代與人生",
+          courses: [
+            { title: "納粹與流亡", url: "topics/albert-einstein/lesson-19.html" },
+            { title: "致羅斯福的信", url: "topics/albert-einstein/lesson-20.html" },
+            { title: "和平與民權", url: "topics/albert-einstein/lesson-21.html" },
+            { title: "以色列總統的邀請", url: "topics/albert-einstein/lesson-22.html" },
+            { title: "家庭與私生活", url: "topics/albert-einstein/lesson-23.html" },
+          ],
+        },
+        {
+          title: "模組 F｜遺產",
+          courses: [
+            { title: "最後的日子", url: "topics/albert-einstein/lesson-24.html" },
+            { title: "百年後的驗證", url: "topics/albert-einstein/lesson-25.html" },
+            { title: "總結", url: "topics/albert-einstein/lesson-26.html" },
+          ],
+        },
+      ],
     }
   ]
 };
