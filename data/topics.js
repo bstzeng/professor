@@ -41922,6 +41922,168 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "steve-jobs",
+      category: "bio",
+      title: "史蒂夫・賈伯斯：改變世界的瘋子",
+      description:
+        "被領養的孩子、沃茲尼克與藍盒子、里德學院書法課、雅達利與印度；車庫創業、Apple II、全錄 PARC、麥金塔與「1984」、史考利、被趕出蘋果；NeXT、皮克斯與家庭；回歸、微軟投資與 Think Different、產品四象限、iMac、Mac OS X 與庫克；iPod、iPhone、App Store、iPad；病魔、史丹佛演講、告別、遺產與爭議。附生平時間軸、產品時間軸、產品四象限與名言小測驗。",
+      icon: "🍎",
+      url: "topics/steve-jobs/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、產品與名言",
+          icon: "📋",
+          url: "topics/steve-jobs/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/steve-jobs/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜成長",
+          courses: [
+            { title: "被領養的孩子", url: "topics/steve-jobs/lesson-01.html" },
+            { title: "兩個史蒂夫", url: "topics/steve-jobs/lesson-02.html" },
+            { title: "里德學院與書法課", url: "topics/steve-jobs/lesson-03.html" },
+            { title: "雅達利與印度", url: "topics/steve-jobs/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜蘋果誕生",
+          courses: [
+            { title: "車庫裡的蘋果", url: "topics/steve-jobs/lesson-05.html" },
+            { title: "Apple II", url: "topics/steve-jobs/lesson-06.html" },
+            { title: "全錄 PARC 與 Lisa", url: "topics/steve-jobs/lesson-07.html" },
+            { title: "麥金塔", url: "topics/steve-jobs/lesson-08.html" },
+            { title: "史考利", url: "topics/steve-jobs/lesson-09.html" },
+            { title: "被趕出蘋果", url: "topics/steve-jobs/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜荒野十二年",
+          courses: [
+            { title: "NeXT", url: "topics/steve-jobs/lesson-11.html" },
+            { title: "皮克斯", url: "topics/steve-jobs/lesson-12.html" },
+            { title: "家庭", url: "topics/steve-jobs/lesson-13.html" },
+          ],
+        },
+        {
+          title: "模組 D｜回歸",
+          courses: [
+            { title: "回到蘋果", url: "topics/steve-jobs/lesson-14.html" },
+            { title: "微軟的投資與 Think Different", url: "topics/steve-jobs/lesson-15.html" },
+            { title: "產品四象限", url: "topics/steve-jobs/lesson-16.html" },
+            { title: "iMac", url: "topics/steve-jobs/lesson-17.html" },
+            { title: "Mac OS X 與提姆・庫克", url: "topics/steve-jobs/lesson-18.html" },
+          ],
+        },
+        {
+          title: "模組 E｜iPhone 時代",
+          courses: [
+            { title: "iPod 與 iTunes", url: "topics/steve-jobs/lesson-19.html" },
+            { title: "iPhone", url: "topics/steve-jobs/lesson-20.html" },
+            { title: "App Store 與 MacBook Air", url: "topics/steve-jobs/lesson-21.html" },
+            { title: "iPad", url: "topics/steve-jobs/lesson-22.html" },
+          ],
+        },
+        {
+          title: "模組 F｜最後與遺產",
+          courses: [
+            { title: "病魔", url: "topics/steve-jobs/lesson-23.html" },
+            { title: "史丹佛演講", url: "topics/steve-jobs/lesson-24.html" },
+            { title: "告別", url: "topics/steve-jobs/lesson-25.html" },
+            { title: "遺產與爭議", url: "topics/steve-jobs/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "bill-gates",
+      category: "bio",
+      title: "比爾・蓋茲：每張桌上一台電腦",
+      description:
+        "西雅圖的家庭、湖濱中學、Traf-O-Data、哈佛與煎餅排序論文；Altair BASIC、微軟創立、給電腦玩家的公開信、IBM 與 DOS；微軟上市、Windows、Office、Windows 95 與網際網路浪潮；美國反壟斷訴訟、錄影證詞、判決與和解、歐盟；交棒、錯過的手機與搜尋、雲端與 AI 重生；蓋茲基金會、疫苗與全球衛生、疫情預言、氣候能源、離婚與艾普斯坦爭議、2045 落日計畫。附生平時間軸、煎餅排序、授權模式、Windows 版本時間軸、基金會落日試算與小測驗。",
+      icon: "💻",
+      url: "topics/bill-gates/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、Windows 版本與人物",
+          icon: "📋",
+          url: "topics/bill-gates/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/bill-gates/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜成長",
+          courses: [
+            { title: "西雅圖的家庭", url: "topics/bill-gates/lesson-01.html" },
+            { title: "湖濱中學", url: "topics/bill-gates/lesson-02.html" },
+            { title: "Traf-O-Data", url: "topics/bill-gates/lesson-03.html" },
+            { title: "哈佛與煎餅問題", url: "topics/bill-gates/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜微軟誕生",
+          courses: [
+            { title: "Altair BASIC", url: "topics/bill-gates/lesson-05.html" },
+            { title: "微軟創立", url: "topics/bill-gates/lesson-06.html" },
+            { title: "給電腦玩家的公開信", url: "topics/bill-gates/lesson-07.html" },
+            { title: "IBM 與 DOS", url: "topics/bill-gates/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜Windows 帝國",
+          courses: [
+            { title: "微軟上市", url: "topics/bill-gates/lesson-09.html" },
+            { title: "Windows", url: "topics/bill-gates/lesson-10.html" },
+            { title: "Office", url: "topics/bill-gates/lesson-11.html" },
+            { title: "Windows 95", url: "topics/bill-gates/lesson-12.html" },
+            { title: "網際網路浪潮", url: "topics/bill-gates/lesson-13.html" },
+          ],
+        },
+        {
+          title: "模組 D｜反壟斷",
+          courses: [
+            { title: "美國政府提告", url: "topics/bill-gates/lesson-14.html" },
+            { title: "錄影證詞", url: "topics/bill-gates/lesson-15.html" },
+            { title: "判決與和解", url: "topics/bill-gates/lesson-16.html" },
+            { title: "歐盟", url: "topics/bill-gates/lesson-17.html" },
+          ],
+        },
+        {
+          title: "模組 E｜錯過與轉型",
+          courses: [
+            { title: "交棒", url: "topics/bill-gates/lesson-18.html" },
+            { title: "錯過的機會", url: "topics/bill-gates/lesson-19.html" },
+            { title: "微軟的重生", url: "topics/bill-gates/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 F｜慈善與晚年",
+          courses: [
+            { title: "蓋茲基金會", url: "topics/bill-gates/lesson-21.html" },
+            { title: "疫苗與全球衛生", url: "topics/bill-gates/lesson-22.html" },
+            { title: "疫情的預言", url: "topics/bill-gates/lesson-23.html" },
+            { title: "氣候與能源", url: "topics/bill-gates/lesson-24.html" },
+            { title: "離婚與艾普斯坦爭議", url: "topics/bill-gates/lesson-25.html" },
+            { title: "2045 落日計畫與總結", url: "topics/bill-gates/lesson-26.html" },
+          ],
+        },
+      ],
     }
   ]
 };
