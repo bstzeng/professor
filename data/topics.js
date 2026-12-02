@@ -42165,6 +42165,168 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "terry-gou",
+      category: "bio",
+      title: "郭台銘：從電視旋鈕到代工帝國",
+      description:
+        "板橋的警察之子、海專與創業；模具與連接器、跑遍美國、前進深圳、上市與 CMMS 垂直整合；台灣最大製造業、蘋果與 iPhone、軍事化管理、2010 年跳樓事件、收購夏普、全球布局；郭語錄、鴻海速度、首富與爭議、3＋3 轉型；失去至親、再婚、公益與疫苗；2019 交棒與初選、2023 參選與退選、鴻海的 AI 時代。附生平時間軸、微笑曲線、手機價值分配、鴻海營收成長與小測驗。",
+      icon: "🔩",
+      url: "topics/terry-gou/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、營收與語錄",
+          icon: "📋",
+          url: "topics/terry-gou/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/terry-gou/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜少年",
+          courses: [
+            { title: "板橋的警察之子", url: "topics/terry-gou/lesson-01.html" },
+            { title: "海專與當兵", url: "topics/terry-gou/lesson-02.html" },
+            { title: "1974：鴻海塑膠", url: "topics/terry-gou/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜鴻海崛起",
+          courses: [
+            { title: "模具與連接器", url: "topics/terry-gou/lesson-04.html" },
+            { title: "跑遍美國", url: "topics/terry-gou/lesson-05.html" },
+            { title: "前進深圳", url: "topics/terry-gou/lesson-06.html" },
+            { title: "1991 上市", url: "topics/terry-gou/lesson-07.html" },
+            { title: "CMMS", url: "topics/terry-gou/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜代工帝國",
+          courses: [
+            { title: "台灣最大的製造業", url: "topics/terry-gou/lesson-09.html" },
+            { title: "蘋果與 iPhone", url: "topics/terry-gou/lesson-10.html" },
+            { title: "軍事化管理", url: "topics/terry-gou/lesson-11.html" },
+            { title: "2010 年跳樓事件", url: "topics/terry-gou/lesson-12.html" },
+            { title: "收購夏普", url: "topics/terry-gou/lesson-13.html" },
+            { title: "全球布局", url: "topics/terry-gou/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 D｜管理哲學",
+          courses: [
+            { title: "郭台銘語錄", url: "topics/terry-gou/lesson-15.html" },
+            { title: "鴻海速度", url: "topics/terry-gou/lesson-16.html" },
+            { title: "台灣首富", url: "topics/terry-gou/lesson-17.html" },
+            { title: "從代工到轉型", url: "topics/terry-gou/lesson-18.html" },
+          ],
+        },
+        {
+          title: "模組 E｜家庭與公益",
+          courses: [
+            { title: "失去至親", url: "topics/terry-gou/lesson-19.html" },
+            { title: "再婚", url: "topics/terry-gou/lesson-20.html" },
+            { title: "公益", url: "topics/terry-gou/lesson-21.html" },
+          ],
+        },
+        {
+          title: "模組 F｜交棒與政治",
+          courses: [
+            { title: "2019 年交棒", url: "topics/terry-gou/lesson-22.html" },
+            { title: "2019 年國民黨初選", url: "topics/terry-gou/lesson-23.html" },
+            { title: "2023 年參選與退選", url: "topics/terry-gou/lesson-24.html" },
+            { title: "鴻海的 AI 時代", url: "topics/terry-gou/lesson-25.html" },
+            { title: "總結", url: "topics/terry-gou/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "wang-yung-ching",
+      category: "bio",
+      title: "王永慶：經營之神",
+      description:
+        "新店直潭的茶農之子、嘉義米店與送米服務；木材生意、1954 年投資塑膠、以量制價、南亞與台化、瘦鵝理論；追根究柢與午餐會報、美國設廠、明志與長庚、二王、台塑四寶；六輕的由來、海滄計畫、麥寮填海、台塑石化、環境與工安爭議；勤勞樸實、合理化與異常管理、敢言與財富觀；交棒、在美國辭世、遺產與海外信託訴訟。附生平時間軸、米缸本子、以量制價、石化產業鏈與小測驗。",
+      icon: "🏗️",
+      url: "topics/wang-yung-ching/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、台塑四寶與六輕",
+          icon: "📋",
+          url: "topics/wang-yung-ching/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/wang-yung-ching/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜貧苦少年",
+          courses: [
+            { title: "新店直潭的茶農之子", url: "topics/wang-yung-ching/lesson-01.html" },
+            { title: "嘉義的米店", url: "topics/wang-yung-ching/lesson-02.html" },
+            { title: "米店的服務", url: "topics/wang-yung-ching/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜從木材到塑膠",
+          courses: [
+            { title: "戰爭與木材", url: "topics/wang-yung-ching/lesson-04.html" },
+            { title: "1954：投資塑膠", url: "topics/wang-yung-ching/lesson-05.html" },
+            { title: "賣不出去的 PVC", url: "topics/wang-yung-ching/lesson-06.html" },
+            { title: "南亞與台化", url: "topics/wang-yung-ching/lesson-07.html" },
+            { title: "瘦鵝理論", url: "topics/wang-yung-ching/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜台塑帝國",
+          courses: [
+            { title: "追根究柢", url: "topics/wang-yung-ching/lesson-09.html" },
+            { title: "走向世界", url: "topics/wang-yung-ching/lesson-10.html" },
+            { title: "明志與長庚", url: "topics/wang-yung-ching/lesson-11.html" },
+            { title: "兄弟同心", url: "topics/wang-yung-ching/lesson-12.html" },
+            { title: "台塑四寶", url: "topics/wang-yung-ching/lesson-13.html" },
+          ],
+        },
+        {
+          title: "模組 D｜六輕",
+          courses: [
+            { title: "六輕的由來", url: "topics/wang-yung-ching/lesson-14.html" },
+            { title: "海滄計畫", url: "topics/wang-yung-ching/lesson-15.html" },
+            { title: "麥寮填海", url: "topics/wang-yung-ching/lesson-16.html" },
+            { title: "台塑石化", url: "topics/wang-yung-ching/lesson-17.html" },
+            { title: "環境與工安", url: "topics/wang-yung-ching/lesson-18.html" },
+          ],
+        },
+        {
+          title: "模組 E｜經營哲學",
+          courses: [
+            { title: "勤勞樸實", url: "topics/wang-yung-ching/lesson-19.html" },
+            { title: "合理化與責任經營", url: "topics/wang-yung-ching/lesson-20.html" },
+            { title: "敢言的企業家", url: "topics/wang-yung-ching/lesson-21.html" },
+            { title: "王永慶的財富觀", url: "topics/wang-yung-ching/lesson-22.html" },
+          ],
+        },
+        {
+          title: "模組 F｜晚年與身後",
+          courses: [
+            { title: "交棒", url: "topics/wang-yung-ching/lesson-23.html" },
+            { title: "最後的旅程", url: "topics/wang-yung-ching/lesson-24.html" },
+            { title: "遺產與家族", url: "topics/wang-yung-ching/lesson-25.html" },
+            { title: "總結", url: "topics/wang-yung-ching/lesson-26.html" },
+          ],
+        },
+      ],
     }
   ]
 };
