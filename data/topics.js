@@ -41841,6 +41841,87 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "morris-chang",
+      category: "bio",
+      title: "張忠謀：晶圓代工之父",
+      description:
+        "寧波出生、戰亂中的童年、哈佛與 MIT、博士資格考兩度失利；希凡尼亞、德州儀器、史丹佛博士、學習曲線定價與離開德儀；通用器材、工研院院長、晶圓代工構想與 1987 年創立台積電；英特爾認證、上市、0.13 微米之戰、2009 年回任、蘋果訂單與製程領先；ICIC、不與客戶競爭、人才與管理觀點；交棒、APEC、全球設廠、自傳與影響。附生平時間軸、學習曲線定價、晶圓代工 vs IDM、製程節點演進與小測驗。",
+      icon: "🏭",
+      url: "topics/morris-chang/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表與製程節點",
+          icon: "📋",
+          url: "topics/morris-chang/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/morris-chang/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜離亂中的少年",
+          courses: [
+            { title: "寧波出生", url: "topics/morris-chang/lesson-01.html" },
+            { title: "從上海到美國", url: "topics/morris-chang/lesson-02.html" },
+            { title: "MIT 與兩次失敗", url: "topics/morris-chang/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜德州儀器",
+          courses: [
+            { title: "希凡尼亞", url: "topics/morris-chang/lesson-04.html" },
+            { title: "加入德州儀器", url: "topics/morris-chang/lesson-05.html" },
+            { title: "史丹佛博士與學習曲線", url: "topics/morris-chang/lesson-06.html" },
+            { title: "離開德儀", url: "topics/morris-chang/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜回到台灣",
+          courses: [
+            { title: "通用器材", url: "topics/morris-chang/lesson-08.html" },
+            { title: "工研院院長", url: "topics/morris-chang/lesson-09.html" },
+            { title: "晶圓代工的構想", url: "topics/morris-chang/lesson-10.html" },
+            { title: "1987 年：台積電誕生", url: "topics/morris-chang/lesson-11.html" },
+          ],
+        },
+        {
+          title: "模組 D｜台積電崛起",
+          courses: [
+            { title: "艱難的開始", url: "topics/morris-chang/lesson-12.html" },
+            { title: "上市與擴張", url: "topics/morris-chang/lesson-13.html" },
+            { title: "0.13 微米之戰", url: "topics/morris-chang/lesson-14.html" },
+            { title: "2009 年回任", url: "topics/morris-chang/lesson-15.html" },
+            { title: "蘋果訂單", url: "topics/morris-chang/lesson-16.html" },
+            { title: "製程領先", url: "topics/morris-chang/lesson-17.html" },
+          ],
+        },
+        {
+          title: "模組 E｜經營哲學",
+          courses: [
+            { title: "誠信", url: "topics/morris-chang/lesson-18.html" },
+            { title: "不與客戶競爭", url: "topics/morris-chang/lesson-19.html" },
+            { title: "人才與紀律", url: "topics/morris-chang/lesson-20.html" },
+            { title: "管理之道", url: "topics/morris-chang/lesson-21.html" },
+          ],
+        },
+        {
+          title: "模組 F｜晚年與影響",
+          courses: [
+            { title: "交棒", url: "topics/morris-chang/lesson-22.html" },
+            { title: "APEC 領袖代表", url: "topics/morris-chang/lesson-23.html" },
+            { title: "全球化與地緣政治", url: "topics/morris-chang/lesson-24.html" },
+            { title: "自傳", url: "topics/morris-chang/lesson-25.html" },
+            { title: "總結", url: "topics/morris-chang/lesson-26.html" },
+          ],
+        },
+      ],
     }
   ]
 };
