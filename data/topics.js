@@ -47,7 +47,8 @@ window.SITE_DATA = {
     { id: "mythology", label: "神話與傳說", icon: "🏺" },
     { id: "divination", label: "命理與占卜", icon: "🔮" },
     { id: "history", label: "歷史", icon: "📜" },
-    { id: "geography", label: "地理與旅遊", icon: "🗺️" }
+    { id: "geography", label: "地理與旅遊", icon: "🗺️" },
+    { id: "bio", label: "人物傳記", icon: "👤" }
   ],
   topics: [
     {
@@ -41685,6 +41686,82 @@ window.SITE_DATA = {
             { title: "防守技巧", url: "topics/bridge-advanced/lesson-44.html" },
             { title: "比賽策略", url: "topics/bridge-advanced/lesson-45.html" },
             { title: "總結", url: "topics/bridge-advanced/lesson-46.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "warren-buffett",
+      category: "bio",
+      title: "華倫・巴菲特：奧馬哈的先知",
+      description:
+        "奧馬哈的少年、葛拉漢與《智慧型股票投資人》；巴菲特合夥事業、菸屁股投資法、美國運通、1969 年解散；波克夏紡織廠、保險浮存金、查理・蒙格、喜詩糖果、可口可樂、所羅門兄弟事件；護城河、能力圈、安全邊際、市場先生、複利與致股東信；網路泡沫、2008 金融海嘯、蘋果、股東大會、交棒 Greg Abel 與捐出財富。附生平時間軸、複利計算機、內在價值試算與市場先生模擬。",
+      icon: "💰",
+      url: "topics/warren-buffett/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "年表、名言與投資",
+          icon: "📋",
+          url: "topics/warren-buffett/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/warren-buffett/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜成長",
+          courses: [
+            { title: "奧馬哈的少年", url: "topics/warren-buffett/lesson-01.html" },
+            { title: "葛拉漢與《智慧型股票投資人》", url: "topics/warren-buffett/lesson-02.html" },
+            { title: "從哥倫比亞到葛拉漢－紐曼", url: "topics/warren-buffett/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜合夥事業時期",
+          courses: [
+            { title: "巴菲特合夥事業", url: "topics/warren-buffett/lesson-04.html" },
+            { title: "「菸屁股」投資法", url: "topics/warren-buffett/lesson-05.html" },
+            { title: "美國運通的沙拉油醜聞", url: "topics/warren-buffett/lesson-06.html" },
+            { title: "1969 年解散合夥事業", url: "topics/warren-buffett/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜波克夏・海瑟威",
+          courses: [
+            { title: "一家紡織廠", url: "topics/warren-buffett/lesson-08.html" },
+            { title: "保險浮存金", url: "topics/warren-buffett/lesson-09.html" },
+            { title: "查理・蒙格", url: "topics/warren-buffett/lesson-10.html" },
+            { title: "喜詩糖果", url: "topics/warren-buffett/lesson-11.html" },
+            { title: "華盛頓郵報、可口可樂與吉列", url: "topics/warren-buffett/lesson-12.html" },
+            { title: "1987 年股災與所羅門兄弟事件", url: "topics/warren-buffett/lesson-13.html" },
+          ],
+        },
+        {
+          title: "模組 D｜投資思想",
+          courses: [
+            { title: "護城河", url: "topics/warren-buffett/lesson-14.html" },
+            { title: "能力圈", url: "topics/warren-buffett/lesson-15.html" },
+            { title: "安全邊際與內在價值", url: "topics/warren-buffett/lesson-16.html" },
+            { title: "市場先生", url: "topics/warren-buffett/lesson-17.html" },
+            { title: "複利", url: "topics/warren-buffett/lesson-18.html" },
+            { title: "致股東信", url: "topics/warren-buffett/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 E｜危機與晚年",
+          courses: [
+            { title: "網路泡沫", url: "topics/warren-buffett/lesson-20.html" },
+            { title: "2008 年金融海嘯", url: "topics/warren-buffett/lesson-21.html" },
+            { title: "蘋果", url: "topics/warren-buffett/lesson-22.html" },
+            { title: "波克夏股東大會", url: "topics/warren-buffett/lesson-23.html" },
+            { title: "傳承", url: "topics/warren-buffett/lesson-24.html" },
+            { title: "捐出財富", url: "topics/warren-buffett/lesson-25.html" },
+            { title: "總結", url: "topics/warren-buffett/lesson-26.html" },
           ],
         },
       ],
