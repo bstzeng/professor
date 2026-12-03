@@ -48,7 +48,8 @@ window.SITE_DATA = {
     { id: "divination", label: "命理與占卜", icon: "🔮" },
     { id: "history", label: "歷史", icon: "📜" },
     { id: "geography", label: "地理與旅遊", icon: "🗺️" },
-    { id: "bio", label: "人物傳記", icon: "👤" }
+    { id: "bio", label: "人物傳記", icon: "👤" },
+    { id: "growth", label: "自我成長", icon: "🌱" }
   ],
   topics: [
     {
@@ -42324,6 +42325,755 @@ window.SITE_DATA = {
             { title: "最後的旅程", url: "topics/wang-yung-ching/lesson-24.html" },
             { title: "遺產與家族", url: "topics/wang-yung-ching/lesson-25.html" },
             { title: "總結", url: "topics/wang-yung-ching/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "time-management",
+      category: "growth",
+      title: "時間管理實戰：從排優先順序到戰勝拖延",
+      description:
+        "時間管理其實是注意力與精力的管理：規劃謬誤、帕金森定律與時間盤點；艾森豪矩陣、80/20、SMART 與 OKR、每天最重要的三件事、學會說不；時間區塊、吃青蛙、番茄工作法、精力曲線與緩衝；拖延的情緒本質、時間動機理論、兩分鐘法則、執行意圖與誘惑綁定；切換成本、深度工作、會議與 Email、心流；GTD、看板、行事曆與每週回顧；學生、上班族、父母與自由工作者的實戰建議。附艾森豪矩陣、規劃謬誤估算、時間區塊、番茄鐘、拖延公式與小測驗。",
+      icon: "⏰",
+      url: "topics/time-management/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "方法、研究與常見數字",
+          icon: "📋",
+          url: "topics/time-management/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的七個互動練習",
+          icon: "🧪",
+          url: "topics/time-management/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜重新理解時間管理",
+          courses: [
+            { title: "時間管理其實是注意力管理", url: "topics/time-management/lesson-01.html" },
+            { title: "規劃謬誤", url: "topics/time-management/lesson-02.html" },
+            { title: "帕金森定律", url: "topics/time-management/lesson-03.html" },
+            { title: "時間盤點", url: "topics/time-management/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜決定做什麼",
+          courses: [
+            { title: "艾森豪矩陣", url: "topics/time-management/lesson-05.html" },
+            { title: "80/20 法則", url: "topics/time-management/lesson-06.html" },
+            { title: "設定好目標", url: "topics/time-management/lesson-07.html" },
+            { title: "每天最重要的三件事", url: "topics/time-management/lesson-08.html" },
+            { title: "學會說不", url: "topics/time-management/lesson-09.html" },
+          ],
+        },
+        {
+          title: "模組 C｜安排時間",
+          courses: [
+            { title: "時間區塊與時間盒", url: "topics/time-management/lesson-10.html" },
+            { title: "先吃掉那隻青蛙", url: "topics/time-management/lesson-11.html" },
+            { title: "番茄工作法", url: "topics/time-management/lesson-12.html" },
+            { title: "精力曲線", url: "topics/time-management/lesson-13.html" },
+            { title: "緩衝時間", url: "topics/time-management/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 D｜戰勝拖延",
+          courses: [
+            { title: "拖延是情緒問題", url: "topics/time-management/lesson-15.html" },
+            { title: "拖延的公式", url: "topics/time-management/lesson-16.html" },
+            { title: "兩分鐘法則", url: "topics/time-management/lesson-17.html" },
+            { title: "執行意圖", url: "topics/time-management/lesson-18.html" },
+            { title: "誘惑綁定", url: "topics/time-management/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 E｜專注與干擾",
+          courses: [
+            { title: "一心多用的代價", url: "topics/time-management/lesson-20.html" },
+            { title: "深度工作與通知", url: "topics/time-management/lesson-21.html" },
+            { title: "會議與 Email", url: "topics/time-management/lesson-22.html" },
+            { title: "心流", url: "topics/time-management/lesson-23.html" },
+          ],
+        },
+        {
+          title: "模組 F｜系統與工具",
+          courses: [
+            { title: "GTD：搞定", url: "topics/time-management/lesson-24.html" },
+            { title: "清單與看板", url: "topics/time-management/lesson-25.html" },
+            { title: "行事曆", url: "topics/time-management/lesson-26.html" },
+            { title: "每週回顧", url: "topics/time-management/lesson-27.html" },
+            { title: "選擇工具", url: "topics/time-management/lesson-28.html" },
+          ],
+        },
+        {
+          title: "模組 G｜不同情境",
+          courses: [
+            { title: "學生", url: "topics/time-management/lesson-29.html" },
+            { title: "上班族", url: "topics/time-management/lesson-30.html" },
+            { title: "父母", url: "topics/time-management/lesson-31.html" },
+            { title: "自由工作者", url: "topics/time-management/lesson-32.html" },
+          ],
+        },
+        {
+          title: "模組 H｜總結",
+          courses: [
+            { title: "總結", url: "topics/time-management/lesson-33.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "habits",
+      category: "growth",
+      title: "習慣養成的科學：從原子習慣到戒除壞習慣",
+      description:
+        "約四成的日常行為是習慣：習慣迴路、基底核與多巴胺、養成平均 66 天而不是 21 天；讓提示顯而易見、習慣堆疊、誘惑綁定、減少阻力、即時獎勵、從身分出發；反轉四大法則、替代反應、衝動衝浪、承諾機制與「不要連斷兩次」；意志力的爭議、自制力的祕密、自我決定論與目標梯度；運動、閱讀、早起、飲食與存錢的實戰；高原期與新起點效應。附每天進步 1%、自動化曲線、習慣追蹤表、習慣迴路與小測驗。",
+      icon: "🔁",
+      url: "topics/habits/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "四大法則與研究數字",
+          icon: "📋",
+          url: "topics/habits/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/habits/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜習慣是什麼",
+          courses: [
+            { title: "習慣占據了你的一天", url: "topics/habits/lesson-01.html" },
+            { title: "習慣迴路", url: "topics/habits/lesson-02.html" },
+            { title: "大腦裡的習慣", url: "topics/habits/lesson-03.html" },
+            { title: "養成習慣要多久？", url: "topics/habits/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜建立好習慣",
+          courses: [
+            { title: "讓提示顯而易見", url: "topics/habits/lesson-05.html" },
+            { title: "習慣堆疊", url: "topics/habits/lesson-06.html" },
+            { title: "讓它有吸引力", url: "topics/habits/lesson-07.html" },
+            { title: "讓它簡單易行", url: "topics/habits/lesson-08.html" },
+            { title: "讓它令人滿足", url: "topics/habits/lesson-09.html" },
+            { title: "從身分出發", url: "topics/habits/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜戒除壞習慣",
+          courses: [
+            { title: "反轉四大法則", url: "topics/habits/lesson-11.html" },
+            { title: "替代反應", url: "topics/habits/lesson-12.html" },
+            { title: "衝動衝浪", url: "topics/habits/lesson-13.html" },
+            { title: "承諾機制", url: "topics/habits/lesson-14.html" },
+            { title: "破戒之後", url: "topics/habits/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜動機與意志力",
+          courses: [
+            { title: "意志力是有限的嗎？", url: "topics/habits/lesson-16.html" },
+            { title: "自制力強的人的祕密", url: "topics/habits/lesson-17.html" },
+            { title: "內在動機與外在動機", url: "topics/habits/lesson-18.html" },
+            { title: "目標梯度", url: "topics/habits/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 E｜實戰",
+          courses: [
+            { title: "運動", url: "topics/habits/lesson-20.html" },
+            { title: "閱讀", url: "topics/habits/lesson-21.html" },
+            { title: "睡眠與早起", url: "topics/habits/lesson-22.html" },
+            { title: "飲食", url: "topics/habits/lesson-23.html" },
+            { title: "存錢", url: "topics/habits/lesson-24.html" },
+          ],
+        },
+        {
+          title: "模組 F｜長期",
+          courses: [
+            { title: "高原期與重新開始", url: "topics/habits/lesson-25.html" },
+            { title: "總結", url: "topics/habits/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "learning-how-to-learn",
+      category: "growth",
+      title: "學習如何學習：用認知科學讀書、記憶與練技能",
+      description:
+        "給大人自學的學習科學：專注與發散模式、工作記憶的限制、記憶的編碼與提取、睡眠鞏固；遺忘曲線、間隔重複、測驗效應、記憶宮殿與雙重編碼；費曼技巧、精緻化提問、例子與類比、組塊化、交錯練習；刻意練習、一萬小時的迷思、有益的困難、回饋與平台期；流暢性錯覺、學習風格迷思、手機與拖延；讀書考試、學語言、筆記法與學程式的實戰。附遺忘曲線、萊特納卡盒、學習方法排行、經典實驗與小測驗。",
+      icon: "🧠",
+      url: "topics/learning-how-to-learn/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "方法評比與經典研究",
+          icon: "📋",
+          url: "topics/learning-how-to-learn/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/learning-how-to-learn/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜大腦怎麼學",
+          courses: [
+            { title: "專注模式與發散模式", url: "topics/learning-how-to-learn/lesson-01.html" },
+            { title: "工作記憶的限制", url: "topics/learning-how-to-learn/lesson-02.html" },
+            { title: "從短期到長期記憶", url: "topics/learning-how-to-learn/lesson-03.html" },
+            { title: "睡眠與記憶", url: "topics/learning-how-to-learn/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜記得住",
+          courses: [
+            { title: "遺忘曲線", url: "topics/learning-how-to-learn/lesson-05.html" },
+            { title: "間隔重複", url: "topics/learning-how-to-learn/lesson-06.html" },
+            { title: "主動回想與測驗效應", url: "topics/learning-how-to-learn/lesson-07.html" },
+            { title: "記憶宮殿", url: "topics/learning-how-to-learn/lesson-08.html" },
+            { title: "雙重編碼", url: "topics/learning-how-to-learn/lesson-09.html" },
+          ],
+        },
+        {
+          title: "模組 C｜理解",
+          courses: [
+            { title: "費曼技巧", url: "topics/learning-how-to-learn/lesson-10.html" },
+            { title: "精緻化提問與自我解釋", url: "topics/learning-how-to-learn/lesson-11.html" },
+            { title: "具體例子與類比", url: "topics/learning-how-to-learn/lesson-12.html" },
+            { title: "組塊化", url: "topics/learning-how-to-learn/lesson-13.html" },
+            { title: "交錯練習", url: "topics/learning-how-to-learn/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 D｜技能",
+          courses: [
+            { title: "刻意練習", url: "topics/learning-how-to-learn/lesson-15.html" },
+            { title: "一萬小時的迷思", url: "topics/learning-how-to-learn/lesson-16.html" },
+            { title: "有益的困難", url: "topics/learning-how-to-learn/lesson-17.html" },
+            { title: "回饋", url: "topics/learning-how-to-learn/lesson-18.html" },
+            { title: "平台期", url: "topics/learning-how-to-learn/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 E｜學習的陷阱",
+          courses: [
+            { title: "流暢性錯覺", url: "topics/learning-how-to-learn/lesson-20.html" },
+            { title: "學習風格的迷思", url: "topics/learning-how-to-learn/lesson-21.html" },
+            { title: "一心多用與手機", url: "topics/learning-how-to-learn/lesson-22.html" },
+            { title: "拖延與學習", url: "topics/learning-how-to-learn/lesson-23.html" },
+          ],
+        },
+        {
+          title: "模組 F｜實戰",
+          courses: [
+            { title: "讀書與考試", url: "topics/learning-how-to-learn/lesson-24.html" },
+            { title: "學語言", url: "topics/learning-how-to-learn/lesson-25.html" },
+            { title: "筆記法", url: "topics/learning-how-to-learn/lesson-26.html" },
+            { title: "學程式與技術", url: "topics/learning-how-to-learn/lesson-27.html" },
+          ],
+        },
+        {
+          title: "模組 G｜總結",
+          courses: [
+            { title: "總結", url: "topics/learning-how-to-learn/lesson-28.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "emotional-resilience",
+      category: "growth",
+      title: "情緒管理與心理韌性：認識情緒、改變想法、從挫折中復原",
+      description:
+        "情緒是訊號：情緒顆粒度與情緒標記、自律神經、壓力反應與倒 U 曲線；ABC 模型、十種思考陷阱、蘇格拉底式提問、重新評估與壓抑、反芻與擔憂；呼吸、運動、睡眠與行為活化；焦慮、憤怒、悲傷、羞愧與孤單；韌性的研究、自我關懷、意義感、社會支持與創傷後成長；憂鬱與焦慮的警訊及台灣的求助管道。附思考陷阱辨識、ABC 思考紀錄、壓力曲線、呼吸節拍器與小測驗。",
+      icon: "🌦️",
+      url: "topics/emotional-resilience/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "思考陷阱、工具與求助資源",
+          icon: "📋",
+          url: "topics/emotional-resilience/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/emotional-resilience/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識情緒",
+          courses: [
+            { title: "情緒是什麼", url: "topics/emotional-resilience/lesson-01.html" },
+            { title: "情緒顆粒度", url: "topics/emotional-resilience/lesson-02.html" },
+            { title: "身體與情緒", url: "topics/emotional-resilience/lesson-03.html" },
+            { title: "壓力反應", url: "topics/emotional-resilience/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜想法",
+          courses: [
+            { title: "ABC 模型", url: "topics/emotional-resilience/lesson-05.html" },
+            { title: "十種思考陷阱", url: "topics/emotional-resilience/lesson-06.html" },
+            { title: "蘇格拉底式提問", url: "topics/emotional-resilience/lesson-07.html" },
+            { title: "重新評估與壓抑", url: "topics/emotional-resilience/lesson-08.html" },
+            { title: "反芻與擔憂", url: "topics/emotional-resilience/lesson-09.html" },
+          ],
+        },
+        {
+          title: "模組 C｜身體與行為",
+          courses: [
+            { title: "呼吸", url: "topics/emotional-resilience/lesson-10.html" },
+            { title: "運動", url: "topics/emotional-resilience/lesson-11.html" },
+            { title: "睡眠與情緒", url: "topics/emotional-resilience/lesson-12.html" },
+            { title: "行為活化", url: "topics/emotional-resilience/lesson-13.html" },
+          ],
+        },
+        {
+          title: "模組 D｜個別情緒",
+          courses: [
+            { title: "焦慮", url: "topics/emotional-resilience/lesson-14.html" },
+            { title: "憤怒", url: "topics/emotional-resilience/lesson-15.html" },
+            { title: "悲傷與失落", url: "topics/emotional-resilience/lesson-16.html" },
+            { title: "羞愧與罪惡感", url: "topics/emotional-resilience/lesson-17.html" },
+            { title: "孤單", url: "topics/emotional-resilience/lesson-18.html" },
+          ],
+        },
+        {
+          title: "模組 E｜韌性",
+          courses: [
+            { title: "韌性是什麼", url: "topics/emotional-resilience/lesson-19.html" },
+            { title: "自我關懷", url: "topics/emotional-resilience/lesson-20.html" },
+            { title: "意義感", url: "topics/emotional-resilience/lesson-21.html" },
+            { title: "社會支持", url: "topics/emotional-resilience/lesson-22.html" },
+            { title: "創傷後成長", url: "topics/emotional-resilience/lesson-23.html" },
+          ],
+        },
+        {
+          title: "模組 F｜什麼時候要求助",
+          courses: [
+            { title: "憂鬱與焦慮的警訊", url: "topics/emotional-resilience/lesson-24.html" },
+            { title: "求助管道", url: "topics/emotional-resilience/lesson-25.html" },
+            { title: "總結", url: "topics/emotional-resilience/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "decision-making",
+      category: "growth",
+      title: "決策的藝術：在不確定中做出更好的選擇",
+      description:
+        "好決定不等於好結果：期望值、機會成本與邊際思考；基本率、貝氏更新、風險偏好與展望理論、校準與超級預測者；沉沒成本、確認偏誤、錨定、框架效應、過度自信與現狀偏誤；富蘭克林的道德代數與加權決策矩陣、事前驗屍、單向門與雙向門、10/10/10 與悔恨最小化、滿意者與最大化者、直覺何時可靠；群體迷思、群眾的智慧與紅隊；人生重大決定與決策日誌。附期望值、決策矩陣、醫學檢驗的貝氏推理、校準測驗與小測驗。",
+      icon: "🧭",
+      url: "topics/decision-making/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "偏誤、工具與經典實驗",
+          icon: "📋",
+          url: "topics/decision-making/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/decision-making/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜決策的基礎",
+          courses: [
+            { title: "好決定不等於好結果", url: "topics/decision-making/lesson-01.html" },
+            { title: "期望值", url: "topics/decision-making/lesson-02.html" },
+            { title: "機會成本", url: "topics/decision-making/lesson-03.html" },
+            { title: "邊際思考", url: "topics/decision-making/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜不確定與機率",
+          courses: [
+            { title: "基本率", url: "topics/decision-making/lesson-05.html" },
+            { title: "貝氏更新", url: "topics/decision-making/lesson-06.html" },
+            { title: "風險偏好與效用", url: "topics/decision-making/lesson-07.html" },
+            { title: "校準與預測", url: "topics/decision-making/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜偏誤",
+          courses: [
+            { title: "沉沒成本", url: "topics/decision-making/lesson-09.html" },
+            { title: "確認偏誤", url: "topics/decision-making/lesson-10.html" },
+            { title: "錨定", url: "topics/decision-making/lesson-11.html" },
+            { title: "框架效應", url: "topics/decision-making/lesson-12.html" },
+            { title: "過度自信", url: "topics/decision-making/lesson-13.html" },
+            { title: "現狀偏誤與預設值", url: "topics/decision-making/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 D｜決策方法",
+          courses: [
+            { title: "加權決策矩陣", url: "topics/decision-making/lesson-15.html" },
+            { title: "事前驗屍", url: "topics/decision-making/lesson-16.html" },
+            { title: "可逆與不可逆", url: "topics/decision-making/lesson-17.html" },
+            { title: "從未來看現在", url: "topics/decision-making/lesson-18.html" },
+            { title: "選擇太多", url: "topics/decision-making/lesson-19.html" },
+            { title: "直覺什麼時候可靠？", url: "topics/decision-making/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜團體決策",
+          courses: [
+            { title: "群體迷思", url: "topics/decision-making/lesson-21.html" },
+            { title: "群眾的智慧", url: "topics/decision-making/lesson-22.html" },
+            { title: "唱反調與紅隊", url: "topics/decision-making/lesson-23.html" },
+          ],
+        },
+        {
+          title: "模組 F｜人生決策",
+          courses: [
+            { title: "人生的重大決定", url: "topics/decision-making/lesson-24.html" },
+            { title: "決策日誌", url: "topics/decision-making/lesson-25.html" },
+            { title: "總結", url: "topics/decision-making/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "negotiation",
+      category: "growth",
+      title: "說服與談判：從影響力原則到雙贏協議",
+      description:
+        "Cialdini 的七個影響力原則、亞里斯多德的人格情感邏輯、兩條說服路徑；分配式與整合式談判、BATNA、底線與可協議區間、立場與利益；錨定與誰先開價、讓步的節奏、多議題交換、客觀標準、提問傾聽與沉默；常見戰術、最後期限、如何說不、辨識操縱；談薪水、買車、租屋買房、客戶與廠商、家人伴侶、跨文化；情緒與談判倫理。附可協議區間、議價模擬、多議題交換與小測驗。",
+      icon: "🤝",
+      url: "topics/negotiation/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "原則、準備清單與戰術",
+          icon: "📋",
+          url: "topics/negotiation/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/negotiation/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜說服的心理",
+          courses: [
+            { title: "影響力的原則（上）", url: "topics/negotiation/lesson-01.html" },
+            { title: "影響力的原則（下）", url: "topics/negotiation/lesson-02.html" },
+            { title: "人格、情感與邏輯", url: "topics/negotiation/lesson-03.html" },
+            { title: "兩條說服路徑", url: "topics/negotiation/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜談判的基礎",
+          courses: [
+            { title: "什麼是談判", url: "topics/negotiation/lesson-05.html" },
+            { title: "BATNA", url: "topics/negotiation/lesson-06.html" },
+            { title: "底線、目標與可協議區間", url: "topics/negotiation/lesson-07.html" },
+            { title: "立場與利益", url: "topics/negotiation/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜策略",
+          courses: [
+            { title: "錨定與誰先開價", url: "topics/negotiation/lesson-09.html" },
+            { title: "讓步的節奏", url: "topics/negotiation/lesson-10.html" },
+            { title: "把餅做大", url: "topics/negotiation/lesson-11.html" },
+            { title: "客觀標準", url: "topics/negotiation/lesson-12.html" },
+            { title: "提問、傾聽與沉默", url: "topics/negotiation/lesson-13.html" },
+          ],
+        },
+        {
+          title: "模組 D｜戰術與防禦",
+          courses: [
+            { title: "常見的談判戰術", url: "topics/negotiation/lesson-14.html" },
+            { title: "時間與最後期限", url: "topics/negotiation/lesson-15.html" },
+            { title: "如何說不", url: "topics/negotiation/lesson-16.html" },
+            { title: "辨識操縱", url: "topics/negotiation/lesson-17.html" },
+          ],
+        },
+        {
+          title: "模組 E｜情境",
+          courses: [
+            { title: "談薪水", url: "topics/negotiation/lesson-18.html" },
+            { title: "買車", url: "topics/negotiation/lesson-19.html" },
+            { title: "租屋與買房", url: "topics/negotiation/lesson-20.html" },
+            { title: "客戶與廠商", url: "topics/negotiation/lesson-21.html" },
+            { title: "家人與伴侶", url: "topics/negotiation/lesson-22.html" },
+            { title: "跨文化談判", url: "topics/negotiation/lesson-23.html" },
+          ],
+        },
+        {
+          title: "模組 F｜倫理與總結",
+          courses: [
+            { title: "情緒與關係", url: "topics/negotiation/lesson-24.html" },
+            { title: "談判倫理", url: "topics/negotiation/lesson-25.html" },
+            { title: "總結", url: "topics/negotiation/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "relationships",
+      category: "growth",
+      title: "人際關係與友誼經營：建立、維持與修復關係",
+      description:
+        "哈佛成人發展研究、孤獨與健康、鄧巴數；交朋友需要的時數、重複見面、36 個問題與成年後交朋友；積極主動回應好消息、感謝、5 比 1、四騎士與修復、傾聽與非暴力溝通；依附理論與成人依附、界線與說不；家人、伴侶、同事與網路關係；衝突、背叛與原諒、有毒的關係與疏遠後重新聯絡。附社交同心圓、友誼時數、正負互動比、依附二維圖與小測驗。",
+      icon: "🫂",
+      url: "topics/relationships/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "研究數字、溝通工具與求助資源",
+          icon: "📋",
+          url: "topics/relationships/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/relationships/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜為什麼關係這麼重要",
+          courses: [
+            { title: "最長的幸福研究", url: "topics/relationships/lesson-01.html" },
+            { title: "孤獨與健康", url: "topics/relationships/lesson-02.html" },
+            { title: "鄧巴數", url: "topics/relationships/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜建立關係",
+          courses: [
+            { title: "交朋友要多少小時？", url: "topics/relationships/lesson-04.html" },
+            { title: "重複見面", url: "topics/relationships/lesson-05.html" },
+            { title: "自我揭露", url: "topics/relationships/lesson-06.html" },
+            { title: "成年後交朋友", url: "topics/relationships/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜維持關係",
+          courses: [
+            { title: "回應好消息", url: "topics/relationships/lesson-08.html" },
+            { title: "感謝", url: "topics/relationships/lesson-09.html" },
+            { title: "5 比 1", url: "topics/relationships/lesson-10.html" },
+            { title: "四騎士與修復", url: "topics/relationships/lesson-11.html" },
+            { title: "傾聽與非暴力溝通", url: "topics/relationships/lesson-12.html" },
+          ],
+        },
+        {
+          title: "模組 D｜依附與界線",
+          courses: [
+            { title: "依附理論", url: "topics/relationships/lesson-13.html" },
+            { title: "成人依附", url: "topics/relationships/lesson-14.html" },
+            { title: "設立界線", url: "topics/relationships/lesson-15.html" },
+            { title: "討好與說不", url: "topics/relationships/lesson-16.html" },
+          ],
+        },
+        {
+          title: "模組 E｜不同的關係",
+          courses: [
+            { title: "家人", url: "topics/relationships/lesson-17.html" },
+            { title: "伴侶", url: "topics/relationships/lesson-18.html" },
+            { title: "同事", url: "topics/relationships/lesson-19.html" },
+            { title: "網路上的關係", url: "topics/relationships/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 F｜困難的時候",
+          courses: [
+            { title: "處理衝突", url: "topics/relationships/lesson-21.html" },
+            { title: "背叛與原諒", url: "topics/relationships/lesson-22.html" },
+            { title: "有毒的關係", url: "topics/relationships/lesson-23.html" },
+            { title: "疏遠與重新聯絡", url: "topics/relationships/lesson-24.html" },
+            { title: "總結", url: "topics/relationships/lesson-25.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "mindfulness",
+      category: "growth",
+      title: "正念與冥想：注意力、覺察與科學證據",
+      description:
+        "卡巴金的正念定義、從佛教的「念」到正念減壓與正念認知療法、走神研究與預設模式網路；觀呼吸、身體掃描、行走冥想、慈心冥想、觀察念頭與日常正念；統合分析的證據、預防憂鬱復發、大腦改變的爭議、炒作與副作用；壓力、睡眠、工作、情緒與孩子的應用；雜念、昏沉與建立習慣。附靜坐模擬、身體掃描引導、研究證據圖、年表與小測驗。",
+      icon: "🪷",
+      url: "topics/mindfulness/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "練習方法、研究證據與年表",
+          icon: "📋",
+          url: "topics/mindfulness/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/mindfulness/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜正念是什麼",
+          courses: [
+            { title: "正念的定義", url: "topics/mindfulness/lesson-01.html" },
+            { title: "從寺院到醫院", url: "topics/mindfulness/lesson-02.html" },
+            { title: "走神的大腦", url: "topics/mindfulness/lesson-03.html" },
+            { title: "正念不是什麼", url: "topics/mindfulness/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜練習",
+          courses: [
+            { title: "觀呼吸", url: "topics/mindfulness/lesson-05.html" },
+            { title: "身體掃描", url: "topics/mindfulness/lesson-06.html" },
+            { title: "行走冥想", url: "topics/mindfulness/lesson-07.html" },
+            { title: "慈心冥想", url: "topics/mindfulness/lesson-08.html" },
+            { title: "觀察念頭", url: "topics/mindfulness/lesson-09.html" },
+            { title: "日常正念", url: "topics/mindfulness/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜科學證據",
+          courses: [
+            { title: "正念有效嗎？", url: "topics/mindfulness/lesson-11.html" },
+            { title: "正念認知療法", url: "topics/mindfulness/lesson-12.html" },
+            { title: "冥想會改變大腦嗎？", url: "topics/mindfulness/lesson-13.html" },
+            { title: "炒作與副作用", url: "topics/mindfulness/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 D｜應用",
+          courses: [
+            { title: "壓力", url: "topics/mindfulness/lesson-15.html" },
+            { title: "睡眠", url: "topics/mindfulness/lesson-16.html" },
+            { title: "工作與專注", url: "topics/mindfulness/lesson-17.html" },
+            { title: "情緒與人際", url: "topics/mindfulness/lesson-18.html" },
+            { title: "孩子與學校", url: "topics/mindfulness/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 E｜常見困難",
+          courses: [
+            { title: "坐不住、雜念太多", url: "topics/mindfulness/lesson-20.html" },
+            { title: "昏沉與無聊", url: "topics/mindfulness/lesson-21.html" },
+            { title: "建立練習習慣", url: "topics/mindfulness/lesson-22.html" },
+            { title: "App、課程與老師", url: "topics/mindfulness/lesson-23.html" },
+          ],
+        },
+        {
+          title: "模組 F｜總結",
+          courses: [
+            { title: "總結", url: "topics/mindfulness/lesson-24.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "decluttering",
+      category: "growth",
+      title: "斷捨離與整理術：放下物品，找回空間與心力",
+      description:
+        "雜物與壓力、稟賦效應與沉沒成本、山下英子的斷捨離與近藤麻理惠的心動整理；依類別整理、四箱法、一進一出、20/20 規則與 30 天極簡遊戲；衣服與膠囊衣櫥、書、文件、紀念品、廚房小物與數位斷捨離；直立收納、依動線收納與標籤；二手捐贈、台灣的回收方式、家人的東西與瑞典死亡清理；買前先問與囤積症。附留或不留流程圖、30 天遊戲計算、衣櫥 80/20、年表與小測驗。",
+      icon: "🧹",
+      url: "topics/decluttering/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "方法、規則、出清管道與年表",
+          icon: "📋",
+          url: "topics/decluttering/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/decluttering/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜為什麼丟不掉",
+          courses: [
+            { title: "雜物的代價", url: "topics/decluttering/lesson-01.html" },
+            { title: "擁有的魔力", url: "topics/decluttering/lesson-02.html" },
+            { title: "「也許有一天會用到」", url: "topics/decluttering/lesson-03.html" },
+            { title: "斷捨離是什麼", url: "topics/decluttering/lesson-04.html" },
+            { title: "近藤麻理惠", url: "topics/decluttering/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜方法",
+          courses: [
+            { title: "依類別，不依房間", url: "topics/decluttering/lesson-06.html" },
+            { title: "心動測試", url: "topics/decluttering/lesson-07.html" },
+            { title: "四箱法", url: "topics/decluttering/lesson-08.html" },
+            { title: "一進一出與 20/20 規則", url: "topics/decluttering/lesson-09.html" },
+            { title: "30 天極簡遊戲", url: "topics/decluttering/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜分區整理",
+          courses: [
+            { title: "衣服", url: "topics/decluttering/lesson-11.html" },
+            { title: "書", url: "topics/decluttering/lesson-12.html" },
+            { title: "文件", url: "topics/decluttering/lesson-13.html" },
+            { title: "紀念品與照片", url: "topics/decluttering/lesson-14.html" },
+            { title: "廚房與小物", url: "topics/decluttering/lesson-15.html" },
+            { title: "數位斷捨離", url: "topics/decluttering/lesson-16.html" },
+          ],
+        },
+        {
+          title: "模組 D｜收納",
+          courses: [
+            { title: "直立收納", url: "topics/decluttering/lesson-17.html" },
+            { title: "依動線與頻率", url: "topics/decluttering/lesson-18.html" },
+            { title: "標籤與看得見", url: "topics/decluttering/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 E｜出清",
+          courses: [
+            { title: "二手與捐贈", url: "topics/decluttering/lesson-20.html" },
+            { title: "台灣的回收方式", url: "topics/decluttering/lesson-21.html" },
+            { title: "家人的東西", url: "topics/decluttering/lesson-22.html" },
+          ],
+        },
+        {
+          title: "模組 F｜維持",
+          courses: [
+            { title: "買之前先問", url: "topics/decluttering/lesson-23.html" },
+            { title: "當整理變成困難", url: "topics/decluttering/lesson-24.html" },
+            { title: "總結", url: "topics/decluttering/lesson-25.html" },
           ],
         },
       ],
