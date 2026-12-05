@@ -43077,6 +43077,87 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "rapid-skill",
+      category: "growth",
+      title: "快速學會一項技能：從零到上手的方法",
+      description:
+        "知道和做得到、Fitts 與 Posner 三階段、練習的冪次法則與 Dreyfus 五階段；具體目標、拆解技能、二八法則、找出瓶頸、前 20 小時與後設學習；直接練習、刻意練習、85% 甜蜜難度、回饋、分段與整體、打亂練習、變化練習、先慢後快、模仿與心像練習；睡眠與分散練習；平台期、動機與習慣、同時學兩個技能；吉他、程式、游泳、外語的實戰計畫與 30 天範本。附練習曲線、技能拆解器、甜蜜難度區、重複與打亂練習、集中與分散練習、年表與小測驗。",
+      icon: "🎯",
+      url: "topics/rapid-skill/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "步驟、練習方法、研究與年表",
+          icon: "📋",
+          url: "topics/rapid-skill/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的七個互動練習",
+          icon: "🧪",
+          url: "topics/rapid-skill/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜技能是怎麼學會的",
+          courses: [
+            { title: "「學會」是什麼意思", url: "topics/rapid-skill/lesson-01.html" },
+            { title: "三個學習階段", url: "topics/rapid-skill/lesson-02.html" },
+            { title: "練習的冪次法則", url: "topics/rapid-skill/lesson-03.html" },
+            { title: "從新手到專家", url: "topics/rapid-skill/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜開始之前",
+          courses: [
+            { title: "定一個具體目標", url: "topics/rapid-skill/lesson-05.html" },
+            { title: "拆解技能", url: "topics/rapid-skill/lesson-06.html" },
+            { title: "二八法則", url: "topics/rapid-skill/lesson-07.html" },
+            { title: "找出瓶頸", url: "topics/rapid-skill/lesson-08.html" },
+            { title: "前 20 小時", url: "topics/rapid-skill/lesson-09.html" },
+            { title: "先研究怎麼學", url: "topics/rapid-skill/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜怎麼練才有效",
+          courses: [
+            { title: "直接練真的東西", url: "topics/rapid-skill/lesson-11.html" },
+            { title: "刻意練習", url: "topics/rapid-skill/lesson-12.html" },
+            { title: "難度要剛好", url: "topics/rapid-skill/lesson-13.html" },
+            { title: "回饋", url: "topics/rapid-skill/lesson-14.html" },
+            { title: "分段練習與整體練習", url: "topics/rapid-skill/lesson-15.html" },
+            { title: "打亂練習", url: "topics/rapid-skill/lesson-16.html" },
+            { title: "變化練習", url: "topics/rapid-skill/lesson-17.html" },
+            { title: "先慢後快", url: "topics/rapid-skill/lesson-18.html" },
+            { title: "模仿與腦中演練", url: "topics/rapid-skill/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 D｜身體與時間",
+          courses: [
+            { title: "睡眠與分散練習", url: "topics/rapid-skill/lesson-20.html" },
+            { title: "一次練多久", url: "topics/rapid-skill/lesson-21.html" },
+          ],
+        },
+        {
+          title: "模組 E｜卡關與維持",
+          courses: [
+            { title: "平台期", url: "topics/rapid-skill/lesson-22.html" },
+            { title: "動機與習慣", url: "topics/rapid-skill/lesson-23.html" },
+            { title: "同時學兩個技能", url: "topics/rapid-skill/lesson-24.html" },
+          ],
+        },
+        {
+          title: "模組 F｜實戰與總結",
+          courses: [
+            { title: "實戰範例", url: "topics/rapid-skill/lesson-25.html" },
+            { title: "總結", url: "topics/rapid-skill/lesson-26.html" },
+          ],
+        },
+      ],
     }
   ]
 };
