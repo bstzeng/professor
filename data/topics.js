@@ -43158,6 +43158,85 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "brain-training",
+      category: "growth",
+      title: "訓練大腦：神經可塑性與大腦保養的科學",
+      description:
+        "神經元怎麼放電、神經可塑性與赫布學習、計程車司機的海馬迴、學雜耍改變灰質、成人神經新生之爭；大腦訓練遊戲與 Lumosity 和解、BBC 大腦訓練實驗、近遷移與遠遷移、n-back 與工作記憶、ACTIVE 試驗 20 年追蹤；有氧運動、睡眠、學新技能、社交與聽力、壓力、飲食；認知儲備、《刺胳針》14 個可改變的失智風險因子、FINGER 多重介入；10% 大腦、左右腦、莫札特效應與健腦保健食品的迷思。附神經元放電模擬、突觸用進廢退、訓練遷移、風險因子圖、年表與小測驗。",
+      icon: "🧩",
+      url: "topics/brain-training/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "證據等級、風險因子、研究與年表",
+          icon: "📋",
+          url: "topics/brain-training/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/brain-training/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜大腦會改變嗎",
+          courses: [
+            { title: "神經元怎麼傳遞訊息", url: "topics/brain-training/lesson-01.html" },
+            { title: "神經可塑性", url: "topics/brain-training/lesson-02.html" },
+            { title: "計程車司機的海馬迴", url: "topics/brain-training/lesson-03.html" },
+            { title: "學雜耍改變灰質", url: "topics/brain-training/lesson-04.html" },
+            { title: "成人會長出新的神經元嗎", url: "topics/brain-training/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜大腦訓練遊戲有用嗎",
+          courses: [
+            { title: "腦力遊戲產業", url: "topics/brain-training/lesson-06.html" },
+            { title: "BBC 大腦訓練實驗", url: "topics/brain-training/lesson-07.html" },
+            { title: "近遷移與遠遷移", url: "topics/brain-training/lesson-08.html" },
+            { title: "n-back 與工作記憶", url: "topics/brain-training/lesson-09.html" },
+            { title: "ACTIVE 試驗", url: "topics/brain-training/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜真的有證據的方法",
+          courses: [
+            { title: "有氧運動", url: "topics/brain-training/lesson-11.html" },
+            { title: "睡眠", url: "topics/brain-training/lesson-12.html" },
+            { title: "學新的複雜技能", url: "topics/brain-training/lesson-13.html" },
+            { title: "社交與聽力", url: "topics/brain-training/lesson-14.html" },
+            { title: "壓力與心情", url: "topics/brain-training/lesson-15.html" },
+            { title: "飲食", url: "topics/brain-training/lesson-16.html" },
+          ],
+        },
+        {
+          title: "模組 D｜降低失智風險",
+          courses: [
+            { title: "認知儲備", url: "topics/brain-training/lesson-17.html" },
+            { title: "14 個可改變的風險因子", url: "topics/brain-training/lesson-18.html" },
+            { title: "FINGER 試驗", url: "topics/brain-training/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 E｜迷思",
+          courses: [
+            { title: "只用了 10% 的大腦", url: "topics/brain-training/lesson-20.html" },
+            { title: "左腦人與右腦人", url: "topics/brain-training/lesson-21.html" },
+            { title: "莫札特效應", url: "topics/brain-training/lesson-22.html" },
+            { title: "健腦保健食品", url: "topics/brain-training/lesson-23.html" },
+          ],
+        },
+        {
+          title: "模組 F｜總結",
+          courses: [
+            { title: "你的大腦保養計畫", url: "topics/brain-training/lesson-24.html" },
+          ],
+        },
+      ],
     }
   ]
 };
