@@ -43237,6 +43237,81 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "purposeful-learning",
+      category: "growth",
+      title: "有目標、有紀律的學習與獨立思考：從張忠謀的學習觀出發",
+      description:
+        "從張忠謀的學習歷程出發：愛讀書的童年、哈佛與 MIT 學會如何學習與獨立思考、有目標（長期與短期）、有紀律（每天閱讀、筆記與複習）、有計畫（先打基礎再交流）、在工作中學；目標設定理論、長期目標拆解、專業與廣度、選對材料；紀律與習慣、深度閱讀、間隔複習、主動回想與費曼技巧、終身學習與好奇心；獨立思考、先想再查、提問、第一原理、認知偏誤、從眾實驗、智識謙遜與 AI 時代的思考。附學習時間分配器、學習複利、從眾實驗、先想再查、年表與小測驗。",
+      icon: "🎓",
+      url: "topics/purposeful-learning/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "張忠謀的學習方法、學習科學與思考工具",
+          icon: "📋",
+          url: "topics/purposeful-learning/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/purposeful-learning/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜張忠謀怎麼學",
+          courses: [
+            { title: "愛讀書的孩子", url: "topics/purposeful-learning/lesson-01.html" },
+            { title: "哈佛、MIT 與兩次失敗", url: "topics/purposeful-learning/lesson-02.html" },
+            { title: "有目標", url: "topics/purposeful-learning/lesson-03.html" },
+            { title: "有紀律", url: "topics/purposeful-learning/lesson-04.html" },
+            { title: "有計畫", url: "topics/purposeful-learning/lesson-05.html" },
+            { title: "在工作中學", url: "topics/purposeful-learning/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 B｜有目標的學習",
+          courses: [
+            { title: "為什麼要有目標", url: "topics/purposeful-learning/lesson-07.html" },
+            { title: "長期目標拆成短期目標", url: "topics/purposeful-learning/lesson-08.html" },
+            { title: "專業與廣度", url: "topics/purposeful-learning/lesson-09.html" },
+            { title: "選對學習材料", url: "topics/purposeful-learning/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜有紀律的學習",
+          courses: [
+            { title: "紀律不等於意志力", url: "topics/purposeful-learning/lesson-11.html" },
+            { title: "深度閱讀", url: "topics/purposeful-learning/lesson-12.html" },
+            { title: "筆記與定期複習", url: "topics/purposeful-learning/lesson-13.html" },
+            { title: "讀完要能說出來", url: "topics/purposeful-learning/lesson-14.html" },
+            { title: "終身學習與好奇心", url: "topics/purposeful-learning/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜獨立思考",
+          courses: [
+            { title: "獨立思考是什麼", url: "topics/purposeful-learning/lesson-16.html" },
+            { title: "先自己想，再查答案", url: "topics/purposeful-learning/lesson-17.html" },
+            { title: "問好問題", url: "topics/purposeful-learning/lesson-18.html" },
+            { title: "從根本思考", url: "topics/purposeful-learning/lesson-19.html" },
+            { title: "檢驗證據與偏誤", url: "topics/purposeful-learning/lesson-20.html" },
+            { title: "為什麼人會從眾", url: "topics/purposeful-learning/lesson-21.html" },
+            { title: "獨立思考需要謙虛", url: "topics/purposeful-learning/lesson-22.html" },
+            { title: "AI 時代的獨立思考", url: "topics/purposeful-learning/lesson-23.html" },
+          ],
+        },
+        {
+          title: "模組 E｜實踐",
+          courses: [
+            { title: "你的學習計畫", url: "topics/purposeful-learning/lesson-24.html" },
+            { title: "總結", url: "topics/purposeful-learning/lesson-25.html" },
+          ],
+        },
+      ],
     }
   ]
 };
