@@ -55,13 +55,14 @@ JS = r"""
       var CC = [BL, OR, GN, PU, TL, RD, YL], t0 = Math.floor(m[0] / 60) * 60;
       o += rc(20, 8, 600, 16, 'rgba(150,160,170,0.18)', '', 3);
       for (var i = 0; i < n - 1; i++) { var a = 20 + (m[i] - t0) / 1440 * 600, w = (m[i + 1] - m[i]) / 1440 * 600; o += rc(a, 8, w, 16, CC[i % 7], i === k ? 'var(--text)' : '', 2); }
+      o += rc(20 + (m[n - 1] - t0) / 1440 * 600, 8, 6, 16, CC[(n - 1) % 7], k === n - 1 ? 'var(--text)' : '', 2);
       for (var h = 0; h <= 24; h += 3) o += tx(20 + h * 25, 36, hm(t0 + h * 60), 9, 'var(--text-muted)');
       var y0 = 50, RH = 30;
       D.forEach(function (d, i) { var y = y0 + i * RH, on = i === k;
         o += '<g data-i="' + i + '" style="cursor:pointer">' + rc(16, y, 608, RH - 4, on ? 'rgba(59,110,168,0.16)' : 'rgba(150,160,170,0.06)', '', 6);
         o += tx(76, y + 18, d[0], 13, on ? BL : 'var(--text-muted)', 'end') + ci(94, y + 13, on ? 6 : 4.5, CC[i % 7]);
         o += tx(110, y + 18, d[1], 13.5, 'var(--text)', 'start');
-        if (i < n - 1) { var L = m[i + 1] - m[i], w = Math.min(130, L / 240 * 130); o += rc(470, y + 7, w, 12, CC[i % 7], '', 3) + tx(612, y + 18, dur(L), 10.5, 'var(--text-muted)', 'end'); }
+        if (i < n - 1) { var L = m[i + 1] - m[i], w = Math.min(130, L / 240 * 130); o += rc(470, y + 7, w, 12, CC[i % 7], '', 3) + tx(612, y + 18, dur(L), 10.5, 'var(--text-muted)', 'end'); } else o += tx(612, y + 18, '收尾・時間不定', 10.5, 'var(--text-muted)', 'end');
         o += '</g>'; });
       for (var j = 0; j < n - 1; j++) o += ln(94, y0 + j * RH + 19, 94, y0 + (j + 1) * RH + 7, GY, 1);
       view.innerHTML = svgw('0 0 640 ' + (y0 + n * RH + 4), o);
