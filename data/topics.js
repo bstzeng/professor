@@ -49,7 +49,8 @@ window.SITE_DATA = {
     { id: "history", label: "歷史", icon: "📜" },
     { id: "geography", label: "地理與旅遊", icon: "🗺️" },
     { id: "bio", label: "人物傳記", icon: "👤" },
-    { id: "growth", label: "自我成長", icon: "🌱" }
+    { id: "growth", label: "自我成長", icon: "🌱" },
+    { id: "jobs", label: "百工百業", icon: "👷" }
   ],
   topics: [
     {
@@ -43309,6 +43310,870 @@ window.SITE_DATA = {
           courses: [
             { title: "你的學習計畫", url: "topics/purposeful-learning/lesson-24.html" },
             { title: "總結", url: "topics/purposeful-learning/lesson-25.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-internist",
+      category: "jobs",
+      title: "內科醫師的一天：內科醫師在做什麼",
+      description:
+        "內科醫師在做什麼？從 07:00 到 20:00 的典型一天、工作節奏與時間分配；核心工作：診斷：拼出病因、長期照顧慢性病、照顧住院重症；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🩺",
+      url: "topics/job-internist/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-internist/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-internist/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "內科醫師是做什麼的", url: "topics/job-internist/lesson-01.html" },
+            { title: "內科醫師的一天", url: "topics/job-internist/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-internist/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：診斷：拼出病因、長期照顧慢性病、照顧住院重症", url: "topics/job-internist/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-internist/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-internist/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-internist/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-internist/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-surgeon",
+      category: "jobs",
+      title: "外科醫師的一天：外科醫師在做什麼",
+      description:
+        "外科醫師在做什麼？從 06:30 到 21:00 的典型一天、工作節奏與時間分配；核心工作：判斷要不要開刀、執行手術、術後照顧；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🔪",
+      url: "topics/job-surgeon/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-surgeon/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-surgeon/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "外科醫師是做什麼的", url: "topics/job-surgeon/lesson-01.html" },
+            { title: "外科醫師的一天", url: "topics/job-surgeon/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-surgeon/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：判斷要不要開刀、執行手術、術後照顧", url: "topics/job-surgeon/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-surgeon/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-surgeon/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-surgeon/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-surgeon/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-er-doctor",
+      category: "jobs",
+      title: "急診醫師的一天：急診醫師在做什麼",
+      description:
+        "急診醫師在做什麼？從 07:30 到 20:00 的典型一天、工作節奏與時間分配；核心工作：檢傷與排序、急救與穩定、處置與分流；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🚑",
+      url: "topics/job-er-doctor/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-er-doctor/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-er-doctor/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "急診醫師是做什麼的", url: "topics/job-er-doctor/lesson-01.html" },
+            { title: "急診醫師的一天", url: "topics/job-er-doctor/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-er-doctor/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：檢傷與排序、急救與穩定、處置與分流", url: "topics/job-er-doctor/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-er-doctor/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-er-doctor/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-er-doctor/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-er-doctor/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-dentist",
+      category: "jobs",
+      title: "牙醫師的一天：牙醫師在做什麼",
+      description:
+        "牙醫師在做什麼？從 08:30 到 21:30 的典型一天、工作節奏與時間分配；核心工作：補牙與根管治療、牙周與預防、假牙、植牙與矯正；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🦷",
+      url: "topics/job-dentist/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-dentist/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-dentist/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "牙醫師是做什麼的", url: "topics/job-dentist/lesson-01.html" },
+            { title: "牙醫師的一天", url: "topics/job-dentist/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-dentist/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：補牙與根管治療、牙周與預防、假牙、植牙與矯正", url: "topics/job-dentist/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-dentist/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-dentist/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-dentist/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-dentist/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-tcm-doctor",
+      category: "jobs",
+      title: "中醫師的一天：中醫師在做什麼",
+      description:
+        "中醫師在做什麼？從 08:30 到 21:30 的典型一天、工作節奏與時間分配；核心工作：四診與辨證、開立處方、針灸與傷科；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🌿",
+      url: "topics/job-tcm-doctor/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-tcm-doctor/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-tcm-doctor/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "中醫師是做什麼的", url: "topics/job-tcm-doctor/lesson-01.html" },
+            { title: "中醫師的一天", url: "topics/job-tcm-doctor/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-tcm-doctor/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：四診與辨證、開立處方、針灸與傷科", url: "topics/job-tcm-doctor/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-tcm-doctor/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-tcm-doctor/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-tcm-doctor/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-tcm-doctor/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-nurse",
+      category: "jobs",
+      title: "護理師的一天：護理師在做什麼",
+      description:
+        "護理師在做什麼？從 07:30 到 15:30 的典型一天、工作節奏與時間分配；核心工作：評估與觀察、給藥與治療、衛教與照顧協調；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "👩‍⚕️",
+      url: "topics/job-nurse/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-nurse/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-nurse/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "護理師是做什麼的", url: "topics/job-nurse/lesson-01.html" },
+            { title: "護理師的一天", url: "topics/job-nurse/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-nurse/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：評估與觀察、給藥與治療、衛教與照顧協調", url: "topics/job-nurse/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-nurse/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-nurse/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-nurse/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-nurse/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-np",
+      category: "jobs",
+      title: "專科護理師的一天：專科護理師在做什麼",
+      description:
+        "專科護理師在做什麼？從 07:30 到 17:30 的典型一天、工作節奏與時間分配；核心工作：病人評估、醫療輔助行為、串連團隊；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🩻",
+      url: "topics/job-np/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-np/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-np/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "專科護理師是做什麼的", url: "topics/job-np/lesson-01.html" },
+            { title: "專科護理師的一天", url: "topics/job-np/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-np/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：病人評估、醫療輔助行為、串連團隊", url: "topics/job-np/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-np/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-np/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-np/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-np/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-pharmacist",
+      category: "jobs",
+      title: "藥師的一天：藥師在做什麼",
+      description:
+        "藥師在做什麼？從 08:00 到 17:00 的典型一天、工作節奏與時間分配；核心工作：處方審核、調劑與交付、臨床藥事服務；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "💊",
+      url: "topics/job-pharmacist/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-pharmacist/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-pharmacist/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "藥師是做什麼的", url: "topics/job-pharmacist/lesson-01.html" },
+            { title: "藥師的一天", url: "topics/job-pharmacist/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-pharmacist/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：處方審核、調劑與交付、臨床藥事服務", url: "topics/job-pharmacist/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-pharmacist/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-pharmacist/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-pharmacist/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-pharmacist/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-pt",
+      category: "jobs",
+      title: "物理治療師的一天：物理治療師在做什麼",
+      description:
+        "物理治療師在做什麼？從 08:00 到 17:30 的典型一天、工作節奏與時間分配；核心工作：評估動作問題、運動治療與徒手治療、衛教與預防；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🦵",
+      url: "topics/job-pt/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-pt/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-pt/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "物理治療師是做什麼的", url: "topics/job-pt/lesson-01.html" },
+            { title: "物理治療師的一天", url: "topics/job-pt/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-pt/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：評估動作問題、運動治療與徒手治療、衛教與預防", url: "topics/job-pt/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-pt/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-pt/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-pt/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-pt/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-ot",
+      category: "jobs",
+      title: "職能治療師的一天：職能治療師在做什麼",
+      description:
+        "職能治療師在做什麼？從 08:00 到 16:30 的典型一天、工作節奏與時間分配；核心工作：日常生活能力訓練、兒童發展與早療、輔具與環境調整；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🧩",
+      url: "topics/job-ot/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-ot/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-ot/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "職能治療師是做什麼的", url: "topics/job-ot/lesson-01.html" },
+            { title: "職能治療師的一天", url: "topics/job-ot/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-ot/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：日常生活能力訓練、兒童發展與早療、輔具與環境調整", url: "topics/job-ot/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-ot/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-ot/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-ot/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-ot/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-medtech",
+      category: "jobs",
+      title: "醫事檢驗師的一天：醫事檢驗師在做什麼",
+      description:
+        "醫事檢驗師在做什麼？從 07:30 到 16:30 的典型一天、工作節奏與時間分配；核心工作：檢驗分析、品質管理、危急值通報與輸血安全；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🧪",
+      url: "topics/job-medtech/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-medtech/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-medtech/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "醫事檢驗師是做什麼的", url: "topics/job-medtech/lesson-01.html" },
+            { title: "醫事檢驗師的一天", url: "topics/job-medtech/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-medtech/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：檢驗分析、品質管理、危急值通報與輸血安全", url: "topics/job-medtech/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-medtech/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-medtech/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-medtech/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-medtech/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-radiographer",
+      category: "jobs",
+      title: "放射師的一天：放射師在做什麼",
+      description:
+        "放射師在做什麼？從 08:00 到 16:30 的典型一天、工作節奏與時間分配；核心工作：拍出好影像、輻射防護、病人安全；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "☢️",
+      url: "topics/job-radiographer/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-radiographer/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-radiographer/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "放射師是做什麼的", url: "topics/job-radiographer/lesson-01.html" },
+            { title: "放射師的一天", url: "topics/job-radiographer/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-radiographer/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：拍出好影像、輻射防護、病人安全", url: "topics/job-radiographer/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-radiographer/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-radiographer/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-radiographer/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-radiographer/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-emt",
+      category: "jobs",
+      title: "救護技術員的一天：救護技術員在做什麼",
+      description:
+        "救護技術員在做什麼？從 08:00 到 22:00 的典型一天、工作節奏與時間分配；核心工作：現場評估、急救處置、送醫與交接；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🚨",
+      url: "topics/job-emt/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-emt/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-emt/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "救護技術員是做什麼的", url: "topics/job-emt/lesson-01.html" },
+            { title: "救護技術員的一天", url: "topics/job-emt/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-emt/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：現場評估、急救處置、送醫與交接", url: "topics/job-emt/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-emt/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-emt/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-emt/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-emt/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-psychologist",
+      category: "jobs",
+      title: "臨床心理師的一天：臨床心理師在做什麼",
+      description:
+        "臨床心理師在做什麼？從 09:00 到 18:30 的典型一天、工作節奏與時間分配；核心工作：心理衡鑑、心理治療、危機處理與合作；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🧠",
+      url: "topics/job-psychologist/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-psychologist/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-psychologist/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "臨床心理師是做什麼的", url: "topics/job-psychologist/lesson-01.html" },
+            { title: "臨床心理師的一天", url: "topics/job-psychologist/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-psychologist/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：心理衡鑑、心理治療、危機處理與合作", url: "topics/job-psychologist/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-psychologist/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-psychologist/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-psychologist/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-psychologist/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-dietitian",
+      category: "jobs",
+      title: "營養師的一天：營養師在做什麼",
+      description:
+        "營養師在做什麼？從 08:00 到 16:30 的典型一天、工作節奏與時間分配；核心工作：臨床營養評估、飲食衛教、團膳管理；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🥗",
+      url: "topics/job-dietitian/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-dietitian/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-dietitian/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "營養師是做什麼的", url: "topics/job-dietitian/lesson-01.html" },
+            { title: "營養師的一天", url: "topics/job-dietitian/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-dietitian/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：臨床營養評估、飲食衛教、團膳管理", url: "topics/job-dietitian/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-dietitian/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-dietitian/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-dietitian/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-dietitian/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-midwife",
+      category: "jobs",
+      title: "助產師的一天：助產師在做什麼",
+      description:
+        "助產師在做什麼？從 08:00 到 16:00 的典型一天、工作節奏與時間分配；核心工作：評估產程、陪伴與接生、產後與哺乳；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🤱",
+      url: "topics/job-midwife/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-midwife/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-midwife/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "助產師是做什麼的", url: "topics/job-midwife/lesson-01.html" },
+            { title: "助產師的一天", url: "topics/job-midwife/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-midwife/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：評估產程、陪伴與接生、產後與哺乳", url: "topics/job-midwife/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-midwife/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-midwife/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-midwife/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-midwife/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-caregiver",
+      category: "jobs",
+      title: "照顧服務員的一天：照顧服務員在做什麼",
+      description:
+        "照顧服務員在做什麼？從 07:30 到 16:30 的典型一天、工作節奏與時間分配；核心工作：身體照顧、日常生活支持、觀察與回報；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🧓",
+      url: "topics/job-caregiver/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-caregiver/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-caregiver/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "照顧服務員是做什麼的", url: "topics/job-caregiver/lesson-01.html" },
+            { title: "照顧服務員的一天", url: "topics/job-caregiver/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-caregiver/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：身體照顧、日常生活支持、觀察與回報", url: "topics/job-caregiver/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-caregiver/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-caregiver/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-caregiver/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-caregiver/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-vet",
+      category: "jobs",
+      title: "獸醫師的一天：獸醫師在做什麼",
+      description:
+        "獸醫師在做什麼？從 09:30 到 21:00 的典型一天、工作節奏與時間分配；核心工作：診斷不會說話的病人、手術與治療、飼主溝通與安樂死；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🐾",
+      url: "topics/job-vet/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-vet/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-vet/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "獸醫師是做什麼的", url: "topics/job-vet/lesson-01.html" },
+            { title: "獸醫師的一天", url: "topics/job-vet/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-vet/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：診斷不會說話的病人、手術與治療、飼主溝通與安樂死", url: "topics/job-vet/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-vet/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-vet/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-vet/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-vet/lesson-08.html" },
           ],
         },
       ],
