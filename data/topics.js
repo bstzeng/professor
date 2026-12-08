@@ -45521,6 +45521,1638 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "job-bus-driver",
+      category: "jobs",
+      title: "公車司機的一天：公車司機在做什麼",
+      description:
+        "公車司機在做什麼？從 05:30 到 19:00 的典型一天、工作節奏與時間分配；核心工作：安全駕駛、準點與路線、乘客服務；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🚌",
+      url: "topics/job-bus-driver/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-bus-driver/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-bus-driver/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "公車司機是做什麼的", url: "topics/job-bus-driver/lesson-01.html" },
+            { title: "公車司機的一天", url: "topics/job-bus-driver/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-bus-driver/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：安全駕駛、準點與路線、乘客服務", url: "topics/job-bus-driver/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-bus-driver/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-bus-driver/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-bus-driver/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-bus-driver/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-taxi-driver",
+      category: "jobs",
+      title: "計程車司機的一天：計程車司機在做什麼",
+      description:
+        "計程車司機在做什麼？從 07:00 到 00:00 的典型一天、工作節奏與時間分配；核心工作：載客與路線、找客策略、服務與安全；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🚕",
+      url: "topics/job-taxi-driver/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-taxi-driver/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-taxi-driver/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "計程車司機是做什麼的", url: "topics/job-taxi-driver/lesson-01.html" },
+            { title: "計程車司機的一天", url: "topics/job-taxi-driver/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-taxi-driver/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：載客與路線、找客策略、服務與安全", url: "topics/job-taxi-driver/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-taxi-driver/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-taxi-driver/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-taxi-driver/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-taxi-driver/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-metro-driver",
+      category: "jobs",
+      title: "捷運司機員的一天：捷運司機員在做什麼",
+      description:
+        "捷運司機員在做什麼？從 05:30 到 21:00 的典型一天、工作節奏與時間分配；核心工作：安全運轉、車門與月台、異常處理；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🚇",
+      url: "topics/job-metro-driver/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-metro-driver/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-metro-driver/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "捷運司機員是做什麼的", url: "topics/job-metro-driver/lesson-01.html" },
+            { title: "捷運司機員的一天", url: "topics/job-metro-driver/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-metro-driver/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：安全運轉、車門與月台、異常處理", url: "topics/job-metro-driver/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-metro-driver/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-metro-driver/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-metro-driver/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-metro-driver/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-train-driver-day",
+      category: "jobs",
+      title: "火車司機員的一天：火車司機員在做什麼",
+      description:
+        "火車司機員在做什麼？從 04:40 到 14:00 的典型一天、工作節奏與時間分配；核心工作：依號誌與時刻運轉、出庫檢查與煞車試驗、異常處置；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🚆",
+      url: "topics/job-train-driver-day/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-train-driver-day/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-train-driver-day/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "火車司機員是做什麼的", url: "topics/job-train-driver-day/lesson-01.html" },
+            { title: "火車司機員的一天", url: "topics/job-train-driver-day/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-train-driver-day/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：依號誌與時刻運轉、出庫檢查與煞車試驗、異常處置", url: "topics/job-train-driver-day/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-train-driver-day/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-train-driver-day/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-train-driver-day/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-train-driver-day/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-pilot",
+      category: "jobs",
+      title: "機師的一天：機師在做什麼",
+      description:
+        "機師在做什麼？從 06:00 到 12:30 的典型一天、工作節奏與時間分配；核心工作：飛行前準備、駕駛與監控、異常與緊急；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "✈️",
+      url: "topics/job-pilot/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-pilot/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-pilot/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "機師是做什麼的", url: "topics/job-pilot/lesson-01.html" },
+            { title: "機師的一天", url: "topics/job-pilot/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-pilot/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：飛行前準備、駕駛與監控、異常與緊急", url: "topics/job-pilot/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-pilot/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-pilot/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-pilot/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-pilot/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-flight-attendant",
+      category: "jobs",
+      title: "空服員的一天：空服員在做什麼",
+      description:
+        "空服員在做什麼？從 05:30 到 12:30 的典型一天、工作節奏與時間分配；核心工作：客艙安全、機上服務、醫療與突發；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🛫",
+      url: "topics/job-flight-attendant/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-flight-attendant/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-flight-attendant/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "空服員是做什麼的", url: "topics/job-flight-attendant/lesson-01.html" },
+            { title: "空服員的一天", url: "topics/job-flight-attendant/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-flight-attendant/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：客艙安全、機上服務、醫療與突發", url: "topics/job-flight-attendant/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-flight-attendant/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-flight-attendant/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-flight-attendant/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-flight-attendant/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-atc",
+      category: "jobs",
+      title: "航空管制員的一天：航空管制員在做什麼",
+      description:
+        "航空管制員在做什麼？從 07:00 到 15:00 的典型一天、工作節奏與時間分配；核心工作：維持隔離、排序與效率、緊急處置；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "📡",
+      url: "topics/job-atc/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-atc/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-atc/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "航空管制員是做什麼的", url: "topics/job-atc/lesson-01.html" },
+            { title: "航空管制員的一天", url: "topics/job-atc/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-atc/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：維持隔離、排序與效率、緊急處置", url: "topics/job-atc/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-atc/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-atc/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-atc/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-atc/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-ground-staff",
+      category: "jobs",
+      title: "機場地勤的一天：機場地勤在做什麼",
+      description:
+        "機場地勤在做什麼？從 04:30 到 13:00 的典型一天、工作節奏與時間分配；核心工作：旅客報到、登機門與航班協調、停機坪作業；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🧳",
+      url: "topics/job-ground-staff/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-ground-staff/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-ground-staff/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "機場地勤是做什麼的", url: "topics/job-ground-staff/lesson-01.html" },
+            { title: "機場地勤的一天", url: "topics/job-ground-staff/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-ground-staff/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：旅客報到、登機門與航班協調、停機坪作業", url: "topics/job-ground-staff/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-ground-staff/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-ground-staff/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-ground-staff/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-ground-staff/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-seafarer",
+      category: "jobs",
+      title: "船長與遠洋船員的一天：船長與遠洋船員在做什麼",
+      description:
+        "船長與遠洋船員在做什麼？從 00:00 到 20:00 的典型一天、工作節奏與時間分配；核心工作：航行與避碰、機艙維護、貨物與安全；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🚢",
+      url: "topics/job-seafarer/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-seafarer/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-seafarer/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "船長與遠洋船員是做什麼的", url: "topics/job-seafarer/lesson-01.html" },
+            { title: "船長與遠洋船員的一天", url: "topics/job-seafarer/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-seafarer/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：航行與避碰、機艙維護、貨物與安全", url: "topics/job-seafarer/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-seafarer/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-seafarer/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-seafarer/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-seafarer/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-harbor-pilot",
+      category: "jobs",
+      title: "引水人的一天：引水人在做什麼",
+      description:
+        "引水人在做什麼？從 06:00 到 22:00 的典型一天、工作節奏與時間分配；核心工作：領航操船、協調拖船與碼頭、登離船；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "⚓",
+      url: "topics/job-harbor-pilot/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-harbor-pilot/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-harbor-pilot/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "引水人是做什麼的", url: "topics/job-harbor-pilot/lesson-01.html" },
+            { title: "引水人的一天", url: "topics/job-harbor-pilot/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-harbor-pilot/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：領航操船、協調拖船與碼頭、登離船", url: "topics/job-harbor-pilot/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-harbor-pilot/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-harbor-pilot/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-harbor-pilot/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-harbor-pilot/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-truck-driver",
+      category: "jobs",
+      title: "聯結車司機的一天：聯結車司機在做什麼",
+      description:
+        "聯結車司機在做什麼？從 03:00 到 17:00 的典型一天、工作節奏與時間分配；核心工作：安全駕駛大型車、貨物綁紮、路線規劃；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🚛",
+      url: "topics/job-truck-driver/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-truck-driver/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-truck-driver/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "聯結車司機是做什麼的", url: "topics/job-truck-driver/lesson-01.html" },
+            { title: "聯結車司機的一天", url: "topics/job-truck-driver/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-truck-driver/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：安全駕駛大型車、貨物綁紮、路線規劃", url: "topics/job-truck-driver/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-truck-driver/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-truck-driver/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-truck-driver/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-truck-driver/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-delivery-rider",
+      category: "jobs",
+      title: "外送員的一天：外送員在做什麼",
+      description:
+        "外送員在做什麼？從 10:30 到 22:00 的典型一天、工作節奏與時間分配；核心工作：接單與路線、取餐與送達、安全與天候；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🛵",
+      url: "topics/job-delivery-rider/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-delivery-rider/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-delivery-rider/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "外送員是做什麼的", url: "topics/job-delivery-rider/lesson-01.html" },
+            { title: "外送員的一天", url: "topics/job-delivery-rider/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-delivery-rider/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：接單與路線、取餐與送達、安全與天候", url: "topics/job-delivery-rider/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-delivery-rider/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-delivery-rider/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-delivery-rider/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-delivery-rider/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-logistics-handler",
+      category: "jobs",
+      title: "物流理貨員的一天：物流理貨員在做什麼",
+      description:
+        "物流理貨員在做什麼？從 22:00 到 06:00 的典型一天、工作節奏與時間分配；核心工作：收貨與上架、揀貨與包裝、分貨與出貨；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "📦",
+      url: "topics/job-logistics-handler/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-logistics-handler/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-logistics-handler/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "物流理貨員是做什麼的", url: "topics/job-logistics-handler/lesson-01.html" },
+            { title: "物流理貨員的一天", url: "topics/job-logistics-handler/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-logistics-handler/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：收貨與上架、揀貨與包裝、分貨與出貨", url: "topics/job-logistics-handler/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-logistics-handler/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-logistics-handler/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-logistics-handler/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-logistics-handler/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-warehouse-manager",
+      category: "jobs",
+      title: "倉儲管理員的一天：倉儲管理員在做什麼",
+      description:
+        "倉儲管理員在做什麼？從 08:00 到 17:00 的典型一天、工作節奏與時間分配；核心工作：庫存管理、儲位與流程規劃、人員與安全；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🏭",
+      url: "topics/job-warehouse-manager/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-warehouse-manager/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-warehouse-manager/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "倉儲管理員是做什麼的", url: "topics/job-warehouse-manager/lesson-01.html" },
+            { title: "倉儲管理員的一天", url: "topics/job-warehouse-manager/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-warehouse-manager/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：庫存管理、儲位與流程規劃、人員與安全", url: "topics/job-warehouse-manager/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-warehouse-manager/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-warehouse-manager/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-warehouse-manager/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-warehouse-manager/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-courier",
+      category: "jobs",
+      title: "快遞員的一天：快遞員在做什麼",
+      description:
+        "快遞員在做什麼？從 07:00 到 18:00 的典型一天、工作節奏與時間分配；核心工作：路線與配送、收件與包裝檢查、代收與客服；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "📫",
+      url: "topics/job-courier/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-courier/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-courier/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "快遞員是做什麼的", url: "topics/job-courier/lesson-01.html" },
+            { title: "快遞員的一天", url: "topics/job-courier/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-courier/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：路線與配送、收件與包裝檢查、代收與客服", url: "topics/job-courier/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-courier/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-courier/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-courier/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-courier/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-track-worker",
+      category: "jobs",
+      title: "鐵路養路工的一天：鐵路養路工在做什麼",
+      description:
+        "鐵路養路工在做什麼？從 21:00 到 05:30 的典型一天、工作節奏與時間分配；核心工作：巡檢、維修更換、安全防護；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🛤️",
+      url: "topics/job-track-worker/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-track-worker/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-track-worker/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "鐵路養路工是做什麼的", url: "topics/job-track-worker/lesson-01.html" },
+            { title: "鐵路養路工的一天", url: "topics/job-track-worker/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-track-worker/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：巡檢、維修更換、安全防護", url: "topics/job-track-worker/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-track-worker/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-track-worker/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-track-worker/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-track-worker/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-process-engineer",
+      category: "jobs",
+      title: "半導體製程工程師的一天：半導體製程工程師在做什麼",
+      description:
+        "半導體製程工程師在做什麼？從 08:00 到 18:30 的典型一天、工作節奏與時間分配；核心工作：監控與異常處理、良率提升、新製程導入；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🔬",
+      url: "topics/job-process-engineer/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-process-engineer/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-process-engineer/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "半導體製程工程師是做什麼的", url: "topics/job-process-engineer/lesson-01.html" },
+            { title: "半導體製程工程師的一天", url: "topics/job-process-engineer/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-process-engineer/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：監控與異常處理、良率提升、新製程導入", url: "topics/job-process-engineer/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-process-engineer/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-process-engineer/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-process-engineer/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-process-engineer/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-equipment-engineer",
+      category: "jobs",
+      title: "半導體設備工程師的一天：半導體設備工程師在做什麼",
+      description:
+        "半導體設備工程師在做什麼？從 08:00 到 19:00 的典型一天、工作節奏與時間分配；核心工作：預防保養、故障排除、提升稼動率；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "⚙️",
+      url: "topics/job-equipment-engineer/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-equipment-engineer/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-equipment-engineer/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "半導體設備工程師是做什麼的", url: "topics/job-equipment-engineer/lesson-01.html" },
+            { title: "半導體設備工程師的一天", url: "topics/job-equipment-engineer/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-equipment-engineer/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：預防保養、故障排除、提升稼動率", url: "topics/job-equipment-engineer/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-equipment-engineer/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-equipment-engineer/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-equipment-engineer/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-equipment-engineer/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-fab-operator",
+      category: "jobs",
+      title: "晶圓廠作業員的一天：晶圓廠作業員在做什麼",
+      description:
+        "晶圓廠作業員在做什麼？從 07:30 到 19:30 的典型一天、工作節奏與時間分配；核心工作：機台操作、巡檢、異常回報；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🧤",
+      url: "topics/job-fab-operator/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-fab-operator/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-fab-operator/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "晶圓廠作業員是做什麼的", url: "topics/job-fab-operator/lesson-01.html" },
+            { title: "晶圓廠作業員的一天", url: "topics/job-fab-operator/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-fab-operator/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：機台操作、巡檢、異常回報", url: "topics/job-fab-operator/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-fab-operator/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-fab-operator/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-fab-operator/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-fab-operator/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-ic-designer",
+      category: "jobs",
+      title: "IC 設計工程師的一天：IC 設計工程師在做什麼",
+      description:
+        "IC 設計工程師在做什麼？從 09:00 到 19:00 的典型一天、工作節奏與時間分配；核心工作：電路設計、驗證、投片與量產支援；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🖥️",
+      url: "topics/job-ic-designer/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-ic-designer/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-ic-designer/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "IC 設計工程師是做什麼的", url: "topics/job-ic-designer/lesson-01.html" },
+            { title: "IC 設計工程師的一天", url: "topics/job-ic-designer/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-ic-designer/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：電路設計、驗證、投片與量產支援", url: "topics/job-ic-designer/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-ic-designer/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-ic-designer/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-ic-designer/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-ic-designer/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-software-engineer",
+      category: "jobs",
+      title: "軟體工程師的一天：軟體工程師在做什麼",
+      description:
+        "軟體工程師在做什麼？從 09:30 到 18:30 的典型一天、工作節奏與時間分配；核心工作：設計與實作、協作與審查、維運與除錯；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "💻",
+      url: "topics/job-software-engineer/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-software-engineer/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-software-engineer/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "軟體工程師是做什麼的", url: "topics/job-software-engineer/lesson-01.html" },
+            { title: "軟體工程師的一天", url: "topics/job-software-engineer/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-software-engineer/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：設計與實作、協作與審查、維運與除錯", url: "topics/job-software-engineer/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-software-engineer/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-software-engineer/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-software-engineer/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-software-engineer/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-frontend-engineer",
+      category: "jobs",
+      title: "前端工程師的一天：前端工程師在做什麼",
+      description:
+        "前端工程師在做什麼？從 09:30 到 18:30 的典型一天、工作節奏與時間分配；核心工作：實作介面、效能與體驗、串接與狀態管理；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🎨",
+      url: "topics/job-frontend-engineer/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-frontend-engineer/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-frontend-engineer/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "前端工程師是做什麼的", url: "topics/job-frontend-engineer/lesson-01.html" },
+            { title: "前端工程師的一天", url: "topics/job-frontend-engineer/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-frontend-engineer/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：實作介面、效能與體驗、串接與狀態管理", url: "topics/job-frontend-engineer/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-frontend-engineer/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-frontend-engineer/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-frontend-engineer/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-frontend-engineer/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-data-scientist",
+      category: "jobs",
+      title: "資料科學家的一天：資料科學家在做什麼",
+      description:
+        "資料科學家在做什麼？從 09:30 到 18:30 的典型一天、工作節奏與時間分配；核心工作：定義問題、分析與建模、溝通洞見；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "📊",
+      url: "topics/job-data-scientist/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-data-scientist/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-data-scientist/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "資料科學家是做什麼的", url: "topics/job-data-scientist/lesson-01.html" },
+            { title: "資料科學家的一天", url: "topics/job-data-scientist/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-data-scientist/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：定義問題、分析與建模、溝通洞見", url: "topics/job-data-scientist/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-data-scientist/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-data-scientist/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-data-scientist/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-data-scientist/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-sre",
+      category: "jobs",
+      title: "網路與系統維運工程師的一天：網路與系統維運工程師在做什麼",
+      description:
+        "網路與系統維運工程師在做什麼？從 09:00 到 23:00 的典型一天、工作節奏與時間分配；核心工作：監控與事故處理、自動化、容量與可靠度；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🖧",
+      url: "topics/job-sre/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-sre/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-sre/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "網路與系統維運工程師是做什麼的", url: "topics/job-sre/lesson-01.html" },
+            { title: "網路與系統維運工程師的一天", url: "topics/job-sre/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-sre/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：監控與事故處理、自動化、容量與可靠度", url: "topics/job-sre/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-sre/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-sre/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-sre/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-sre/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-security-engineer",
+      category: "jobs",
+      title: "資安工程師的一天：資安工程師在做什麼",
+      description:
+        "資安工程師在做什麼？從 09:00 到 22:00 的典型一天、工作節奏與時間分配；核心工作：監控與偵測、弱點評估、事件應變；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🛡️",
+      url: "topics/job-security-engineer/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-security-engineer/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-security-engineer/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "資安工程師是做什麼的", url: "topics/job-security-engineer/lesson-01.html" },
+            { title: "資安工程師的一天", url: "topics/job-security-engineer/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-security-engineer/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：監控與偵測、弱點評估、事件應變", url: "topics/job-security-engineer/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-security-engineer/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-security-engineer/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-security-engineer/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-security-engineer/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-product-manager",
+      category: "jobs",
+      title: "產品經理的一天：產品經理在做什麼",
+      description:
+        "產品經理在做什麼？從 09:00 到 19:00 的典型一天、工作節奏與時間分配；核心工作：找到對的問題、定義與排序、推動與衡量；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🧭",
+      url: "topics/job-product-manager/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-product-manager/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-product-manager/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "產品經理是做什麼的", url: "topics/job-product-manager/lesson-01.html" },
+            { title: "產品經理的一天", url: "topics/job-product-manager/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-product-manager/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：找到對的問題、定義與排序、推動與衡量", url: "topics/job-product-manager/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-product-manager/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-product-manager/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-product-manager/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-product-manager/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-ux-designer",
+      category: "jobs",
+      title: "UI／UX 設計師的一天：UI／UX 設計師在做什麼",
+      description:
+        "UI／UX 設計師在做什麼？從 09:30 到 18:00 的典型一天、工作節奏與時間分配；核心工作：理解使用者、設計與原型、設計系統；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "📐",
+      url: "topics/job-ux-designer/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-ux-designer/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-ux-designer/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "UI／UX 設計師是做什麼的", url: "topics/job-ux-designer/lesson-01.html" },
+            { title: "UI／UX 設計師的一天", url: "topics/job-ux-designer/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-ux-designer/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：理解使用者、設計與原型、設計系統", url: "topics/job-ux-designer/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-ux-designer/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-ux-designer/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-ux-designer/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-ux-designer/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-hardware-engineer",
+      category: "jobs",
+      title: "硬體工程師的一天：硬體工程師在做什麼",
+      description:
+        "硬體工程師在做什麼？從 08:30 到 20:00 的典型一天、工作節奏與時間分配；核心工作：電路設計、驗證與除錯、量產支援；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🔌",
+      url: "topics/job-hardware-engineer/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-hardware-engineer/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-hardware-engineer/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "硬體工程師是做什麼的", url: "topics/job-hardware-engineer/lesson-01.html" },
+            { title: "硬體工程師的一天", url: "topics/job-hardware-engineer/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-hardware-engineer/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：電路設計、驗證與除錯、量產支援", url: "topics/job-hardware-engineer/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-hardware-engineer/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-hardware-engineer/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-hardware-engineer/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-hardware-engineer/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-qa-engineer",
+      category: "jobs",
+      title: "品保工程師的一天：品保工程師在做什麼",
+      description:
+        "品保工程師在做什麼？從 08:00 到 17:00 的典型一天、工作節奏與時間分配；核心工作：品質規範與檢驗、不良分析、客戶與供應商；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "✅",
+      url: "topics/job-qa-engineer/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-qa-engineer/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-qa-engineer/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "品保工程師是做什麼的", url: "topics/job-qa-engineer/lesson-01.html" },
+            { title: "品保工程師的一天", url: "topics/job-qa-engineer/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-qa-engineer/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：品質規範與檢驗、不良分析、客戶與供應商", url: "topics/job-qa-engineer/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-qa-engineer/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-qa-engineer/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-qa-engineer/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-qa-engineer/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-mechanical-engineer",
+      category: "jobs",
+      title: "機械工程師的一天：機械工程師在做什麼",
+      description:
+        "機械工程師在做什麼？從 08:00 到 17:00 的典型一天、工作節奏與時間分配；核心工作：機構設計、分析驗證、製造與組裝；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🔩",
+      url: "topics/job-mechanical-engineer/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-mechanical-engineer/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-mechanical-engineer/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "機械工程師是做什麼的", url: "topics/job-mechanical-engineer/lesson-01.html" },
+            { title: "機械工程師的一天", url: "topics/job-mechanical-engineer/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-mechanical-engineer/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：機構設計、分析驗證、製造與組裝", url: "topics/job-mechanical-engineer/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-mechanical-engineer/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-mechanical-engineer/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-mechanical-engineer/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-mechanical-engineer/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-plant-manager",
+      category: "jobs",
+      title: "工廠廠長的一天：工廠廠長在做什麼",
+      description:
+        "工廠廠長在做什麼？從 07:30 到 19:00 的典型一天、工作節奏與時間分配；核心工作：生產管理、安全與環保、團隊與改善；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🏗️",
+      url: "topics/job-plant-manager/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-plant-manager/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-plant-manager/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "工廠廠長是做什麼的", url: "topics/job-plant-manager/lesson-01.html" },
+            { title: "工廠廠長的一天", url: "topics/job-plant-manager/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-plant-manager/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：生產管理、安全與環保、團隊與改善", url: "topics/job-plant-manager/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-plant-manager/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-plant-manager/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-plant-manager/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-plant-manager/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-line-leader",
+      category: "jobs",
+      title: "生產線組長的一天：生產線組長在做什麼",
+      description:
+        "生產線組長在做什麼？從 07:50 到 17:00 的典型一天、工作節奏與時間分配；核心工作：安排人力、品質與產量、帶人；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "👷‍♂️",
+      url: "topics/job-line-leader/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-line-leader/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-line-leader/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "生產線組長是做什麼的", url: "topics/job-line-leader/lesson-01.html" },
+            { title: "生產線組長的一天", url: "topics/job-line-leader/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-line-leader/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：安排人力、品質與產量、帶人", url: "topics/job-line-leader/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-line-leader/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-line-leader/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-line-leader/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-line-leader/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-ai-engineer",
+      category: "jobs",
+      title: "AI 工程師的一天：AI 工程師在做什麼",
+      description:
+        "AI 工程師在做什麼？從 09:30 到 18:30 的典型一天、工作節奏與時間分配；核心工作：資料與實驗、評估、部署與維運；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🤖",
+      url: "topics/job-ai-engineer/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-ai-engineer/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-ai-engineer/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "AI 工程師是做什麼的", url: "topics/job-ai-engineer/lesson-01.html" },
+            { title: "AI 工程師的一天", url: "topics/job-ai-engineer/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-ai-engineer/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：資料與實驗、評估、部署與維運", url: "topics/job-ai-engineer/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-ai-engineer/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-ai-engineer/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-ai-engineer/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-ai-engineer/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "job-tech-support",
+      category: "jobs",
+      title: "技術支援工程師的一天：技術支援工程師在做什麼",
+      description:
+        "技術支援工程師在做什麼？從 09:00 到 17:30 的典型一天、工作節奏與時間分配；核心工作：問題排除、客戶溝通、回饋研發；工具與行話；入行路徑與證照、適合的特質；收入、職涯、辛苦與成就感、常見誤解；AI 與未來趨勢。附一日時間軸、時間分配圓餅、入行路徑圖、能力雷達、「我適合嗎？」測驗與小測驗。",
+      icon: "🎧",
+      url: "topics/job-tech-support/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "一日行程、術語、入行路徑與基本資料",
+          icon: "📋",
+          url: "topics/job-tech-support/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/job-tech-support/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識這個職業",
+          courses: [
+            { title: "技術支援工程師是做什麼的", url: "topics/job-tech-support/lesson-01.html" },
+            { title: "技術支援工程師的一天", url: "topics/job-tech-support/lesson-02.html" },
+            { title: "工作節奏與時間分配", url: "topics/job-tech-support/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜工作內容",
+          courses: [
+            { title: "核心工作：問題排除、客戶溝通、回饋研發", url: "topics/job-tech-support/lesson-04.html" },
+            { title: "工具與行話", url: "topics/job-tech-support/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜入行與真實面",
+          courses: [
+            { title: "怎麼入行、適合誰", url: "topics/job-tech-support/lesson-06.html" },
+            { title: "收入、職涯與真實面", url: "topics/job-tech-support/lesson-07.html" },
+            { title: "未來趨勢與小測驗", url: "topics/job-tech-support/lesson-08.html" },
+          ],
+        },
+      ],
     }
   ]
 };
