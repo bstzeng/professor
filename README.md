@@ -25,6 +25,7 @@ topics/               各主題的內容頁面（依需要新增資料夾）
 | 主題 | 產生器 | 說明 |
 |---|---|---|
 | `leetcode` | `tools/leetcode/` | 一題一頁，持續新增。做法見 `tools/leetcode/README.md` |
+| `japanese` | `tools/japanese/` | 關西自由行日文 27 課＋練習中心。改 `lessons/*.py`、`practice_data.py` 後執行 `python3 tools/japanese/build.py` |
 
 ## 本機預覽
 
