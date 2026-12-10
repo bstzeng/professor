@@ -731,6 +731,164 @@ window.SITE_DATA = {
         }
       ]
     },
+    // BEGIN japanese（由 tools/japanese/build.py 產生，勿手改）
+    {
+      "id": "japanese",
+      "category": "life",
+      "title": "關西自由行日文：五十音、地名、聽力實戰",
+      "description": "為京都・大阪・奈良自由行設計的日文課。從平假名、片假名從頭打底，活用台灣人的漢字優勢，再進到關西機場、私鐵、新幹線、拉麵居酒屋、寺社參拜、溫泉、免稅購物與關西腔等實戰場景。所有日文都能點擊發音（逐詞可點、可慢速），另有練習中心：假名、外來語、聽音辨字、情境聽力、關西地名組題、數字聽力與錯題本。",
+      "icon": "🇯🇵",
+      "url": "topics/japanese/index.html",
+      "resources": [
+        {
+          "title": "練習中心",
+          "description": "平假名・片假名・外來語解碼・聽音辨字・情境聽力・關西地名組題・數字聽力，答錯自動進錯題本",
+          "icon": "🎧",
+          "url": "topics/japanese/practice.html"
+        }
+      ],
+      "modules": [
+        {
+          "title": "模組 A｜平假名",
+          "courses": [
+            {
+              "title": "日文的三套文字：平假名、片假名、漢字各管什麼",
+              "url": "topics/japanese/lesson-01.html"
+            },
+            {
+              "title": "清音 あ〜な行：前 25 個平假名",
+              "url": "topics/japanese/lesson-02.html"
+            },
+            {
+              "title": "清音 は〜わ行＋ん：補完 46 個平假名",
+              "url": "topics/japanese/lesson-03.html"
+            },
+            {
+              "title": "濁音、半濁音、拗音：平假名的變身",
+              "url": "topics/japanese/lesson-04.html"
+            }
+          ]
+        },
+        {
+          "title": "模組 B｜片假名與發音規則",
+          "courses": [
+            {
+              "title": "片假名清音：方方正正的另一套字母",
+              "url": "topics/japanese/lesson-05.html"
+            },
+            {
+              "title": "片假名濁音、拗音與外來語特殊組合",
+              "url": "topics/japanese/lesson-06.html"
+            },
+            {
+              "title": "長音、促音：日文的節拍感",
+              "url": "topics/japanese/lesson-07.html"
+            },
+            {
+              "title": "模組總結：讀懂菜單和招牌上的外來語",
+              "url": "topics/japanese/lesson-08.html"
+            }
+          ]
+        },
+        {
+          "title": "模組 C｜漢字優勢與生存日語",
+          "courses": [
+            {
+              "title": "台灣人的漢字優勢與陷阱",
+              "url": "topics/japanese/lesson-09.html"
+            },
+            {
+              "title": "打招呼、道謝、道歉：すみません 是萬用鑰匙",
+              "url": "topics/japanese/lesson-10.html"
+            },
+            {
+              "title": "數字、價格、時間、日期：一次搞懂會變音的數字",
+              "url": "topics/japanese/lesson-11.html"
+            },
+            {
+              "title": "萬用句型：〜ください、〜はどこですか、〜ありますか",
+              "url": "topics/japanese/lesson-12.html"
+            }
+          ]
+        },
+        {
+          "title": "模組 D｜關西交通與住宿",
+          "courses": [
+            {
+              "title": "關西機場入境、ICOCA 卡、寄放行李",
+              "url": "topics/japanese/lesson-13.html"
+            },
+            {
+              "title": "關西交通大解密：JR 與私鐵、京都市巴士、問路",
+              "url": "topics/japanese/lesson-14.html"
+            },
+            {
+              "title": "新幹線與 JR Pass：買票、劃位、找座位",
+              "url": "topics/japanese/lesson-15.html"
+            },
+            {
+              "title": "京都・大阪・奈良 地名讀音特訓",
+              "url": "topics/japanese/lesson-16.html"
+            },
+            {
+              "title": "飯店入住與退房",
+              "url": "topics/japanese/lesson-17.html"
+            }
+          ]
+        },
+        {
+          "title": "模組 E｜關西美食",
+          "courses": [
+            {
+              "title": "餐廳基本流程：入店、點餐、結帳、券売機",
+              "url": "topics/japanese/lesson-18.html"
+            },
+            {
+              "title": "拉麵、烏龍麵、大阪粉物：章魚燒與大阪燒",
+              "url": "topics/japanese/lesson-19.html"
+            },
+            {
+              "title": "居酒屋與迴轉壽司",
+              "url": "topics/japanese/lesson-20.html"
+            },
+            {
+              "title": "便利商店與藥妝店：店員固定會問的那幾句",
+              "url": "topics/japanese/lesson-21.html"
+            }
+          ]
+        },
+        {
+          "title": "模組 F｜觀光、購物與應變",
+          "courses": [
+            {
+              "title": "寺社巡禮：參拜方法、御朱印與奈良的鹿",
+              "url": "topics/japanese/lesson-22.html"
+            },
+            {
+              "title": "溫泉與錢湯：入浴禮儀與標示",
+              "url": "topics/japanese/lesson-23.html"
+            },
+            {
+              "title": "購物與免稅：心齋橋、錦市場、伴手禮",
+              "url": "topics/japanese/lesson-24.html"
+            },
+            {
+              "title": "排隊、預約、整理券：人氣店與景點的生存術",
+              "url": "topics/japanese/lesson-25.html"
+            },
+            {
+              "title": "聽懂關西腔：おおきに、なんぼ、あかん、ほんま",
+              "url": "topics/japanese/lesson-26.html"
+            },
+            {
+              "title": "緊急狀況：生病、遺失物、求助",
+              "url": "topics/japanese/lesson-27.html"
+            }
+          ]
+        }
+      ]
+    },
+    // END japanese
     {
       id: "korean",
       category: "life",
