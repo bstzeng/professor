@@ -68,9 +68,39 @@
     return u;
   }
 
+  // ---- iPhone 靜音模式 ----
+  // iOS 預設把網頁聲音歸類為「環境音」，靜音開關一開就被消音。
+  // ① Safari 16.4+ 的 Audio Session API：宣告為「播放」類型（像音樂 App 一樣不受靜音開關影響）
+  // ② 舊版 iOS：在點擊當下先播一段極短的無聲 <audio>，把音訊工作階段切到播放模式
+  var silentEl = null;
+  function silentWav() {
+    var n = 800, buf = new Uint8Array(44 + n), dv = new DataView(buf.buffer);
+    var w = function (o, str) { for (var i = 0; i < str.length; i++) buf[o + i] = str.charCodeAt(i); };
+    w(0, 'RIFF'); dv.setUint32(4, 36 + n, true); w(8, 'WAVEfmt '); dv.setUint32(16, 16, true);
+    dv.setUint16(20, 1, true); dv.setUint16(22, 1, true); dv.setUint32(24, 8000, true); dv.setUint32(28, 8000, true);
+    dv.setUint16(32, 1, true); dv.setUint16(34, 8, true); w(36, 'data'); dv.setUint32(40, n, true);
+    for (var i = 0; i < n; i++) buf[44 + i] = 128;
+    var bin = ''; for (var j = 0; j < buf.length; j++) bin += String.fromCharCode(buf[j]);
+    return 'data:audio/wav;base64,' + btoa(bin);
+  }
+  function unlockAudio() {
+    try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) { /* 不支援就略過 */ }
+    try {
+      if (!silentEl) {
+        silentEl = new Audio(silentWav());
+        silentEl.setAttribute('playsinline', '');
+        silentEl.preload = 'auto';
+      }
+      silentEl.currentTime = 0;
+      var p = silentEl.play();
+      if (p && p.catch) p.catch(function () {});
+    } catch (e) { /* 忽略 */ }
+  }
+
   // segments: [{text, voice}]；會依序念完
   function speakSeq(segments, opt) {
     if (!supported) { showNoVoice(); return; }
+    unlockAudio();
     opt = opt || {};
     var list = segments.filter(function (s) { return s.text; }).map(function (s) {
       return makeUtterance(s.text, { voice: s.voice, slow: opt.slow, rate: s.rate || opt.rate });
@@ -200,7 +230,7 @@
       '<label class="jp-switch"><input type="checkbox" data-key="jpShowRomaji" data-def="0"> 顯示羅馬拼音</label>' +
       '<div class="jp-voice-status"></div>' +
       '<button type="button" class="jp-test">🔊 試聽：こんにちは</button>' +
-      '<p class="jp-panel-note">聽不到聲音？請先確認 iPhone 側邊的靜音開關沒有打開。</p>';
+      '<p class="jp-panel-note">聽不到聲音？先把音量調大；如果開著靜音還是沒聲音，請關掉靜音開關（較舊的 iOS 會讓網頁語音跟著靜音）。</p>';
     document.body.appendChild(panel);
 
     panel.querySelectorAll('input[data-key]').forEach(function (inp) {
