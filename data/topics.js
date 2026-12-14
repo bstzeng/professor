@@ -51473,6 +51473,92 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "braille",
+      category: "edu",
+      title: "摸得到的文字：盲人點字是怎麼學的",
+      description:
+        "從路易・布萊爾 15 歲發明六點點字出發：點字方與 1–6 編號、64 種組合、點字是編碼不是語言、世界各地與兩岸的點字、臺南訓瞽堂；學點字之前先學「摸」：指尖觸覺與兩點辨別、點字前技能、雙手分工、輕觸不按壓、先天與中途失明的差別；國語點字：注音拼音、聲母、韻母與結合韻、聲調、空韻與零聲母、同音字、標點；英文一級與二級點字、數學、音樂與 8 點點字；點字板反向書寫、點字機、點字書有多厚、生活中的點字；盲童的學習路徑、閱讀速度、點字顯示器與語音、點字識讀率爭議、明眼人學點字。附點字方格產生器、注音轉點字、點字板體驗、指尖視窗、一二級點字比較、年表與小測驗。",
+      icon: "⠿",
+      url: "topics/braille/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "國語點字聲母、韻母、聲調、標點，以及英文字母與常用縮寫",
+          icon: "📋",
+          url: "topics/braille/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的九個互動練習",
+          icon: "🧪",
+          url: "topics/braille/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜點字是什麼",
+          courses: [
+            { title: "六個點的發明", url: "topics/braille/lesson-01.html" },
+            { title: "點字方格", url: "topics/braille/lesson-02.html" },
+            { title: "點字是編碼，不是語言", url: "topics/braille/lesson-03.html" },
+            { title: "世界各地的點字", url: "topics/braille/lesson-04.html" },
+            { title: "點字在臺灣", url: "topics/braille/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜學點字之前，先學「摸」",
+          courses: [
+            { title: "手指怎麼「看」", url: "topics/braille/lesson-06.html" },
+            { title: "點字前技能", url: "topics/braille/lesson-07.html" },
+            { title: "雙手分工", url: "topics/braille/lesson-08.html" },
+            { title: "輕輕滑過，不要用力按", url: "topics/braille/lesson-09.html" },
+            { title: "先天失明與中途失明", url: "topics/braille/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜國語點字",
+          courses: [
+            { title: "國語點字的邏輯", url: "topics/braille/lesson-11.html" },
+            { title: "聲母", url: "topics/braille/lesson-12.html" },
+            { title: "韻母與結合韻", url: "topics/braille/lesson-13.html" },
+            { title: "聲調", url: "topics/braille/lesson-14.html" },
+            { title: "一個字怎麼寫成點字", url: "topics/braille/lesson-15.html" },
+            { title: "同音字怎麼辦", url: "topics/braille/lesson-16.html" },
+            { title: "標點符號", url: "topics/braille/lesson-17.html" },
+          ],
+        },
+        {
+          title: "模組 D｜英文點字與其他系統",
+          courses: [
+            { title: "英文一級點字", url: "topics/braille/lesson-18.html" },
+            { title: "英文二級點字", url: "topics/braille/lesson-19.html" },
+            { title: "數學點字", url: "topics/braille/lesson-20.html" },
+            { title: "音樂點字", url: "topics/braille/lesson-21.html" },
+            { title: "電腦點字", url: "topics/braille/lesson-22.html" },
+          ],
+        },
+        {
+          title: "模組 E｜怎麼寫點字",
+          courses: [
+            { title: "點字板與點字筆", url: "topics/braille/lesson-23.html" },
+            { title: "點字機", url: "topics/braille/lesson-24.html" },
+            { title: "點字印表機與點字書", url: "topics/braille/lesson-25.html" },
+            { title: "生活中的點字", url: "topics/braille/lesson-26.html" },
+          ],
+        },
+        {
+          title: "模組 F｜學習歷程與現代科技",
+          courses: [
+            { title: "盲童的學習路徑", url: "topics/braille/lesson-27.html" },
+            { title: "練到能流暢閱讀", url: "topics/braille/lesson-28.html" },
+            { title: "點字顯示器與螢幕閱讀器", url: "topics/braille/lesson-29.html" },
+            { title: "點字識讀率的危機與爭議", url: "topics/braille/lesson-30.html" },
+            { title: "明眼人學點字", url: "topics/braille/lesson-31.html" },
+          ],
+        },
+      ],
     }
   ]
 };
