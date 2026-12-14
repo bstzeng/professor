@@ -51717,6 +51717,135 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "data-storage",
+      category: "tech",
+      title: "位元住在哪裡：資料儲存的原理、種類、速度與壽命",
+      description:
+        "位元是怎麼寫進去、又怎麼讀出來的？從穿孔卡、延遲線、威廉士管、磁鼓、磁芯、磁芯繩、磁泡，到磁帶與硬碟（磁記錄、GMR／TMR 讀頭、PMR、SMR、氦氣、HAMR）；光碟的凹坑、燒錄與相變、磁光碟、全像與石英玻璃；SRAM、DRAM、ROM 家族、快閃記憶體的浮閘與陷阱層、NOR 與 NAND、SLC 到 PLC、3D NAND、SSD 控制器與介面；新型記憶體一個原理一課：相變、3D XPoint、MRAM（MTJ、STT、SOT）、FeRAM、FeFET、ReRAM、憶阻器、NRAM、跑道記憶體；再談延遲、頻寬與 IOPS、快取與測速，硬碟與 SSD 怎麼壞、浴缸曲線與年故障率、位元翻轉與 ECC、漢明碼與 Reed–Solomon、RAID、3-2-1 備份，最後到資料中心、冷儲存與 DNA 儲存。附磁記錄、硬碟存取時間、快閃電壓分級、DRAM 刷新、延遲階層、新型記憶體原理動畫、漢明碼、RAID 模擬器、故障率計算等互動實驗。",
+      icon: "💽",
+      url: "topics/data-storage/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "各種儲存方式的原理、延遲數字、可靠度名詞與年表",
+          icon: "📋",
+          url: "topics/data-storage/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的十二個互動練習",
+          icon: "🧪",
+          url: "topics/data-storage/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜儲存的基本概念",
+          courses: [
+            { title: "什麼是「存一個位元」", url: "topics/data-storage/lesson-01.html" },
+            { title: "儲存的四個指標", url: "topics/data-storage/lesson-02.html" },
+            { title: "記憶體階層", url: "topics/data-storage/lesson-03.html" },
+            { title: "編碼與錯誤", url: "topics/data-storage/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜早期的電腦記憶",
+          courses: [
+            { title: "穿孔卡與紙帶", url: "topics/data-storage/lesson-05.html" },
+            { title: "延遲線記憶體", url: "topics/data-storage/lesson-06.html" },
+            { title: "威廉士管", url: "topics/data-storage/lesson-07.html" },
+            { title: "磁鼓記憶體", url: "topics/data-storage/lesson-08.html" },
+            { title: "磁芯記憶體", url: "topics/data-storage/lesson-09.html" },
+            { title: "磁芯繩記憶體", url: "topics/data-storage/lesson-10.html" },
+            { title: "磁泡記憶體", url: "topics/data-storage/lesson-11.html" },
+          ],
+        },
+        {
+          title: "模組 C｜磁性儲存",
+          courses: [
+            { title: "磁記錄原理", url: "topics/data-storage/lesson-12.html" },
+            { title: "讀取磁頭", url: "topics/data-storage/lesson-13.html" },
+            { title: "磁帶", url: "topics/data-storage/lesson-14.html" },
+            { title: "硬碟的構造", url: "topics/data-storage/lesson-15.html" },
+            { title: "硬碟怎麼找到資料", url: "topics/data-storage/lesson-16.html" },
+            { title: "把位元擠得更密（一）", url: "topics/data-storage/lesson-17.html" },
+            { title: "把位元擠得更密（二）", url: "topics/data-storage/lesson-18.html" },
+          ],
+        },
+        {
+          title: "模組 D｜光學儲存",
+          courses: [
+            { title: "雷射讀取的原理", url: "topics/data-storage/lesson-19.html" },
+            { title: "可燒錄與可重複寫入", url: "topics/data-storage/lesson-20.html" },
+            { title: "磁光碟", url: "topics/data-storage/lesson-21.html" },
+            { title: "全像儲存", url: "topics/data-storage/lesson-22.html" },
+            { title: "石英玻璃儲存", url: "topics/data-storage/lesson-23.html" },
+          ],
+        },
+        {
+          title: "模組 E｜半導體記憶體",
+          courses: [
+            { title: "SRAM", url: "topics/data-storage/lesson-24.html" },
+            { title: "DRAM", url: "topics/data-storage/lesson-25.html" },
+            { title: "ROM 家族", url: "topics/data-storage/lesson-26.html" },
+            { title: "快閃記憶體怎麼存位元", url: "topics/data-storage/lesson-27.html" },
+            { title: "NOR 與 NAND 快閃記憶體", url: "topics/data-storage/lesson-28.html" },
+            { title: "一格存幾個位元", url: "topics/data-storage/lesson-29.html" },
+            { title: "3D NAND", url: "topics/data-storage/lesson-30.html" },
+            { title: "SSD 控制器", url: "topics/data-storage/lesson-31.html" },
+            { title: "介面", url: "topics/data-storage/lesson-32.html" },
+          ],
+        },
+        {
+          title: "模組 F｜新型非揮發記憶體",
+          courses: [
+            { title: "為什麼需要新型記憶體", url: "topics/data-storage/lesson-33.html" },
+            { title: "相變記憶體（PCM）", url: "topics/data-storage/lesson-34.html" },
+            { title: "3D XPoint 與 Optane", url: "topics/data-storage/lesson-35.html" },
+            { title: "MRAM：磁穿隧接面", url: "topics/data-storage/lesson-36.html" },
+            { title: "STT 與 SOT：用電流翻轉磁化", url: "topics/data-storage/lesson-37.html" },
+            { title: "鐵電記憶體（FeRAM）", url: "topics/data-storage/lesson-38.html" },
+            { title: "鐵電電晶體（FeFET）", url: "topics/data-storage/lesson-39.html" },
+            { title: "電阻式記憶體（ReRAM）", url: "topics/data-storage/lesson-40.html" },
+            { title: "憶阻器與記憶體內運算", url: "topics/data-storage/lesson-41.html" },
+            { title: "碳奈米管記憶體（NRAM）", url: "topics/data-storage/lesson-42.html" },
+            { title: "跑道記憶體（Racetrack）", url: "topics/data-storage/lesson-43.html" },
+            { title: "新型記憶體總比較", url: "topics/data-storage/lesson-44.html" },
+          ],
+        },
+        {
+          title: "模組 G｜速度",
+          courses: [
+            { title: "延遲、頻寬與 IOPS", url: "topics/data-storage/lesson-45.html" },
+            { title: "循序與隨機存取", url: "topics/data-storage/lesson-46.html" },
+            { title: "快取與佇列", url: "topics/data-storage/lesson-47.html" },
+            { title: "看懂測速", url: "topics/data-storage/lesson-48.html" },
+          ],
+        },
+        {
+          title: "模組 H｜會不會壞",
+          courses: [
+            { title: "硬碟怎麼壞", url: "topics/data-storage/lesson-49.html" },
+            { title: "SSD 怎麼壞", url: "topics/data-storage/lesson-50.html" },
+            { title: "故障率統計", url: "topics/data-storage/lesson-51.html" },
+            { title: "位元翻轉與 ECC 記憶體", url: "topics/data-storage/lesson-52.html" },
+            { title: "錯誤更正碼", url: "topics/data-storage/lesson-53.html" },
+            { title: "RAID", url: "topics/data-storage/lesson-54.html" },
+            { title: "各種媒體能放多久", url: "topics/data-storage/lesson-55.html" },
+          ],
+        },
+        {
+          title: "模組 I｜大規模與未來",
+          courses: [
+            { title: "資料中心怎麼存資料", url: "topics/data-storage/lesson-56.html" },
+            { title: "冷儲存與歸檔", url: "topics/data-storage/lesson-57.html" },
+            { title: "DNA 儲存", url: "topics/data-storage/lesson-58.html" },
+            { title: "總覽：所有儲存方式", url: "topics/data-storage/lesson-59.html" },
+          ],
+        },
+      ],
     }
   ]
 };
