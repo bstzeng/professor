@@ -51846,6 +51846,177 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "card-tech",
+      category: "tech",
+      title: "一刷就付款：刷卡的技術原理——磁條、晶片、感應與手機支付",
+      description:
+        "刷卡的一兩秒裡發生了什麼？從卡片上的每個元素、卡號結構與 Luhn 檢查碼、刷卡機的防拆設計出發；磁條的三條磁軌、F2F 編碼、磁頭讀取、高低矯頑力與側錄複製；晶片卡的安全微控制器、APDU 對話、憑證與離線認證、每筆不同的交易密碼、持卡人驗證與已知攻擊；感應卡怎麼靠電磁感應通電、負載調變、限額、中繼攻擊，以及悠遊卡與 MIFARE 被破解的故事；手機錢包的代碼化、安全元件與 HCE、指紋與 Face ID、QR Code 支付；網路刷卡、3D 驗證、PCI DSS 與盜刷偵測。附卡片解剖、Luhn 檢查器、磁條編碼、晶片對話、交易密碼、感應距離、儲值卡對帳、代碼化與盜刷門檻等互動實驗。金流與銀行制度請搭配「刷卡與轉帳是怎麼運作的」。",
+      icon: "💳",
+      url: "topics/card-tech/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "磁條規格、晶片流程、感應標準、安全名詞與年表",
+          icon: "📋",
+          url: "topics/card-tech/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的十一個互動練習",
+          icon: "🧪",
+          url: "topics/card-tech/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜刷卡的全貌",
+          courses: [
+            { title: "刷一下之後發生什麼事", url: "topics/card-tech/lesson-01.html" },
+            { title: "卡片上的每一個東西", url: "topics/card-tech/lesson-02.html" },
+            { title: "卡號的結構與檢查碼", url: "topics/card-tech/lesson-03.html" },
+            { title: "刷卡機裡面有什麼", url: "topics/card-tech/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜磁條卡",
+          courses: [
+            { title: "磁條怎麼存資料", url: "topics/card-tech/lesson-05.html" },
+            { title: "讀卡機怎麼讀磁條", url: "topics/card-tech/lesson-06.html" },
+            { title: "高矯頑力與低矯頑力", url: "topics/card-tech/lesson-07.html" },
+            { title: "側錄與複製", url: "topics/card-tech/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜晶片卡",
+          courses: [
+            { title: "智慧卡：卡片裡的小電腦", url: "topics/card-tech/lesson-09.html" },
+            { title: "卡片與讀卡機的對話", url: "topics/card-tech/lesson-10.html" },
+            { title: "憑證與卡片認證", url: "topics/card-tech/lesson-11.html" },
+            { title: "交易密碼", url: "topics/card-tech/lesson-12.html" },
+            { title: "怎麼確認是本人", url: "topics/card-tech/lesson-13.html" },
+            { title: "晶片卡的攻擊與防禦", url: "topics/card-tech/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 D｜感應支付",
+          courses: [
+            { title: "沒有電池的卡片怎麼通電", url: "topics/card-tech/lesson-15.html" },
+            { title: "NFC 怎麼傳資料", url: "topics/card-tech/lesson-16.html" },
+            { title: "感應式信用卡", url: "topics/card-tech/lesson-17.html" },
+            { title: "隔空偷讀與中繼攻擊", url: "topics/card-tech/lesson-18.html" },
+            { title: "悠遊卡與 MIFARE", url: "topics/card-tech/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 E｜手機支付",
+          courses: [
+            { title: "代碼化：手機裡沒有真卡號", url: "topics/card-tech/lesson-20.html" },
+            { title: "安全元件與主機卡模擬", url: "topics/card-tech/lesson-21.html" },
+            { title: "指紋與 Face ID 付款", url: "topics/card-tech/lesson-22.html" },
+            { title: "QR Code 支付的技術", url: "topics/card-tech/lesson-23.html" },
+          ],
+        },
+        {
+          title: "模組 F｜網路刷卡與安全",
+          courses: [
+            { title: "網路刷卡", url: "topics/card-tech/lesson-24.html" },
+            { title: "PCI DSS 與資料外洩", url: "topics/card-tech/lesson-25.html" },
+            { title: "盜刷偵測", url: "topics/card-tech/lesson-26.html" },
+          ],
+        },
+        {
+          title: "模組 G｜歷史與總覽",
+          courses: [
+            { title: "總覽：讓複製變得沒有用", url: "topics/card-tech/lesson-27.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "computer-crash",
+      category: "tech",
+      title: "為什麼電腦會當機：從一行程式到一顆電容",
+      description:
+        "閃退、沒有回應、藍色畫面、突然重開，各是怎麼回事？從使用者模式與核心模式的隔離出發；程式錯誤：bug 的由來、空指標與 Segmentation fault、緩衝區溢位、未處理的例外、記憶體洩漏、無窮迴圈、死結與哲學家用餐、競爭條件、整數溢位與 2038 年問題、堆疊溢位；作業系統層：藍色畫面與停止代碼、驅動程式與 2024 年 CrowdStrike 事件、記憶體不足與 OOM、更新造成的當機；硬體：過熱降頻、電源與電容瘟疫、位元翻轉與 ECC、硬碟與 SSD、超頻；診斷：記錄檔與當機傾印、安全模式、軟體還是硬體、實用步驟；以及工程師怎麼防止當機：測試、看門狗與火星探路者號、容錯系統與著名事件。附記憶體地圖、緩衝區溢位、洩漏曲線、死結、競爭條件、整數溢位、堆疊、過熱、看門狗與診斷流程等互動實驗。",
+      icon: "🧊",
+      url: "topics/computer-crash/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "錯誤類型、停止代碼、診斷線索與年表",
+          icon: "📋",
+          url: "topics/computer-crash/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的十三個互動練習",
+          icon: "🧪",
+          url: "topics/computer-crash/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜什麼叫當機",
+          courses: [
+            { title: "當機的各種樣子", url: "topics/computer-crash/lesson-01.html" },
+            { title: "使用者模式與核心模式", url: "topics/computer-crash/lesson-02.html" },
+          ],
+        },
+        {
+          title: "模組 B｜程式錯誤",
+          courses: [
+            { title: "Bug 是什麼", url: "topics/computer-crash/lesson-03.html" },
+            { title: "存取不該碰的記憶體", url: "topics/computer-crash/lesson-04.html" },
+            { title: "沒有處理的例外", url: "topics/computer-crash/lesson-05.html" },
+            { title: "記憶體洩漏", url: "topics/computer-crash/lesson-06.html" },
+            { title: "無窮迴圈與「沒有回應」", url: "topics/computer-crash/lesson-07.html" },
+            { title: "死結", url: "topics/computer-crash/lesson-08.html" },
+            { title: "競爭條件", url: "topics/computer-crash/lesson-09.html" },
+            { title: "整數溢位與時間 bug", url: "topics/computer-crash/lesson-10.html" },
+            { title: "堆疊溢位", url: "topics/computer-crash/lesson-11.html" },
+          ],
+        },
+        {
+          title: "模組 C｜作業系統層",
+          courses: [
+            { title: "藍色畫面與 kernel panic", url: "topics/computer-crash/lesson-12.html" },
+            { title: "驅動程式為什麼最危險", url: "topics/computer-crash/lesson-13.html" },
+            { title: "記憶體不足", url: "topics/computer-crash/lesson-14.html" },
+            { title: "更新造成的當機", url: "topics/computer-crash/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜硬體",
+          courses: [
+            { title: "過熱", url: "topics/computer-crash/lesson-16.html" },
+            { title: "電源不穩", url: "topics/computer-crash/lesson-17.html" },
+            { title: "記憶體位元翻轉與 ECC", url: "topics/computer-crash/lesson-18.html" },
+            { title: "硬碟或 SSD 壞掉時", url: "topics/computer-crash/lesson-19.html" },
+            { title: "超頻的代價", url: "topics/computer-crash/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜診斷與修復",
+          courses: [
+            { title: "記錄檔與當機傾印", url: "topics/computer-crash/lesson-21.html" },
+            { title: "安全模式", url: "topics/computer-crash/lesson-22.html" },
+            { title: "軟體還是硬體", url: "topics/computer-crash/lesson-23.html" },
+            { title: "遇到當機的實用步驟", url: "topics/computer-crash/lesson-24.html" },
+          ],
+        },
+        {
+          title: "模組 F｜工程師怎麼防止當機",
+          courses: [
+            { title: "防禦式程式設計與測試", url: "topics/computer-crash/lesson-25.html" },
+            { title: "看門狗計時器", url: "topics/computer-crash/lesson-26.html" },
+            { title: "容錯系統", url: "topics/computer-crash/lesson-27.html" },
+            { title: "著名的當機事件", url: "topics/computer-crash/lesson-28.html" },
+            { title: "總覽：當機原因地圖", url: "topics/computer-crash/lesson-29.html" },
+          ],
+        },
+      ],
     }
   ]
 };
