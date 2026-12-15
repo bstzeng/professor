@@ -52255,6 +52255,231 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "cables-connectors",
+      category: "tech",
+      title: "接頭與傳輸線：為什麼同樣是 Type-C，用起來不一樣",
+      description:
+        "抽屜裡一堆長得一樣的 Type-C 線，為什麼有的能接螢幕、有的傳檔案超慢、有的筆電充不飽？從線裡有什麼、Gbps 與 MB/s、衰減與干擾、差動訊號與雙絞線講起；USB 從序列埠、USB 1.0、2.0、3.x 的命名混亂到 USB4 與 Thunderbolt，A、B、Mini、Micro 到 Type-C 的 24 個接點與正反插原理、充電線與資料線的差別、E-Marker；影像的 VGA、DVI、HDMI 各版本、DisplayPort 與 Type-C 影像、接了螢幕沒畫面怎麼查；網路線等級、光纖、耳機孔、Lightning 與歐盟統一接頭；最後是看懂規格、便宜線的風險、轉接頭與 Hub 的限制。附傳輸時間比較、USB-C 腳位圖、線材功能檢查與訊號衰減眼圖等互動實驗。",
+      icon: "🔌",
+      url: "topics/cables-connectors/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "USB、Thunderbolt、HDMI、DisplayPort、網路線規格與年表",
+          icon: "📋",
+          url: "topics/cables-connectors/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/cables-connectors/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜傳輸線的基本原理",
+          courses: [
+            { title: "一條線裡有什麼", url: "topics/cables-connectors/lesson-01.html" },
+            { title: "頻寬與 Gbps", url: "topics/cables-connectors/lesson-02.html" },
+            { title: "衰減、干擾與線長", url: "topics/cables-connectors/lesson-03.html" },
+            { title: "差動訊號與雙絞線", url: "topics/cables-connectors/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜USB：從方頭到 Type-C",
+          courses: [
+            { title: "USB 以前：序列埠、並列埠、PS/2", url: "topics/cables-connectors/lesson-05.html" },
+            { title: "USB 1.0 到 2.0", url: "topics/cables-connectors/lesson-06.html" },
+            { title: "USB 3.x：命名大混亂", url: "topics/cables-connectors/lesson-07.html" },
+            { title: "USB4 與 Thunderbolt", url: "topics/cables-connectors/lesson-08.html" },
+            { title: "接頭的形狀：A、B、Mini、Micro、C", url: "topics/cables-connectors/lesson-09.html" },
+            { title: "Type-C 為什麼可以正反插", url: "topics/cables-connectors/lesson-10.html" },
+            { title: "充電線、資料線、影像線", url: "topics/cables-connectors/lesson-11.html" },
+            { title: "E-Marker：線材裡的小晶片", url: "topics/cables-connectors/lesson-12.html" },
+          ],
+        },
+        {
+          title: "模組 C｜影像傳輸",
+          courses: [
+            { title: "VGA 與 DVI", url: "topics/cables-connectors/lesson-13.html" },
+            { title: "HDMI 的各個版本", url: "topics/cables-connectors/lesson-14.html" },
+            { title: "DisplayPort 與 Type-C 影像", url: "topics/cables-connectors/lesson-15.html" },
+            { title: "接了螢幕卻沒畫面？", url: "topics/cables-connectors/lesson-16.html" },
+          ],
+        },
+        {
+          title: "模組 D｜網路線、光纖、音訊與 Lightning",
+          courses: [
+            { title: "網路線：Cat 5e、Cat 6、Cat 6A", url: "topics/cables-connectors/lesson-17.html" },
+            { title: "光纖", url: "topics/cables-connectors/lesson-18.html" },
+            { title: "音訊接頭與耳機孔", url: "topics/cables-connectors/lesson-19.html" },
+            { title: "Lightning 與歐盟統一接頭", url: "topics/cables-connectors/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜選購與使用",
+          courses: [
+            { title: "看懂線材與接孔的規格", url: "topics/cables-connectors/lesson-21.html" },
+            { title: "便宜線的風險", url: "topics/cables-connectors/lesson-22.html" },
+            { title: "轉接頭與 Hub 的限制", url: "topics/cables-connectors/lesson-23.html" },
+            { title: "總覽：從電話線到 80 Gbps", url: "topics/cables-connectors/lesson-24.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "fast-charging",
+      category: "tech",
+      title: "快充是怎麼做到的：充電器、電池與發熱",
+      description:
+        "為什麼新的充電器那麼小、30 分鐘能充到七成，最後 20% 卻特別慢？從電壓電流功率、交流變直流、開關電源出發；認識鋰電池的充電原理與析鋰、CC-CV 充電曲線、電池管理晶片；快充為什麼選擇提高電壓、USB PD 協議與 PPS、各家快充為什麼不相容、雙電芯與電荷泵、氮化鎵充電器；再談快充的發熱、會不會傷電池、最佳化充電與 80% 上限、邊充邊玩；無線充電、行動電源的容量標示、筆電與電動車充電；最後是山寨充電器與登機規定。附功率計算、充電曲線、PD 協商流程、發熱與效率、行動電源容量等互動實驗。",
+      icon: "⚡",
+      url: "topics/fast-charging/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "功率、USB PD、鋰電池充電、行動電源與年表",
+          icon: "📋",
+          url: "topics/fast-charging/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的七個互動練習",
+          icon: "🧪",
+          url: "topics/fast-charging/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜電的基本",
+          courses: [
+            { title: "電壓、電流與功率", url: "topics/fast-charging/lesson-01.html" },
+            { title: "交流電怎麼變成直流電", url: "topics/fast-charging/lesson-02.html" },
+            { title: "充電器的內部：開關電源", url: "topics/fast-charging/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜電池怎麼充電",
+          courses: [
+            { title: "鋰電池的充電原理", url: "topics/fast-charging/lesson-04.html" },
+            { title: "CC-CV：先定電流、再定電壓", url: "topics/fast-charging/lesson-05.html" },
+            { title: "為什麼充到 80% 之後變慢", url: "topics/fast-charging/lesson-06.html" },
+            { title: "電池管理晶片", url: "topics/fast-charging/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜快充",
+          courses: [
+            { title: "快充的兩條路：提高電壓或電流", url: "topics/fast-charging/lesson-08.html" },
+            { title: "USB PD 協議", url: "topics/fast-charging/lesson-09.html" },
+            { title: "PPS：可以微調的電壓", url: "topics/fast-charging/lesson-10.html" },
+            { title: "各家快充為什麼互不相容", url: "topics/fast-charging/lesson-11.html" },
+            { title: "雙電芯與電荷泵", url: "topics/fast-charging/lesson-12.html" },
+            { title: "氮化鎵（GaN）充電器", url: "topics/fast-charging/lesson-13.html" },
+          ],
+        },
+        {
+          title: "模組 D｜發熱與電池壽命",
+          courses: [
+            { title: "快充為什麼會發熱", url: "topics/fast-charging/lesson-14.html" },
+            { title: "快充會傷電池嗎", url: "topics/fast-charging/lesson-15.html" },
+            { title: "最佳化充電與 80% 上限", url: "topics/fast-charging/lesson-16.html" },
+            { title: "邊充邊玩會怎樣", url: "topics/fast-charging/lesson-17.html" },
+          ],
+        },
+        {
+          title: "模組 E｜其他充電方式",
+          courses: [
+            { title: "無線充電", url: "topics/fast-charging/lesson-18.html" },
+            { title: "行動電源的容量標示", url: "topics/fast-charging/lesson-19.html" },
+            { title: "筆電與電動車的充電", url: "topics/fast-charging/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 F｜安全",
+          courses: [
+            { title: "山寨充電器與安全認證", url: "topics/fast-charging/lesson-21.html" },
+            { title: "總覽：一次充電的完整旅程", url: "topics/fast-charging/lesson-22.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "blood-types",
+      category: "biomed",
+      title: "血型是怎麼回事：ABO、Rh 與輸血",
+      description:
+        "血型到底是什麼？為什麼輸錯血會致命、O 型 × O 型生不出 AB、Rh 陰性的媽媽要打預防針？從血液成分、抗原與抗體、紅血球表面的醣鏈出發；認識蘭德施泰納的發現、ABO 的規則與遺傳、孟買型、各地血型比例；Rh 陽性與陰性、新生兒溶血症、台灣為什麼很少 Rh 陰性、其他數十個血型系統；輸血時的溶血反應、萬能捐血者的真相、交叉配血、成分輸血、捐出的血去了哪裡、保存期限與人工血液；最後破解血型性格說，談血型與疾病、HLA 與骨髓移植配對。附輸血相容模擬、遺傳計算器、族群血型比例、血液成分保存等互動實驗。",
+      icon: "🩸",
+      url: "topics/blood-types/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "ABO、Rh、輸血相容、血液成分與年表",
+          icon: "📋",
+          url: "topics/blood-types/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/blood-types/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜血液與免疫的基礎",
+          courses: [
+            { title: "血液裡有什麼", url: "topics/blood-types/lesson-01.html" },
+            { title: "抗原與抗體", url: "topics/blood-types/lesson-02.html" },
+            { title: "紅血球表面的醣類", url: "topics/blood-types/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜ABO 血型",
+          courses: [
+            { title: "蘭德施泰納的發現", url: "topics/blood-types/lesson-04.html" },
+            { title: "ABO 的抗原與抗體", url: "topics/blood-types/lesson-05.html" },
+            { title: "血型怎麼遺傳", url: "topics/blood-types/lesson-06.html" },
+            { title: "為什麼 O 型 × O 型生不出 AB", url: "topics/blood-types/lesson-07.html" },
+            { title: "孟買型：最罕見的血型之一", url: "topics/blood-types/lesson-08.html" },
+            { title: "世界各地的血型比例", url: "topics/blood-types/lesson-09.html" },
+          ],
+        },
+        {
+          title: "模組 C｜Rh 與其他血型系統",
+          courses: [
+            { title: "Rh 陽性與陰性", url: "topics/blood-types/lesson-10.html" },
+            { title: "新生兒溶血症與預防針", url: "topics/blood-types/lesson-11.html" },
+            { title: "台灣為什麼很少 Rh 陰性", url: "topics/blood-types/lesson-12.html" },
+            { title: "ABO 和 Rh 之外的血型系統", url: "topics/blood-types/lesson-13.html" },
+          ],
+        },
+        {
+          title: "模組 D｜輸血",
+          courses: [
+            { title: "輸錯血會怎樣：溶血反應", url: "topics/blood-types/lesson-14.html" },
+            { title: "萬能捐血者與萬能受血者", url: "topics/blood-types/lesson-15.html" },
+            { title: "交叉配血", url: "topics/blood-types/lesson-16.html" },
+            { title: "成分輸血", url: "topics/blood-types/lesson-17.html" },
+            { title: "捐出的血去了哪裡", url: "topics/blood-types/lesson-18.html" },
+            { title: "血液的保存期限", url: "topics/blood-types/lesson-19.html" },
+            { title: "人工血液", url: "topics/blood-types/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜迷思與科學",
+          courses: [
+            { title: "血型性格說", url: "topics/blood-types/lesson-21.html" },
+            { title: "血型與疾病風險", url: "topics/blood-types/lesson-22.html" },
+            { title: "HLA：器官與骨髓移植的配對", url: "topics/blood-types/lesson-23.html" },
+            { title: "總覽：血型的完整地圖", url: "topics/blood-types/lesson-24.html" },
+          ],
+        },
+      ],
     }
   ]
 };
