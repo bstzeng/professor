@@ -52941,6 +52941,78 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "touch-biometrics",
+      category: "tech",
+      title: "觸控螢幕、指紋與臉部辨識",
+      description:
+        "手機怎麼知道你碰了哪裡、又怎麼確定你就是你？從 1965 年第一個電容觸控螢幕與電阻式觸控出發，看手指怎麼改變電場、互電容為什麼能多點觸控、手套與水滴為什麼讓螢幕失靈；指紋為什麼每個人都不同、光學電容超音波三種感測器與特徵點比對；2D 臉部辨識為什麼容易被騙、Face ID 的 30,000 個紅外線點；誤識率與拒識率的取捨、生物特徵存在哪裡、外洩了能不能換，以及虹膜與靜脈辨識。附觸控格點、鬼點、指紋比對、FAR/FRR 互動實驗。",
+      icon: "👆",
+      url: "topics/touch-biometrics/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "技術、指標與年份",
+          icon: "📋",
+          url: "topics/touch-biometrics/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/touch-biometrics/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜觸控螢幕",
+          courses: [
+            { title: "電阻式觸控", url: "topics/touch-biometrics/lesson-01.html" },
+            { title: "電容式觸控", url: "topics/touch-biometrics/lesson-02.html" },
+            { title: "多點觸控", url: "topics/touch-biometrics/lesson-03.html" },
+            { title: "手套、水滴與觸控的難題", url: "topics/touch-biometrics/lesson-04.html" },
+            { title: "觸控筆", url: "topics/touch-biometrics/lesson-05.html" },
+            { title: "觸控的速度", url: "topics/touch-biometrics/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 B｜指紋",
+          courses: [
+            { title: "指紋為什麼每個人都不同", url: "topics/touch-biometrics/lesson-07.html" },
+            { title: "光學指紋辨識", url: "topics/touch-biometrics/lesson-08.html" },
+            { title: "電容式指紋辨識", url: "topics/touch-biometrics/lesson-09.html" },
+            { title: "超音波與熱感應指紋", url: "topics/touch-biometrics/lesson-10.html" },
+            { title: "特徵點比對", url: "topics/touch-biometrics/lesson-11.html" },
+          ],
+        },
+        {
+          title: "模組 C｜臉部辨識",
+          courses: [
+            { title: "2D 臉部辨識為什麼容易被騙", url: "topics/touch-biometrics/lesson-12.html" },
+            { title: "3D 結構光", url: "topics/touch-biometrics/lesson-13.html" },
+            { title: "飛時測距與紅外線", url: "topics/touch-biometrics/lesson-14.html" },
+            { title: "活體偵測與特殊情況", url: "topics/touch-biometrics/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜安全與隱私",
+          courses: [
+            { title: "誤識率與拒識率", url: "topics/touch-biometrics/lesson-16.html" },
+            { title: "生物特徵存在哪裡", url: "topics/touch-biometrics/lesson-17.html" },
+            { title: "生物特徵外洩了能換嗎", url: "topics/touch-biometrics/lesson-18.html" },
+            { title: "執法與強制解鎖", url: "topics/touch-biometrics/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 E｜其他生物辨識與總覽",
+          courses: [
+            { title: "虹膜、靜脈與聲紋", url: "topics/touch-biometrics/lesson-20.html" },
+            { title: "年表與比較", url: "topics/touch-biometrics/lesson-21.html" },
+            { title: "總覽：手指與臉的科技", url: "topics/touch-biometrics/lesson-22.html" },
+          ],
+        },
+      ],
     }
   ]
 };
