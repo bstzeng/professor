@@ -52480,6 +52480,315 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "chinese-input",
+      category: "tech",
+      title: "中文輸入法：從按鍵到中文字",
+      description:
+        "上萬個中文字，怎麼用幾十個鍵打出來？從中文打字機的大字盤與林語堂的明快打字機出發；認識倉頡、簡易、大易、行列、嘸蝦米、五筆等字形輸入法怎麼拆字；注音與拼音為什麼要選字、智慧型注音怎麼用詞庫與機率猜出整句、雙拼與模糊音；手寫、語音、手機九宮格、聯想詞與雲端輸入；最後談中文電腦化的歷史、提筆忘字、打字速度與輸入法隱私，也比較日文與韓文的輸入方式。附注音與倉頡鍵盤、自動選字、速度比較、鍵數與重碼等互動實驗。",
+      icon: "⌨️",
+      url: "topics/chinese-input/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "字根、注音排列、各輸入法比較與年表",
+          icon: "📋",
+          url: "topics/chinese-input/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/chinese-input/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜問題本身",
+          courses: [
+            { title: "為什麼中文輸入特別難", url: "topics/chinese-input/lesson-01.html" },
+            { title: "輸入法在電腦裡的位置", url: "topics/chinese-input/lesson-02.html" },
+            { title: "電腦之前：中文打字機", url: "topics/chinese-input/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜字形輸入法",
+          courses: [
+            { title: "倉頡：把字拆成字根", url: "topics/chinese-input/lesson-04.html" },
+            { title: "簡易（速成）：倉頡的簡化版", url: "topics/chinese-input/lesson-05.html" },
+            { title: "大易、行列與嘸蝦米", url: "topics/chinese-input/lesson-06.html" },
+            { title: "五筆：中國大陸的字形輸入法", url: "topics/chinese-input/lesson-07.html" },
+            { title: "字形輸入法的優點與代價", url: "topics/chinese-input/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜字音輸入法",
+          courses: [
+            { title: "注音符號與鍵盤排列", url: "topics/chinese-input/lesson-09.html" },
+            { title: "同音字太多的問題", url: "topics/chinese-input/lesson-10.html" },
+            { title: "智慧型注音：電腦怎麼猜字", url: "topics/chinese-input/lesson-11.html" },
+            { title: "拼音：全拼與雙拼", url: "topics/chinese-input/lesson-12.html" },
+            { title: "自動選字背後的機率", url: "topics/chinese-input/lesson-13.html" },
+          ],
+        },
+        {
+          title: "模組 D｜其他輸入方式",
+          courses: [
+            { title: "手寫辨識", url: "topics/chinese-input/lesson-14.html" },
+            { title: "語音輸入", url: "topics/chinese-input/lesson-15.html" },
+            { title: "手機上的輸入", url: "topics/chinese-input/lesson-16.html" },
+            { title: "聯想詞、雲端輸入與個人化", url: "topics/chinese-input/lesson-17.html" },
+            { title: "字碼表與詞庫", url: "topics/chinese-input/lesson-18.html" },
+          ],
+        },
+        {
+          title: "模組 E｜歷史與文化",
+          courses: [
+            { title: "中文電腦化的歷史", url: "topics/chinese-input/lesson-19.html" },
+            { title: "提筆忘字", url: "topics/chinese-input/lesson-20.html" },
+            { title: "輸入法速度比賽", url: "topics/chinese-input/lesson-21.html" },
+            { title: "雲端輸入法傳出了什麼", url: "topics/chinese-input/lesson-22.html" },
+            { title: "其他語言怎麼輸入", url: "topics/chinese-input/lesson-23.html" },
+            { title: "總覽：從按鍵到中文字", url: "topics/chinese-input/lesson-24.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "boot-process",
+      category: "tech",
+      title: "電腦是怎麼開機的：從按下電源到看到桌面",
+      description:
+        "按下電源鍵之後，電腦到底做了什麼？從電源正常訊號、CPU 的重置向量與韌體晶片出發；認識 BIOS 的由來、POST 自我檢測與嗶聲、記憶體訓練、UEFI、開機順序與安全開機；MBR 與 GPT 分割表、GRUB 等開機載入程式與多重開機；核心、驅動程式、init 與 systemd、登入與桌面；也看手機、Mac 與嵌入式裝置怎麼開機，最後是睡眠、休眠、快速啟動的差別與開不了機的判斷方法。附開機流程、故障診斷、分割表與電源狀態等互動實驗。",
+      icon: "🖥️",
+      url: "topics/boot-process/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "開機階段、嗶聲、分割表與電源狀態",
+          icon: "📋",
+          url: "topics/boot-process/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/boot-process/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜按下電源鍵",
+          courses: [
+            { title: "按下電源鍵的那一刻", url: "topics/boot-process/lesson-01.html" },
+            { title: "CPU 醒來的第一條指令", url: "topics/boot-process/lesson-02.html" },
+            { title: "韌體住在哪裡", url: "topics/boot-process/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜BIOS 與 UEFI",
+          courses: [
+            { title: "BIOS 的由來", url: "topics/boot-process/lesson-04.html" },
+            { title: "POST：開機自我檢測", url: "topics/boot-process/lesson-05.html" },
+            { title: "記憶體初始化", url: "topics/boot-process/lesson-06.html" },
+            { title: "UEFI：BIOS 的接班人", url: "topics/boot-process/lesson-07.html" },
+            { title: "開機順序與設定畫面", url: "topics/boot-process/lesson-08.html" },
+            { title: "安全開機", url: "topics/boot-process/lesson-09.html" },
+          ],
+        },
+        {
+          title: "模組 C｜開機載入程式",
+          courses: [
+            { title: "MBR 與 GPT", url: "topics/boot-process/lesson-10.html" },
+            { title: "開機載入程式", url: "topics/boot-process/lesson-11.html" },
+            { title: "一台電腦裝兩套系統", url: "topics/boot-process/lesson-12.html" },
+          ],
+        },
+        {
+          title: "模組 D｜作業系統啟動",
+          courses: [
+            { title: "載入核心", url: "topics/boot-process/lesson-13.html" },
+            { title: "偵測硬體與載入驅動程式", url: "topics/boot-process/lesson-14.html" },
+            { title: "啟動服務：init 與 systemd", url: "topics/boot-process/lesson-15.html" },
+            { title: "登入畫面與桌面", url: "topics/boot-process/lesson-16.html" },
+          ],
+        },
+        {
+          title: "模組 E｜其他裝置",
+          courses: [
+            { title: "手機怎麼開機", url: "topics/boot-process/lesson-17.html" },
+            { title: "Mac 與 Apple 晶片", url: "topics/boot-process/lesson-18.html" },
+            { title: "遊戲機、路由器與嵌入式裝置", url: "topics/boot-process/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 F｜加速與故障",
+          courses: [
+            { title: "睡眠、休眠與快速啟動", url: "topics/boot-process/lesson-20.html" },
+            { title: "開不了機：卡在哪一關", url: "topics/boot-process/lesson-21.html" },
+            { title: "總覽：從按下電源到看到桌面", url: "topics/boot-process/lesson-22.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "compression",
+      category: "tech",
+      title: "壓縮：檔案是怎麼變小的",
+      description:
+        "ZIP、JPEG、MP3、影片串流，檔案是怎麼變小的？從冗餘、無損與有損、Shannon 的熵出發；認識連續重複編碼、霍夫曼編碼、LZ77 與 LZ78、ZIP 與 DEFLATE、PNG，以及為什麼壓過的檔案不能再壓；圖片的色度取樣、JPEG 的 8×8 頻率轉換與量化、WebP、HEIC 與 AVIF；聲音的取樣、心理聲學遮蔽、MP3、AAC 與 FLAC；影片的 I、P、B 影格、運動向量、H.264、HEVC、AV1 與自適應串流；最後是壓縮炸彈。附霍夫曼樹、LZ77 滑動視窗、JPEG 品質、聽覺遮蔽與影格預測等互動實驗。",
+      icon: "🗜️",
+      url: "topics/compression/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "演算法、格式、年份與名詞",
+          icon: "📋",
+          url: "topics/compression/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的七個互動練習",
+          icon: "🧪",
+          url: "topics/compression/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜基本概念",
+          courses: [
+            { title: "為什麼檔案可以壓縮", url: "topics/compression/lesson-01.html" },
+            { title: "無損與有損", url: "topics/compression/lesson-02.html" },
+            { title: "壓縮的極限：熵", url: "topics/compression/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜無損壓縮",
+          courses: [
+            { title: "連續重複編碼（RLE）", url: "topics/compression/lesson-04.html" },
+            { title: "霍夫曼編碼", url: "topics/compression/lesson-05.html" },
+            { title: "LZ 字典壓縮", url: "topics/compression/lesson-06.html" },
+            { title: "ZIP 是怎麼組成的", url: "topics/compression/lesson-07.html" },
+            { title: "PNG：無損的圖片", url: "topics/compression/lesson-08.html" },
+            { title: "為什麼壓縮過的檔案再壓也不會變小", url: "topics/compression/lesson-09.html" },
+            { title: "現代的無損壓縮", url: "topics/compression/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜圖片",
+          courses: [
+            { title: "人眼對亮度比對顏色敏感", url: "topics/compression/lesson-11.html" },
+            { title: "JPEG 的頻率轉換", url: "topics/compression/lesson-12.html" },
+            { title: "量化與方塊雜訊", url: "topics/compression/lesson-13.html" },
+            { title: "WebP、HEIC、AVIF", url: "topics/compression/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 D｜聲音",
+          courses: [
+            { title: "取樣與位元深度", url: "topics/compression/lesson-15.html" },
+            { title: "心理聲學：被蓋住的聲音", url: "topics/compression/lesson-16.html" },
+            { title: "MP3 與 AAC", url: "topics/compression/lesson-17.html" },
+            { title: "無損音樂：FLAC", url: "topics/compression/lesson-18.html" },
+          ],
+        },
+        {
+          title: "模組 E｜影片",
+          courses: [
+            { title: "影格之間的預測", url: "topics/compression/lesson-19.html" },
+            { title: "運動向量", url: "topics/compression/lesson-20.html" },
+            { title: "H.264、H.265、AV1", url: "topics/compression/lesson-21.html" },
+            { title: "串流時的位元率", url: "topics/compression/lesson-22.html" },
+          ],
+        },
+        {
+          title: "模組 F｜其他",
+          courses: [
+            { title: "壓縮炸彈", url: "topics/compression/lesson-23.html" },
+            { title: "總覽：檔案是怎麼變小的", url: "topics/compression/lesson-24.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "game-consoles",
+      category: "tech",
+      title: "遊戲機是怎麼運作的：從電路到 SSD",
+      description:
+        "遊戲機裡面到底是什麼？從沒有 CPU 的 Magnavox Odyssey 與 Pong、第一台卡帶主機與只有 128 位元組 RAM 的 Atari 2600 出發；看紅白機怎麼用圖塊、色盤與精靈在 2 KB 裡做出整個世界，為什麼角色會閃爍、卡帶裡還藏了哪些晶片、聲音晶片怎麼作曲；16 位元的 Mode 7、光碟與卡帶之爭、3D 繪圖管線、PS2 與 Cell 的特殊架構；PS4 改用電腦架構、PS5 的 SSD、Switch 的掌機與家用合一、光線追蹤與數位版；最後是區域鎖、防拷與模擬器的原理和難處。附圖塊編輯、歷代規格、精靈上限、3D 管線與 CPU 模擬器等互動實驗。",
+      icon: "🎮",
+      url: "topics/game-consoles/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "主要主機規格、世代與名詞",
+          icon: "📋",
+          url: "topics/game-consoles/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的七個互動練習",
+          icon: "🧪",
+          url: "topics/game-consoles/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜遊戲機是什麼",
+          courses: [
+            { title: "遊戲機和電腦差在哪裡", url: "topics/game-consoles/lesson-01.html" },
+            { title: "最早的家用遊戲機", url: "topics/game-consoles/lesson-02.html" },
+            { title: "卡帶的誕生", url: "topics/game-consoles/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜8 位元與 16 位元",
+          courses: [
+            { title: "紅白機的 CPU 與繪圖晶片", url: "topics/game-consoles/lesson-04.html" },
+            { title: "色盤與精靈的限制", url: "topics/game-consoles/lesson-05.html" },
+            { title: "卡帶裡還有什麼", url: "topics/game-consoles/lesson-06.html" },
+            { title: "聲音晶片", url: "topics/game-consoles/lesson-07.html" },
+            { title: "16 位元時代", url: "topics/game-consoles/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜3D 時代",
+          courses: [
+            { title: "光碟與卡帶之爭", url: "topics/game-consoles/lesson-09.html" },
+            { title: "3D 是怎麼畫出來的", url: "topics/game-consoles/lesson-10.html" },
+            { title: "架構特殊的主機", url: "topics/game-consoles/lesson-11.html" },
+            { title: "記憶卡與存檔", url: "topics/game-consoles/lesson-12.html" },
+          ],
+        },
+        {
+          title: "模組 D｜現代主機",
+          courses: [
+            { title: "主機改用電腦架構", url: "topics/game-consoles/lesson-13.html" },
+            { title: "SSD 讓載入時間消失", url: "topics/game-consoles/lesson-14.html" },
+            { title: "掌機與家用機合一", url: "topics/game-consoles/lesson-15.html" },
+            { title: "現代 GPU 與光線追蹤", url: "topics/game-consoles/lesson-16.html" },
+            { title: "線上、更新與數位版", url: "topics/game-consoles/lesson-17.html" },
+          ],
+        },
+        {
+          title: "模組 E｜保護與模擬",
+          courses: [
+            { title: "區碼與防拷", url: "topics/game-consoles/lesson-18.html" },
+            { title: "破解與自製軟體", url: "topics/game-consoles/lesson-19.html" },
+            { title: "模擬器的原理", url: "topics/game-consoles/lesson-20.html" },
+            { title: "為什麼模擬器很難做", url: "topics/game-consoles/lesson-21.html" },
+            { title: "掌機的演進", url: "topics/game-consoles/lesson-22.html" },
+          ],
+        },
+        {
+          title: "模組 F｜總覽",
+          courses: [
+            { title: "歷代主機比較", url: "topics/game-consoles/lesson-23.html" },
+            { title: "總覽：遊戲機的完整地圖", url: "topics/game-consoles/lesson-24.html" },
+          ],
+        },
+      ],
     }
   ]
 };
