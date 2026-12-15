@@ -52866,6 +52866,81 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "elevators",
+      category: "tech",
+      title: "電梯與手扶梯：會動的建築",
+      description:
+        "電梯為什麼不會掉下去？從阿基米德與羅馬競技場的升降機、Otis 1854 年砍斷吊索的示範，到電梯讓摩天大樓成為可能；曳引機、配重、液壓與無機房電梯、門與光幕；限速器、安全鉗、緩衝器與多條鋼索的多層防護，以及受困時該怎麼做；順向掃描、群控與目的樓層預約的派梯演算法、空中大廳與雙層車廂；手扶梯的構造、安全、站右走左的爭議與循環電梯。附配重、派梯、限速器與手扶梯運量互動實驗。",
+      icon: "🛗",
+      url: "topics/elevators/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "構造、安全裝置與數字",
+          icon: "📋",
+          url: "topics/elevators/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/elevators/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜歷史",
+          courses: [
+            { title: "從人力吊籠開始", url: "topics/elevators/lesson-01.html" },
+            { title: "Otis 的安全煞車", url: "topics/elevators/lesson-02.html" },
+            { title: "電梯讓摩天大樓成為可能", url: "topics/elevators/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜電梯的構造",
+          courses: [
+            { title: "曳引式電梯", url: "topics/elevators/lesson-04.html" },
+            { title: "液壓電梯", url: "topics/elevators/lesson-05.html" },
+            { title: "無機房電梯", url: "topics/elevators/lesson-06.html" },
+            { title: "門與光幕", url: "topics/elevators/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜安全",
+          courses: [
+            { title: "限速器與安全鉗", url: "topics/elevators/lesson-08.html" },
+            { title: "緩衝器與底坑", url: "topics/elevators/lesson-09.html" },
+            { title: "鋼索為什麼幾乎不會全斷", url: "topics/elevators/lesson-10.html" },
+            { title: "受困時怎麼辦", url: "topics/elevators/lesson-11.html" },
+          ],
+        },
+        {
+          title: "模組 D｜控制與演算法",
+          courses: [
+            { title: "集選控制", url: "topics/elevators/lesson-12.html" },
+            { title: "群控派梯", url: "topics/elevators/lesson-13.html" },
+            { title: "目的樓層預約", url: "topics/elevators/lesson-14.html" },
+            { title: "超高層大樓的電梯", url: "topics/elevators/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 E｜手扶梯與其他",
+          courses: [
+            { title: "手扶梯的構造與歷史", url: "topics/elevators/lesson-16.html" },
+            { title: "手扶梯的安全", url: "topics/elevators/lesson-17.html" },
+            { title: "站右走左的爭議", url: "topics/elevators/lesson-18.html" },
+            { title: "自動步道、斜行電梯與循環電梯", url: "topics/elevators/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 F｜總覽",
+          courses: [
+            { title: "總覽：會動的建築", url: "topics/elevators/lesson-20.html" },
+          ],
+        },
+      ],
     }
   ]
 };
