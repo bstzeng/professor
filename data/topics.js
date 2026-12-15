@@ -53084,6 +53084,78 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "clouds",
+      category: "science",
+      title: "雲的種類與形成：讀懂天空",
+      description:
+        "雲是什麼做的？為什麼會飄在天上、為什麼有時一片有時一團？從雲滴、凝結核、露點與讓空氣上升的三種方式出發；Luke Howard 1802 年的拉丁命名、國際雲圖的十種雲屬與 2017 年新增的糙面雲；乾濕絕熱遞減率、用氣溫與露點估算雲底、大氣穩定度、積雨雲的一生、焚風與霧；看雲識天氣、雲怎麼下雨、冰雹與雷電，以及夜光雲與凝結尾。附雲屬高度圖、氣塊上升模擬、雲滴大小與暖鋒雲序互動實驗。",
+      icon: "☁️",
+      url: "topics/clouds/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "雲屬、高度與數字",
+          icon: "📋",
+          url: "topics/clouds/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/clouds/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜雲是什麼",
+          courses: [
+            { title: "雲不是水蒸氣", url: "topics/clouds/lesson-01.html" },
+            { title: "凝結核", url: "topics/clouds/lesson-02.html" },
+            { title: "露點與相對溼度", url: "topics/clouds/lesson-03.html" },
+            { title: "讓空氣上升的方式", url: "topics/clouds/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜雲的分類",
+          courses: [
+            { title: "Luke Howard 的分類法", url: "topics/clouds/lesson-05.html" },
+            { title: "十種基本雲屬", url: "topics/clouds/lesson-06.html" },
+            { title: "高雲", url: "topics/clouds/lesson-07.html" },
+            { title: "中雲", url: "topics/clouds/lesson-08.html" },
+            { title: "低雲", url: "topics/clouds/lesson-09.html" },
+            { title: "直展雲", url: "topics/clouds/lesson-10.html" },
+            { title: "雲種與特殊形態", url: "topics/clouds/lesson-11.html" },
+          ],
+        },
+        {
+          title: "模組 C｜形成機制",
+          courses: [
+            { title: "絕熱冷卻與遞減率", url: "topics/clouds/lesson-12.html" },
+            { title: "大氣穩定度", url: "topics/clouds/lesson-13.html" },
+            { title: "積雨雲的一生", url: "topics/clouds/lesson-14.html" },
+            { title: "地形雲與焚風", url: "topics/clouds/lesson-15.html" },
+            { title: "霧", url: "topics/clouds/lesson-16.html" },
+          ],
+        },
+        {
+          title: "模組 D｜雲與天氣",
+          courses: [
+            { title: "看雲識天氣", url: "topics/clouds/lesson-17.html" },
+            { title: "雲怎麼下雨", url: "topics/clouds/lesson-18.html" },
+            { title: "冰雹、雷電與龍捲風", url: "topics/clouds/lesson-19.html" },
+            { title: "特殊的雲", url: "topics/clouds/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜總覽",
+          courses: [
+            { title: "雲的觀測與分類練習", url: "topics/clouds/lesson-21.html" },
+            { title: "總覽：天空的地圖", url: "topics/clouds/lesson-22.html" },
+          ],
+        },
+      ],
     }
   ]
 };
