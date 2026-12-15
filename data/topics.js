@@ -53156,6 +53156,79 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "weather-satellite",
+      category: "science",
+      title: "怎麼看天氣雲圖：衛星、雷達與天氣圖",
+      description:
+        "打開氣象 App 的衛星雲圖，白色、灰色、彩色各代表什麼？從 1960 年的 TIROS-1 到每 10 分鐘一張的向日葵 8／9 號，認識同步與極軌兩種軌道；可見光看厚薄、紅外線看高低、色調強化找強對流、水氣圖看高空乾溼，以及三張圖的交叉判讀；颱風的眼與螺旋雲帶、Dvorak 強度估計、鋒面雲帶、午後雷陣雨、霧與東北季風；搭配地面天氣圖、鋒面符號與雷達回波圖，最後是常見誤讀與自己看雲圖的檢查清單。附四種雲圖切換、紅外線雲頂高度、颱風結構與天氣圖鋒面互動實驗。",
+      icon: "🛰️",
+      url: "topics/weather-satellite/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "雲圖種類、判讀與數字",
+          icon: "📋",
+          url: "topics/weather-satellite/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/weather-satellite/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜氣象衛星是什麼",
+          courses: [
+            { title: "第一張從太空看的雲", url: "topics/weather-satellite/lesson-01.html" },
+            { title: "兩種軌道", url: "topics/weather-satellite/lesson-02.html" },
+            { title: "向日葵 8 號與 9 號", url: "topics/weather-satellite/lesson-03.html" },
+            { title: "衛星怎麼「拍」雲", url: "topics/weather-satellite/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜三種基本雲圖",
+          courses: [
+            { title: "可見光雲圖", url: "topics/weather-satellite/lesson-05.html" },
+            { title: "紅外線雲圖", url: "topics/weather-satellite/lesson-06.html" },
+            { title: "色調強化雲圖", url: "topics/weather-satellite/lesson-07.html" },
+            { title: "水氣雲圖", url: "topics/weather-satellite/lesson-08.html" },
+            { title: "三張圖一起看", url: "topics/weather-satellite/lesson-09.html" },
+          ],
+        },
+        {
+          title: "模組 C｜看懂雲系",
+          courses: [
+            { title: "颱風在雲圖上的樣子", url: "topics/weather-satellite/lesson-10.html" },
+            { title: "Dvorak 技術", url: "topics/weather-satellite/lesson-11.html" },
+            { title: "鋒面雲帶", url: "topics/weather-satellite/lesson-12.html" },
+            { title: "午後雷陣雨與颮線", url: "topics/weather-satellite/lesson-13.html" },
+            { title: "低雲、霧與東北季風", url: "topics/weather-satellite/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 D｜搭配其他天氣圖",
+          courses: [
+            { title: "地面天氣圖", url: "topics/weather-satellite/lesson-15.html" },
+            { title: "鋒面符號", url: "topics/weather-satellite/lesson-16.html" },
+            { title: "雷達回波圖", url: "topics/weather-satellite/lesson-17.html" },
+            { title: "綜合判讀", url: "topics/weather-satellite/lesson-18.html" },
+          ],
+        },
+        {
+          title: "模組 E｜實戰與總覽",
+          courses: [
+            { title: "看動畫，不要只看一張", url: "topics/weather-satellite/lesson-19.html" },
+            { title: "常見的誤讀", url: "topics/weather-satellite/lesson-20.html" },
+            { title: "從雲圖到預報", url: "topics/weather-satellite/lesson-21.html" },
+            { title: "自己看雲圖的步驟", url: "topics/weather-satellite/lesson-22.html" },
+            { title: "總覽與時間線", url: "topics/weather-satellite/lesson-23.html" },
+          ],
+        },
+      ],
     }
   ]
 };
