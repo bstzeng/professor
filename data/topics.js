@@ -52017,6 +52017,244 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "text-encoding",
+      category: "tech",
+      title: "亂碼是怎麼來的：文字編碼的原理與歷史",
+      description:
+        "電腦裡沒有「字」，只有一串位元組和一張對照表。從摩斯電碼、四位數的中文電碼出發，認識 ASCII 與控制字元、換行的 CR 與 LF、代碼頁；中文的 Big5、GB 2312／GBK、日文 Shift_JIS 與「許功蓋」問題、造字與缺字；Unicode 的碼位與平面、UTF-8 怎麼設計、UTF-16 與 BOM、中日韓統一漢字、組合字元與正規化、表情符號的組合；再拆解亂碼的成因、常見樣子、豆腐方塊與問號與 � 的差別、怎麼救回，最後談字串長度與相似字元網址詐騙。附 ASCII 表、字元轉位元組、UTF-8 拆解、亂碼產生器、表情符號組合與相似網址等互動實驗。",
+      icon: "🔤",
+      url: "topics/text-encoding/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "各種編碼的規格、BOM、亂碼對照與年表",
+          icon: "📋",
+          url: "topics/text-encoding/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的九個互動練習",
+          icon: "🧪",
+          url: "topics/text-encoding/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜文字怎麼變成數字",
+          courses: [
+            { title: "字元、字碼與編碼", url: "topics/text-encoding/lesson-01.html" },
+            { title: "位元、位元組與十六進位", url: "topics/text-encoding/lesson-02.html" },
+            { title: "摩斯電碼與電報碼", url: "topics/text-encoding/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜英文的編碼",
+          courses: [
+            { title: "ASCII 與控制字元", url: "topics/text-encoding/lesson-04.html" },
+            { title: "換行：CR、LF 與 CRLF", url: "topics/text-encoding/lesson-05.html" },
+            { title: "8 位元擴充與代碼頁", url: "topics/text-encoding/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 C｜中文的編碼",
+          courses: [
+            { title: "中文為什麼難", url: "topics/text-encoding/lesson-07.html" },
+            { title: "Big5：繁體中文的標準", url: "topics/text-encoding/lesson-08.html" },
+            { title: "GB 2312、GBK 與 GB 18030", url: "topics/text-encoding/lesson-09.html" },
+            { title: "日文與韓文的編碼", url: "topics/text-encoding/lesson-10.html" },
+            { title: "罕用字、造字與方塊", url: "topics/text-encoding/lesson-11.html" },
+          ],
+        },
+        {
+          title: "模組 D｜Unicode：一張表收全世界的字",
+          courses: [
+            { title: "Unicode 的誕生", url: "topics/text-encoding/lesson-12.html" },
+            { title: "碼位、平面與字元名稱", url: "topics/text-encoding/lesson-13.html" },
+            { title: "UTF-8：最成功的編碼", url: "topics/text-encoding/lesson-14.html" },
+            { title: "UTF-16、BOM 與位元組順序", url: "topics/text-encoding/lesson-15.html" },
+            { title: "中日韓統一漢字", url: "topics/text-encoding/lesson-16.html" },
+            { title: "組合字元：看起來一樣，其實不同", url: "topics/text-encoding/lesson-17.html" },
+            { title: "表情符號是怎麼組合的", url: "topics/text-encoding/lesson-18.html" },
+          ],
+        },
+        {
+          title: "模組 E｜亂碼",
+          courses: [
+            { title: "亂碼是怎麼產生的", url: "topics/text-encoding/lesson-19.html" },
+            { title: "常見的亂碼長什麼樣子", url: "topics/text-encoding/lesson-20.html" },
+            { title: "豆腐、問號與 � 的差別", url: "topics/text-encoding/lesson-21.html" },
+            { title: "檔名、網頁、郵件、簡訊的亂碼", url: "topics/text-encoding/lesson-22.html" },
+            { title: "亂碼怎麼救回來", url: "topics/text-encoding/lesson-23.html" },
+          ],
+        },
+        {
+          title: "模組 F｜編碼與程式、安全",
+          courses: [
+            { title: "一個字串有多長？", url: "topics/text-encoding/lesson-24.html" },
+            { title: "相似字元與網址詐騙", url: "topics/text-encoding/lesson-25.html" },
+            { title: "總覽：從電報到 UTF-8", url: "topics/text-encoding/lesson-26.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "fonts",
+      category: "tech",
+      title: "字型是怎麼做出來的：從木刻、鉛字到螢幕上的小字",
+      description:
+        "螢幕上一個小小的字，背後是上千年的書寫傳統與大量的技術。先分清字體、字型、字形；認識中文字的筆畫、部件、字身框與中宮，西文的基線、x 字高與襯線；明體、黑體、楷體、仿宋、圓體與西文字體的來歷；從鉛字、照相排版、點陣字到貝茲曲線、TrueType 與 OpenType、字型微調、反鋸齒與次像素繪字；為什麼中文字型要做好幾萬字、怎麼用部件組字、字重與可變字型、中日韓的字形差異、做一套字要多久；最後是字距行距與標點擠壓、直排、網頁字型與字型授權。附字的結構量測、可拖動的貝茲曲線、點陣放大、微調比較、字重滑桿與字型大小計算器。",
+      icon: "🅰️",
+      url: "topics/fonts/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "字體分類、格式、技術名詞與年表",
+          icon: "📋",
+          url: "topics/fonts/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的八個互動練習",
+          icon: "🧪",
+          url: "topics/fonts/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜認識字的樣子",
+          courses: [
+            { title: "字型、字體、字形", url: "topics/fonts/lesson-01.html" },
+            { title: "中文字的結構", url: "topics/fonts/lesson-02.html" },
+            { title: "西文字的結構", url: "topics/fonts/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜字體的家族",
+          courses: [
+            { title: "明體：從木刻版來的字", url: "topics/fonts/lesson-04.html" },
+            { title: "黑體：現代的無襯線字", url: "topics/fonts/lesson-05.html" },
+            { title: "楷體、仿宋與書法字體", url: "topics/fonts/lesson-06.html" },
+            { title: "圓體與設計字體", url: "topics/fonts/lesson-07.html" },
+            { title: "西文字體", url: "topics/fonts/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜從鉛字到數位",
+          courses: [
+            { title: "鉛字與照相排版", url: "topics/fonts/lesson-09.html" },
+            { title: "點陣字", url: "topics/fonts/lesson-10.html" },
+            { title: "向量字與貝茲曲線", url: "topics/fonts/lesson-11.html" },
+            { title: "PostScript、TrueType 與 OpenType", url: "topics/fonts/lesson-12.html" },
+            { title: "字型微調（hinting）", url: "topics/fonts/lesson-13.html" },
+            { title: "反鋸齒與次像素繪字", url: "topics/fonts/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 D｜做一套中文字型",
+          courses: [
+            { title: "為什麼中文字型要做好幾萬字", url: "topics/fonts/lesson-15.html" },
+            { title: "部件組字：用零件拼出上萬字", url: "topics/fonts/lesson-16.html" },
+            { title: "字重與可變字型", url: "topics/fonts/lesson-17.html" },
+            { title: "中日韓的字形差異", url: "topics/fonts/lesson-18.html" },
+            { title: "做一套中文字型要多久？", url: "topics/fonts/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 E｜排版與使用",
+          courses: [
+            { title: "字距、行距與標點擠壓", url: "topics/fonts/lesson-20.html" },
+            { title: "直排", url: "topics/fonts/lesson-21.html" },
+            { title: "網頁字型", url: "topics/fonts/lesson-22.html" },
+            { title: "字型授權", url: "topics/fonts/lesson-23.html" },
+            { title: "總覽：一個字的旅程", url: "topics/fonts/lesson-24.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "color-science",
+      category: "science",
+      title: "色彩是怎麼回事：從光、眼睛到螢幕上的顏色",
+      description:
+        "顏色不在物體上，也不在光裡，而是在你的大腦裡。從光譜與波長、吸收與反射、色溫與白平衡出發；認識三種錐細胞、三原色的由來、對立色與殘像、色覺異常、動物的色覺與「藍黑還是白金」的洋裝錯覺；RGB 加法與 CMYK 減法混色、紅黃藍三原色的真相、HSV 與孟塞爾；色碼、色彩空間、色域、gamma、HDR 與色彩管理，以及為什麼手機和電腦顏色不一樣；顏料、結構色、煙火與 LED、天空的藍與夕陽的紅；最後談語言與顏色、色彩心理的證據與無障礙對比度。附光譜與錐細胞、色溫、RGB 與 CMYK 混色、色覺異常模擬、色度圖、gamma 曲線與對比度檢查器等互動實驗。",
+      icon: "🎨",
+      url: "topics/color-science/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "波長、錐細胞、色彩空間、色溫、對比度與年表",
+          icon: "📋",
+          url: "topics/color-science/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的十個互動練習",
+          icon: "🧪",
+          url: "topics/color-science/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜光與顏色",
+          courses: [
+            { title: "顏色是光，還是感覺？", url: "topics/color-science/lesson-01.html" },
+            { title: "光譜與波長", url: "topics/color-science/lesson-02.html" },
+            { title: "吸收與反射", url: "topics/color-science/lesson-03.html" },
+            { title: "色溫與白平衡", url: "topics/color-science/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜眼睛怎麼看見顏色",
+          courses: [
+            { title: "三種錐細胞", url: "topics/color-science/lesson-05.html" },
+            { title: "三原色是怎麼來的", url: "topics/color-science/lesson-06.html" },
+            { title: "對立色與殘像", url: "topics/color-science/lesson-07.html" },
+            { title: "色盲與色弱", url: "topics/color-science/lesson-08.html" },
+            { title: "動物看到的顏色", url: "topics/color-science/lesson-09.html" },
+            { title: "顏色錯覺：藍黑還是白金", url: "topics/color-science/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜混色",
+          courses: [
+            { title: "RGB：光的加法混色", url: "topics/color-science/lesson-11.html" },
+            { title: "CMYK：油墨的減法混色", url: "topics/color-science/lesson-12.html" },
+            { title: "紅黃藍和 RGB，到底誰對？", url: "topics/color-science/lesson-13.html" },
+            { title: "HSV 與孟塞爾：用人的方式描述顏色", url: "topics/color-science/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 D｜數位色彩",
+          courses: [
+            { title: "色碼：#FF0000 是什麼意思", url: "topics/color-science/lesson-15.html" },
+            { title: "色彩空間：sRGB、Adobe RGB、P3", url: "topics/color-science/lesson-16.html" },
+            { title: "色域：螢幕顯示不出的顏色", url: "topics/color-science/lesson-17.html" },
+            { title: "Gamma：數值和亮度不是直線", url: "topics/color-science/lesson-18.html" },
+            { title: "HDR 與 10 位元", url: "topics/color-science/lesson-19.html" },
+            { title: "為什麼手機和電腦顏色不一樣", url: "topics/color-science/lesson-20.html" },
+            { title: "色彩管理與校色", url: "topics/color-science/lesson-21.html" },
+          ],
+        },
+        {
+          title: "模組 E｜顏色從哪裡來",
+          courses: [
+            { title: "顏料、染料與結構色", url: "topics/color-science/lesson-22.html" },
+            { title: "煙火、霓虹燈與 LED", url: "topics/color-science/lesson-23.html" },
+            { title: "天空為什麼是藍的，夕陽為什麼是紅的", url: "topics/color-science/lesson-24.html" },
+          ],
+        },
+        {
+          title: "模組 F｜顏色與人",
+          courses: [
+            { title: "語言怎麼劃分顏色", url: "topics/color-science/lesson-25.html" },
+            { title: "配色與色彩心理：哪些有證據？", url: "topics/color-science/lesson-26.html" },
+            { title: "無障礙配色與對比度", url: "topics/color-science/lesson-27.html" },
+            { title: "總覽：顏色的五個層次", url: "topics/color-science/lesson-28.html" },
+          ],
+        },
+      ],
     }
   ]
 };
