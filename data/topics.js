@@ -53013,6 +53013,77 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "barcodes-rfid",
+      category: "tech",
+      title: "條碼、QR Code 與 RFID：讓物品會說話",
+      description:
+        "結帳時「嗶」一聲，背後發生了什麼？從 Woodland 在沙灘上拉長摩斯電碼、1974 年第一次掃描一包口香糖，到 EAN-13 的 95 個單位、L/G/R 編碼與檢查碼；QR Code 為什麼三個角落有大方塊、髒了一塊為什麼還能讀（Reed–Solomon 糾錯）、遮罩與版本容量；沒有電池的 RFID 標籤怎麼回應、各頻段的距離與用途、NFC 為什麼故意只有幾公分、商店防盜門的原理；以及惡意 QR Code、行動支付與物流追蹤。附條碼產生器、QR 結構、糾錯與 RFID 距離互動實驗。",
+      icon: "🔲",
+      url: "topics/barcodes-rfid/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "編碼、容量與頻段",
+          icon: "📋",
+          url: "topics/barcodes-rfid/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/barcodes-rfid/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜一維條碼",
+          courses: [
+            { title: "條碼的發明", url: "topics/barcodes-rfid/lesson-01.html" },
+            { title: "第一次掃描", url: "topics/barcodes-rfid/lesson-02.html" },
+            { title: "UPC 與 EAN", url: "topics/barcodes-rfid/lesson-03.html" },
+            { title: "檢查碼", url: "topics/barcodes-rfid/lesson-04.html" },
+            { title: "條碼掃描器", url: "topics/barcodes-rfid/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜二維碼",
+          courses: [
+            { title: "QR Code 的誕生", url: "topics/barcodes-rfid/lesson-06.html" },
+            { title: "定位圖案", url: "topics/barcodes-rfid/lesson-07.html" },
+            { title: "版本與容量", url: "topics/barcodes-rfid/lesson-08.html" },
+            { title: "糾錯：Reed–Solomon", url: "topics/barcodes-rfid/lesson-09.html" },
+            { title: "遮罩", url: "topics/barcodes-rfid/lesson-10.html" },
+            { title: "其他二維碼", url: "topics/barcodes-rfid/lesson-11.html" },
+          ],
+        },
+        {
+          title: "模組 C｜RFID 與 NFC",
+          courses: [
+            { title: "RFID 原理", url: "topics/barcodes-rfid/lesson-12.html" },
+            { title: "頻段", url: "topics/barcodes-rfid/lesson-13.html" },
+            { title: "RFID 的應用", url: "topics/barcodes-rfid/lesson-14.html" },
+            { title: "NFC", url: "topics/barcodes-rfid/lesson-15.html" },
+            { title: "商店防盜門", url: "topics/barcodes-rfid/lesson-16.html" },
+          ],
+        },
+        {
+          title: "模組 D｜安全與應用",
+          courses: [
+            { title: "惡意 QR Code", url: "topics/barcodes-rfid/lesson-17.html" },
+            { title: "行動支付與載具", url: "topics/barcodes-rfid/lesson-18.html" },
+            { title: "從工廠到你家", url: "topics/barcodes-rfid/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 E｜總覽",
+          courses: [
+            { title: "年表與比較", url: "topics/barcodes-rfid/lesson-20.html" },
+            { title: "總覽：讓物品會說話", url: "topics/barcodes-rfid/lesson-21.html" },
+          ],
+        },
+      ],
     }
   ]
 };
