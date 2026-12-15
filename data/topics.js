@@ -52789,6 +52789,83 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "units-metric",
+      category: "science",
+      title: "公制與單位的故事：從腳長到自然常數",
+      description:
+        "一公尺、一公斤、一秒是怎麼定出來的？從古代用腳長和穀粒量東西、各國單位同名不同值，到法國大革命以地球子午線定義公尺；七個 SI 基本單位、公斤原器的漂移與 2019 年全部改用自然常數定義；牛頓焦耳瓦特、字首與 KB／KiB、量綱分析；英制、台斤與坪、三種溫標；以及火星氣候探測者號、基米利滑翔機、醫藥劑量等單位出錯的代價。附單位換算、字首尺度、量綱檢查等互動實驗。",
+      icon: "📏",
+      url: "topics/units-metric/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "SI 基本單位、常數與換算",
+          icon: "📋",
+          url: "topics/units-metric/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/units-metric/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜為什麼需要單位",
+          courses: [
+            { title: "古代怎麼量東西", url: "topics/units-metric/lesson-01.html" },
+            { title: "各國單位亂成一團", url: "topics/units-metric/lesson-02.html" },
+            { title: "法國大革命與公制的誕生", url: "topics/units-metric/lesson-03.html" },
+            { title: "一公尺怎麼定", url: "topics/units-metric/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜七個基本單位",
+          courses: [
+            { title: "國際單位制總覽", url: "topics/units-metric/lesson-05.html" },
+            { title: "公尺：從鉑銥棒到光速", url: "topics/units-metric/lesson-06.html" },
+            { title: "公斤：原器、漂移與退役", url: "topics/units-metric/lesson-07.html" },
+            { title: "秒：從地球自轉到原子鐘", url: "topics/units-metric/lesson-08.html" },
+            { title: "安培、克耳文、莫耳、燭光", url: "topics/units-metric/lesson-09.html" },
+            { title: "2019 年 SI 大改版", url: "topics/units-metric/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜衍生單位與換算",
+          courses: [
+            { title: "牛頓、焦耳、瓦特、帕斯卡", url: "topics/units-metric/lesson-11.html" },
+            { title: "字首：從奈米到兆", url: "topics/units-metric/lesson-12.html" },
+            { title: "量綱分析", url: "topics/units-metric/lesson-13.html" },
+          ],
+        },
+        {
+          title: "模組 D｜英制與台制",
+          courses: [
+            { title: "英制的由來", url: "topics/units-metric/lesson-14.html" },
+            { title: "為什麼美國還在用英制", url: "topics/units-metric/lesson-15.html" },
+            { title: "台斤、坪、甲", url: "topics/units-metric/lesson-16.html" },
+            { title: "溫度：攝氏、華氏、絕對溫度", url: "topics/units-metric/lesson-17.html" },
+          ],
+        },
+        {
+          title: "模組 E｜單位出錯的代價",
+          courses: [
+            { title: "火星氣候探測者號", url: "topics/units-metric/lesson-18.html" },
+            { title: "基米利滑翔機", url: "topics/units-metric/lesson-19.html" },
+            { title: "醫藥劑量的單位錯誤", url: "topics/units-metric/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 F｜總覽",
+          courses: [
+            { title: "日常估算練習", url: "topics/units-metric/lesson-21.html" },
+            { title: "總覽：度量衡的完整地圖", url: "topics/units-metric/lesson-22.html" },
+          ],
+        },
+      ],
     }
   ]
 };
