@@ -53229,6 +53229,78 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "sid-charts",
+      category: "tech",
+      title: "怎麼看飛機離場管制圖（SID）",
+      description:
+        "飛機起飛後怎麼知道往哪飛、爬多高？以虛構的示範機場一步步讀懂標準儀器離場程序（SID）：AIP 與 AIRAC 週期、CEDAR 1A 這類名字怎麼讀、轉換與雷達引導；VOR、DME、NDB 與 RNAV 航點，FMS 與航向／航跡的差別；圖面版面、高度限制記號、速度限制與初始爬升、爬升梯度換算；PANS-OPS 保護區、單發失效、減噪離場與失去通訊，以及許可複誦與常見錯誤。附示範離場圖、爬升梯度、高度限制剖面與側風飛行互動實驗。僅供教學，不可用於實際飛航。",
+      icon: "🛫",
+      url: "topics/sid-charts/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "SID 名詞、記號與數字",
+          icon: "📋",
+          url: "topics/sid-charts/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/sid-charts/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜SID 是什麼",
+          courses: [
+            { title: "為什麼需要離場程序", url: "topics/sid-charts/lesson-01.html" },
+            { title: "圖從哪裡來", url: "topics/sid-charts/lesson-02.html" },
+            { title: "程序的名字怎麼讀", url: "topics/sid-charts/lesson-03.html" },
+            { title: "SID 的種類", url: "topics/sid-charts/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜導航設施與航點",
+          courses: [
+            { title: "VOR：特高頻全向信標", url: "topics/sid-charts/lesson-05.html" },
+            { title: "DME 與 NDB", url: "topics/sid-charts/lesson-06.html" },
+            { title: "RNAV 航點", url: "topics/sid-charts/lesson-07.html" },
+            { title: "FMS：飛管電腦", url: "topics/sid-charts/lesson-08.html" },
+            { title: "航向與航跡", url: "topics/sid-charts/lesson-09.html" },
+          ],
+        },
+        {
+          title: "模組 C｜讀懂圖面",
+          courses: [
+            { title: "一張圖的版面", url: "topics/sid-charts/lesson-10.html" },
+            { title: "高度限制記號", url: "topics/sid-charts/lesson-11.html" },
+            { title: "速度限制與初始爬升", url: "topics/sid-charts/lesson-12.html" },
+            { title: "爬升梯度", url: "topics/sid-charts/lesson-13.html" },
+            { title: "逐段讀一遍", url: "topics/sid-charts/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 D｜安全餘裕",
+          courses: [
+            { title: "保護區與越障", url: "topics/sid-charts/lesson-15.html" },
+            { title: "發動機失效怎麼辦", url: "topics/sid-charts/lesson-16.html" },
+            { title: "減噪離場", url: "topics/sid-charts/lesson-17.html" },
+            { title: "失去無線電通訊", url: "topics/sid-charts/lesson-18.html" },
+          ],
+        },
+        {
+          title: "模組 E｜實戰與總覽",
+          courses: [
+            { title: "許可與複誦", url: "topics/sid-charts/lesson-19.html" },
+            { title: "從 SID 到航路", url: "topics/sid-charts/lesson-20.html" },
+            { title: "常見的錯誤", url: "topics/sid-charts/lesson-21.html" },
+            { title: "總覽與時間線", url: "topics/sid-charts/lesson-22.html" },
+          ],
+        },
+      ],
     }
   ]
 };
