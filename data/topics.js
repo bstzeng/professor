@@ -52789,6 +52789,518 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "units-metric",
+      category: "science",
+      title: "公制與單位的故事：從腳長到自然常數",
+      description:
+        "一公尺、一公斤、一秒是怎麼定出來的？從古代用腳長和穀粒量東西、各國單位同名不同值，到法國大革命以地球子午線定義公尺；七個 SI 基本單位、公斤原器的漂移與 2019 年全部改用自然常數定義；牛頓焦耳瓦特、字首與 KB／KiB、量綱分析；英制、台斤與坪、三種溫標；以及火星氣候探測者號、基米利滑翔機、醫藥劑量等單位出錯的代價。附單位換算、字首尺度、量綱檢查等互動實驗。",
+      icon: "📏",
+      url: "topics/units-metric/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "SI 基本單位、常數與換算",
+          icon: "📋",
+          url: "topics/units-metric/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/units-metric/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜為什麼需要單位",
+          courses: [
+            { title: "古代怎麼量東西", url: "topics/units-metric/lesson-01.html" },
+            { title: "各國單位亂成一團", url: "topics/units-metric/lesson-02.html" },
+            { title: "法國大革命與公制的誕生", url: "topics/units-metric/lesson-03.html" },
+            { title: "一公尺怎麼定", url: "topics/units-metric/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜七個基本單位",
+          courses: [
+            { title: "國際單位制總覽", url: "topics/units-metric/lesson-05.html" },
+            { title: "公尺：從鉑銥棒到光速", url: "topics/units-metric/lesson-06.html" },
+            { title: "公斤：原器、漂移與退役", url: "topics/units-metric/lesson-07.html" },
+            { title: "秒：從地球自轉到原子鐘", url: "topics/units-metric/lesson-08.html" },
+            { title: "安培、克耳文、莫耳、燭光", url: "topics/units-metric/lesson-09.html" },
+            { title: "2019 年 SI 大改版", url: "topics/units-metric/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜衍生單位與換算",
+          courses: [
+            { title: "牛頓、焦耳、瓦特、帕斯卡", url: "topics/units-metric/lesson-11.html" },
+            { title: "字首：從奈米到兆", url: "topics/units-metric/lesson-12.html" },
+            { title: "量綱分析", url: "topics/units-metric/lesson-13.html" },
+          ],
+        },
+        {
+          title: "模組 D｜英制與台制",
+          courses: [
+            { title: "英制的由來", url: "topics/units-metric/lesson-14.html" },
+            { title: "為什麼美國還在用英制", url: "topics/units-metric/lesson-15.html" },
+            { title: "台斤、坪、甲", url: "topics/units-metric/lesson-16.html" },
+            { title: "溫度：攝氏、華氏、絕對溫度", url: "topics/units-metric/lesson-17.html" },
+          ],
+        },
+        {
+          title: "模組 E｜單位出錯的代價",
+          courses: [
+            { title: "火星氣候探測者號", url: "topics/units-metric/lesson-18.html" },
+            { title: "基米利滑翔機", url: "topics/units-metric/lesson-19.html" },
+            { title: "醫藥劑量的單位錯誤", url: "topics/units-metric/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 F｜總覽",
+          courses: [
+            { title: "日常估算練習", url: "topics/units-metric/lesson-21.html" },
+            { title: "總覽：度量衡的完整地圖", url: "topics/units-metric/lesson-22.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "elevators",
+      category: "tech",
+      title: "電梯與手扶梯：會動的建築",
+      description:
+        "電梯為什麼不會掉下去？從阿基米德與羅馬競技場的升降機、Otis 1854 年砍斷吊索的示範，到電梯讓摩天大樓成為可能；曳引機、配重、液壓與無機房電梯、門與光幕；限速器、安全鉗、緩衝器與多條鋼索的多層防護，以及受困時該怎麼做；順向掃描、群控與目的樓層預約的派梯演算法、空中大廳與雙層車廂；手扶梯的構造、安全、站右走左的爭議與循環電梯。附配重、派梯、限速器與手扶梯運量互動實驗。",
+      icon: "🛗",
+      url: "topics/elevators/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "構造、安全裝置與數字",
+          icon: "📋",
+          url: "topics/elevators/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/elevators/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜歷史",
+          courses: [
+            { title: "從人力吊籠開始", url: "topics/elevators/lesson-01.html" },
+            { title: "Otis 的安全煞車", url: "topics/elevators/lesson-02.html" },
+            { title: "電梯讓摩天大樓成為可能", url: "topics/elevators/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜電梯的構造",
+          courses: [
+            { title: "曳引式電梯", url: "topics/elevators/lesson-04.html" },
+            { title: "液壓電梯", url: "topics/elevators/lesson-05.html" },
+            { title: "無機房電梯", url: "topics/elevators/lesson-06.html" },
+            { title: "門與光幕", url: "topics/elevators/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜安全",
+          courses: [
+            { title: "限速器與安全鉗", url: "topics/elevators/lesson-08.html" },
+            { title: "緩衝器與底坑", url: "topics/elevators/lesson-09.html" },
+            { title: "鋼索為什麼幾乎不會全斷", url: "topics/elevators/lesson-10.html" },
+            { title: "受困時怎麼辦", url: "topics/elevators/lesson-11.html" },
+          ],
+        },
+        {
+          title: "模組 D｜控制與演算法",
+          courses: [
+            { title: "集選控制", url: "topics/elevators/lesson-12.html" },
+            { title: "群控派梯", url: "topics/elevators/lesson-13.html" },
+            { title: "目的樓層預約", url: "topics/elevators/lesson-14.html" },
+            { title: "超高層大樓的電梯", url: "topics/elevators/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 E｜手扶梯與其他",
+          courses: [
+            { title: "手扶梯的構造與歷史", url: "topics/elevators/lesson-16.html" },
+            { title: "手扶梯的安全", url: "topics/elevators/lesson-17.html" },
+            { title: "站右走左的爭議", url: "topics/elevators/lesson-18.html" },
+            { title: "自動步道、斜行電梯與循環電梯", url: "topics/elevators/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 F｜總覽",
+          courses: [
+            { title: "總覽：會動的建築", url: "topics/elevators/lesson-20.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "touch-biometrics",
+      category: "tech",
+      title: "觸控螢幕、指紋與臉部辨識",
+      description:
+        "手機怎麼知道你碰了哪裡、又怎麼確定你就是你？從 1965 年第一個電容觸控螢幕與電阻式觸控出發，看手指怎麼改變電場、互電容為什麼能多點觸控、手套與水滴為什麼讓螢幕失靈；指紋為什麼每個人都不同、光學電容超音波三種感測器與特徵點比對；2D 臉部辨識為什麼容易被騙、Face ID 的 30,000 個紅外線點；誤識率與拒識率的取捨、生物特徵存在哪裡、外洩了能不能換，以及虹膜與靜脈辨識。附觸控格點、鬼點、指紋比對、FAR/FRR 互動實驗。",
+      icon: "👆",
+      url: "topics/touch-biometrics/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "技術、指標與年份",
+          icon: "📋",
+          url: "topics/touch-biometrics/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/touch-biometrics/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜觸控螢幕",
+          courses: [
+            { title: "電阻式觸控", url: "topics/touch-biometrics/lesson-01.html" },
+            { title: "電容式觸控", url: "topics/touch-biometrics/lesson-02.html" },
+            { title: "多點觸控", url: "topics/touch-biometrics/lesson-03.html" },
+            { title: "手套、水滴與觸控的難題", url: "topics/touch-biometrics/lesson-04.html" },
+            { title: "觸控筆", url: "topics/touch-biometrics/lesson-05.html" },
+            { title: "觸控的速度", url: "topics/touch-biometrics/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 B｜指紋",
+          courses: [
+            { title: "指紋為什麼每個人都不同", url: "topics/touch-biometrics/lesson-07.html" },
+            { title: "光學指紋辨識", url: "topics/touch-biometrics/lesson-08.html" },
+            { title: "電容式指紋辨識", url: "topics/touch-biometrics/lesson-09.html" },
+            { title: "超音波與熱感應指紋", url: "topics/touch-biometrics/lesson-10.html" },
+            { title: "特徵點比對", url: "topics/touch-biometrics/lesson-11.html" },
+          ],
+        },
+        {
+          title: "模組 C｜臉部辨識",
+          courses: [
+            { title: "2D 臉部辨識為什麼容易被騙", url: "topics/touch-biometrics/lesson-12.html" },
+            { title: "3D 結構光", url: "topics/touch-biometrics/lesson-13.html" },
+            { title: "飛時測距與紅外線", url: "topics/touch-biometrics/lesson-14.html" },
+            { title: "活體偵測與特殊情況", url: "topics/touch-biometrics/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 D｜安全與隱私",
+          courses: [
+            { title: "誤識率與拒識率", url: "topics/touch-biometrics/lesson-16.html" },
+            { title: "生物特徵存在哪裡", url: "topics/touch-biometrics/lesson-17.html" },
+            { title: "生物特徵外洩了能換嗎", url: "topics/touch-biometrics/lesson-18.html" },
+            { title: "執法與強制解鎖", url: "topics/touch-biometrics/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 E｜其他生物辨識與總覽",
+          courses: [
+            { title: "虹膜、靜脈與聲紋", url: "topics/touch-biometrics/lesson-20.html" },
+            { title: "年表與比較", url: "topics/touch-biometrics/lesson-21.html" },
+            { title: "總覽：手指與臉的科技", url: "topics/touch-biometrics/lesson-22.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "barcodes-rfid",
+      category: "tech",
+      title: "條碼、QR Code 與 RFID：讓物品會說話",
+      description:
+        "結帳時「嗶」一聲，背後發生了什麼？從 Woodland 在沙灘上拉長摩斯電碼、1974 年第一次掃描一包口香糖，到 EAN-13 的 95 個單位、L/G/R 編碼與檢查碼；QR Code 為什麼三個角落有大方塊、髒了一塊為什麼還能讀（Reed–Solomon 糾錯）、遮罩與版本容量；沒有電池的 RFID 標籤怎麼回應、各頻段的距離與用途、NFC 為什麼故意只有幾公分、商店防盜門的原理；以及惡意 QR Code、行動支付與物流追蹤。附條碼產生器、QR 結構、糾錯與 RFID 距離互動實驗。",
+      icon: "🔲",
+      url: "topics/barcodes-rfid/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "編碼、容量與頻段",
+          icon: "📋",
+          url: "topics/barcodes-rfid/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/barcodes-rfid/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜一維條碼",
+          courses: [
+            { title: "條碼的發明", url: "topics/barcodes-rfid/lesson-01.html" },
+            { title: "第一次掃描", url: "topics/barcodes-rfid/lesson-02.html" },
+            { title: "UPC 與 EAN", url: "topics/barcodes-rfid/lesson-03.html" },
+            { title: "檢查碼", url: "topics/barcodes-rfid/lesson-04.html" },
+            { title: "條碼掃描器", url: "topics/barcodes-rfid/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜二維碼",
+          courses: [
+            { title: "QR Code 的誕生", url: "topics/barcodes-rfid/lesson-06.html" },
+            { title: "定位圖案", url: "topics/barcodes-rfid/lesson-07.html" },
+            { title: "版本與容量", url: "topics/barcodes-rfid/lesson-08.html" },
+            { title: "糾錯：Reed–Solomon", url: "topics/barcodes-rfid/lesson-09.html" },
+            { title: "遮罩", url: "topics/barcodes-rfid/lesson-10.html" },
+            { title: "其他二維碼", url: "topics/barcodes-rfid/lesson-11.html" },
+          ],
+        },
+        {
+          title: "模組 C｜RFID 與 NFC",
+          courses: [
+            { title: "RFID 原理", url: "topics/barcodes-rfid/lesson-12.html" },
+            { title: "頻段", url: "topics/barcodes-rfid/lesson-13.html" },
+            { title: "RFID 的應用", url: "topics/barcodes-rfid/lesson-14.html" },
+            { title: "NFC", url: "topics/barcodes-rfid/lesson-15.html" },
+            { title: "商店防盜門", url: "topics/barcodes-rfid/lesson-16.html" },
+          ],
+        },
+        {
+          title: "模組 D｜安全與應用",
+          courses: [
+            { title: "惡意 QR Code", url: "topics/barcodes-rfid/lesson-17.html" },
+            { title: "行動支付與載具", url: "topics/barcodes-rfid/lesson-18.html" },
+            { title: "從工廠到你家", url: "topics/barcodes-rfid/lesson-19.html" },
+          ],
+        },
+        {
+          title: "模組 E｜總覽",
+          courses: [
+            { title: "年表與比較", url: "topics/barcodes-rfid/lesson-20.html" },
+            { title: "總覽：讓物品會說話", url: "topics/barcodes-rfid/lesson-21.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "clouds",
+      category: "science",
+      title: "雲的種類與形成：讀懂天空",
+      description:
+        "雲是什麼做的？為什麼會飄在天上、為什麼有時一片有時一團？從雲滴、凝結核、露點與讓空氣上升的三種方式出發；Luke Howard 1802 年的拉丁命名、國際雲圖的十種雲屬與 2017 年新增的糙面雲；乾濕絕熱遞減率、用氣溫與露點估算雲底、大氣穩定度、積雨雲的一生、焚風與霧；看雲識天氣、雲怎麼下雨、冰雹與雷電，以及夜光雲與凝結尾。附雲屬高度圖、氣塊上升模擬、雲滴大小與暖鋒雲序互動實驗。",
+      icon: "☁️",
+      url: "topics/clouds/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "雲屬、高度與數字",
+          icon: "📋",
+          url: "topics/clouds/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/clouds/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜雲是什麼",
+          courses: [
+            { title: "雲不是水蒸氣", url: "topics/clouds/lesson-01.html" },
+            { title: "凝結核", url: "topics/clouds/lesson-02.html" },
+            { title: "露點與相對溼度", url: "topics/clouds/lesson-03.html" },
+            { title: "讓空氣上升的方式", url: "topics/clouds/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜雲的分類",
+          courses: [
+            { title: "Luke Howard 的分類法", url: "topics/clouds/lesson-05.html" },
+            { title: "十種基本雲屬", url: "topics/clouds/lesson-06.html" },
+            { title: "高雲", url: "topics/clouds/lesson-07.html" },
+            { title: "中雲", url: "topics/clouds/lesson-08.html" },
+            { title: "低雲", url: "topics/clouds/lesson-09.html" },
+            { title: "直展雲", url: "topics/clouds/lesson-10.html" },
+            { title: "雲種與特殊形態", url: "topics/clouds/lesson-11.html" },
+          ],
+        },
+        {
+          title: "模組 C｜形成機制",
+          courses: [
+            { title: "絕熱冷卻與遞減率", url: "topics/clouds/lesson-12.html" },
+            { title: "大氣穩定度", url: "topics/clouds/lesson-13.html" },
+            { title: "積雨雲的一生", url: "topics/clouds/lesson-14.html" },
+            { title: "地形雲與焚風", url: "topics/clouds/lesson-15.html" },
+            { title: "霧", url: "topics/clouds/lesson-16.html" },
+          ],
+        },
+        {
+          title: "模組 D｜雲與天氣",
+          courses: [
+            { title: "看雲識天氣", url: "topics/clouds/lesson-17.html" },
+            { title: "雲怎麼下雨", url: "topics/clouds/lesson-18.html" },
+            { title: "冰雹、雷電與龍捲風", url: "topics/clouds/lesson-19.html" },
+            { title: "特殊的雲", url: "topics/clouds/lesson-20.html" },
+          ],
+        },
+        {
+          title: "模組 E｜總覽",
+          courses: [
+            { title: "雲的觀測與分類練習", url: "topics/clouds/lesson-21.html" },
+            { title: "總覽：天空的地圖", url: "topics/clouds/lesson-22.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "weather-satellite",
+      category: "science",
+      title: "怎麼看天氣雲圖：衛星、雷達與天氣圖",
+      description:
+        "打開氣象 App 的衛星雲圖，白色、灰色、彩色各代表什麼？從 1960 年的 TIROS-1 到每 10 分鐘一張的向日葵 8／9 號，認識同步與極軌兩種軌道；可見光看厚薄、紅外線看高低、色調強化找強對流、水氣圖看高空乾溼，以及三張圖的交叉判讀；颱風的眼與螺旋雲帶、Dvorak 強度估計、鋒面雲帶、午後雷陣雨、霧與東北季風；搭配地面天氣圖、鋒面符號與雷達回波圖，最後是常見誤讀與自己看雲圖的檢查清單。附四種雲圖切換、紅外線雲頂高度、颱風結構與天氣圖鋒面互動實驗。",
+      icon: "🛰️",
+      url: "topics/weather-satellite/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "雲圖種類、判讀與數字",
+          icon: "📋",
+          url: "topics/weather-satellite/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/weather-satellite/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜氣象衛星是什麼",
+          courses: [
+            { title: "第一張從太空看的雲", url: "topics/weather-satellite/lesson-01.html" },
+            { title: "兩種軌道", url: "topics/weather-satellite/lesson-02.html" },
+            { title: "向日葵 8 號與 9 號", url: "topics/weather-satellite/lesson-03.html" },
+            { title: "衛星怎麼「拍」雲", url: "topics/weather-satellite/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜三種基本雲圖",
+          courses: [
+            { title: "可見光雲圖", url: "topics/weather-satellite/lesson-05.html" },
+            { title: "紅外線雲圖", url: "topics/weather-satellite/lesson-06.html" },
+            { title: "色調強化雲圖", url: "topics/weather-satellite/lesson-07.html" },
+            { title: "水氣雲圖", url: "topics/weather-satellite/lesson-08.html" },
+            { title: "三張圖一起看", url: "topics/weather-satellite/lesson-09.html" },
+          ],
+        },
+        {
+          title: "模組 C｜看懂雲系",
+          courses: [
+            { title: "颱風在雲圖上的樣子", url: "topics/weather-satellite/lesson-10.html" },
+            { title: "Dvorak 技術", url: "topics/weather-satellite/lesson-11.html" },
+            { title: "鋒面雲帶", url: "topics/weather-satellite/lesson-12.html" },
+            { title: "午後雷陣雨與颮線", url: "topics/weather-satellite/lesson-13.html" },
+            { title: "低雲、霧與東北季風", url: "topics/weather-satellite/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 D｜搭配其他天氣圖",
+          courses: [
+            { title: "地面天氣圖", url: "topics/weather-satellite/lesson-15.html" },
+            { title: "鋒面符號", url: "topics/weather-satellite/lesson-16.html" },
+            { title: "雷達回波圖", url: "topics/weather-satellite/lesson-17.html" },
+            { title: "綜合判讀", url: "topics/weather-satellite/lesson-18.html" },
+          ],
+        },
+        {
+          title: "模組 E｜實戰與總覽",
+          courses: [
+            { title: "看動畫，不要只看一張", url: "topics/weather-satellite/lesson-19.html" },
+            { title: "常見的誤讀", url: "topics/weather-satellite/lesson-20.html" },
+            { title: "從雲圖到預報", url: "topics/weather-satellite/lesson-21.html" },
+            { title: "自己看雲圖的步驟", url: "topics/weather-satellite/lesson-22.html" },
+            { title: "總覽與時間線", url: "topics/weather-satellite/lesson-23.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "sid-charts",
+      category: "tech",
+      title: "怎麼看飛機離場管制圖（SID）",
+      description:
+        "飛機起飛後怎麼知道往哪飛、爬多高？以虛構的示範機場一步步讀懂標準儀器離場程序（SID）：AIP 與 AIRAC 週期、CEDAR 1A 這類名字怎麼讀、轉換與雷達引導；VOR、DME、NDB 與 RNAV 航點，FMS 與航向／航跡的差別；圖面版面、高度限制記號、速度限制與初始爬升、爬升梯度換算；PANS-OPS 保護區、單發失效、減噪離場與失去通訊，以及許可複誦與常見錯誤。附示範離場圖、爬升梯度、高度限制剖面與側風飛行互動實驗。僅供教學，不可用於實際飛航。",
+      icon: "🛫",
+      url: "topics/sid-charts/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "SID 名詞、記號與數字",
+          icon: "📋",
+          url: "topics/sid-charts/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/sid-charts/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜SID 是什麼",
+          courses: [
+            { title: "為什麼需要離場程序", url: "topics/sid-charts/lesson-01.html" },
+            { title: "圖從哪裡來", url: "topics/sid-charts/lesson-02.html" },
+            { title: "程序的名字怎麼讀", url: "topics/sid-charts/lesson-03.html" },
+            { title: "SID 的種類", url: "topics/sid-charts/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜導航設施與航點",
+          courses: [
+            { title: "VOR：特高頻全向信標", url: "topics/sid-charts/lesson-05.html" },
+            { title: "DME 與 NDB", url: "topics/sid-charts/lesson-06.html" },
+            { title: "RNAV 航點", url: "topics/sid-charts/lesson-07.html" },
+            { title: "FMS：飛管電腦", url: "topics/sid-charts/lesson-08.html" },
+            { title: "航向與航跡", url: "topics/sid-charts/lesson-09.html" },
+          ],
+        },
+        {
+          title: "模組 C｜讀懂圖面",
+          courses: [
+            { title: "一張圖的版面", url: "topics/sid-charts/lesson-10.html" },
+            { title: "高度限制記號", url: "topics/sid-charts/lesson-11.html" },
+            { title: "速度限制與初始爬升", url: "topics/sid-charts/lesson-12.html" },
+            { title: "爬升梯度", url: "topics/sid-charts/lesson-13.html" },
+            { title: "逐段讀一遍", url: "topics/sid-charts/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 D｜安全餘裕",
+          courses: [
+            { title: "保護區與越障", url: "topics/sid-charts/lesson-15.html" },
+            { title: "發動機失效怎麼辦", url: "topics/sid-charts/lesson-16.html" },
+            { title: "減噪離場", url: "topics/sid-charts/lesson-17.html" },
+            { title: "失去無線電通訊", url: "topics/sid-charts/lesson-18.html" },
+          ],
+        },
+        {
+          title: "模組 E｜實戰與總覽",
+          courses: [
+            { title: "許可與複誦", url: "topics/sid-charts/lesson-19.html" },
+            { title: "從 SID 到航路", url: "topics/sid-charts/lesson-20.html" },
+            { title: "常見的錯誤", url: "topics/sid-charts/lesson-21.html" },
+            { title: "總覽與時間線", url: "topics/sid-charts/lesson-22.html" },
+          ],
+        },
+      ],
     }
   ]
 };
