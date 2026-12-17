@@ -53826,6 +53826,57 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "utility-poles",
+      category: "tech",
+      title: "電線桿上有什麼",
+      description:
+        "抬頭看看街上的電線桿：最上面的裸線有幾千伏？那個灰色桶子怎麼把高壓變成 110／220 伏？為什麼燈會熄一下又自己亮？從 1843 年第一批電報桿談起，認識礙子、桿上變壓器、熔絲鏈開關、避雷器、接地線、自動重合器與共桿的通訊線，以及地下化的綠色箱子與電線桿安全。附電線桿構造圖、變壓器匝數比與重合器互動實驗。",
+      icon: "🔌",
+      url: "topics/utility-poles/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "零件、數據與年表",
+          icon: "📋",
+          url: "topics/utility-poles/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/utility-poles/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜抬頭看電線桿",
+          courses: [
+            { title: "從發電廠到你家", url: "topics/utility-poles/lesson-01.html" },
+            { title: "電桿本身", url: "topics/utility-poles/lesson-02.html" },
+            { title: "礙子與橫擔", url: "topics/utility-poles/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜變壓器與保護",
+          courses: [
+            { title: "桿上變壓器", url: "topics/utility-poles/lesson-04.html" },
+            { title: "為什麼要用高壓送電", url: "topics/utility-poles/lesson-05.html" },
+            { title: "熔絲鏈開關與避雷器", url: "topics/utility-poles/lesson-06.html" },
+            { title: "自動重合器", url: "topics/utility-poles/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜地下化與安全",
+          courses: [
+            { title: "電信線與共桿", url: "topics/utility-poles/lesson-08.html" },
+            { title: "地下化與綠色箱子", url: "topics/utility-poles/lesson-09.html" },
+            { title: "電線桿的安全", url: "topics/utility-poles/lesson-10.html" },
+            { title: "總覽", url: "topics/utility-poles/lesson-11.html" },
+          ],
+        },
+      ],
     }
   ]
 };
