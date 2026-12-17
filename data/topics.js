@@ -53877,6 +53877,58 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "underground-utilities",
+      category: "tech",
+      title: "人孔蓋下面有什麼",
+      description:
+        "你腳下的馬路其實是好幾條管線的屋頂。自來水、污水、雨水、瓦斯、電力、電信各埋在哪裡？為什麼下水道要一路下坡、通常埋得最深？人孔蓋為什麼是圓的，勒洛三角形又為什麼也行？下大雨時合流式下水道為什麼會把污水排進河裡、倫敦怎麼用超級隧道解決？再談共同管道、挖之前先查圖資，以及人孔裡看不見的致命危險。附道路橫斷面、人孔蓋形狀與下水道溢流互動實驗。",
+      icon: "🕳️",
+      url: "topics/underground-utilities/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "管線、數據與安全",
+          icon: "📋",
+          url: "topics/underground-utilities/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/underground-utilities/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜路面與人孔蓋",
+          courses: [
+            { title: "馬路底下有幾層", url: "topics/underground-utilities/lesson-01.html" },
+            { title: "人孔蓋為什麼是圓的", url: "topics/underground-utilities/lesson-02.html" },
+            { title: "人孔蓋上的字", url: "topics/underground-utilities/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜水、污水與瓦斯",
+          courses: [
+            { title: "自來水管", url: "topics/underground-utilities/lesson-04.html" },
+            { title: "污水與雨水：合流還是分流", url: "topics/underground-utilities/lesson-05.html" },
+            { title: "倫敦的超級下水道", url: "topics/underground-utilities/lesson-06.html" },
+            { title: "瓦斯管線", url: "topics/underground-utilities/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜共同管道與安全",
+          courses: [
+            { title: "電力與電信管道", url: "topics/underground-utilities/lesson-08.html" },
+            { title: "共同管道", url: "topics/underground-utilities/lesson-09.html" },
+            { title: "挖之前先查", url: "topics/underground-utilities/lesson-10.html" },
+            { title: "人孔裡的危險", url: "topics/underground-utilities/lesson-11.html" },
+            { title: "總覽", url: "topics/underground-utilities/lesson-12.html" },
+          ],
+        },
+      ],
     }
   ]
 };
