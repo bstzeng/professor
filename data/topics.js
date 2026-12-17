@@ -54219,6 +54219,513 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "sewage-treatment",
+      category: "tech",
+      title: "污水處理廠",
+      description:
+        "沖下馬桶的水去了哪裡？從 1908 年英國選定的 5 天 BOD 試驗學會怎麼量水有多髒，走過攔污柵、沉砂池、初沉池，看 1913 年曼徹斯特發明的活性污泥怎麼靠一池細菌把有機物吃掉；再談氮磷與優養化、污泥厭氧消化產生沼氣、再生水，以及化糞池、接管與你能做的事。附處理流程、活性污泥曝氣與 BOD 瓶子試驗互動實驗。",
+      icon: "🦠",
+      url: "topics/sewage-treatment/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "流程、數據與年表",
+          icon: "📋",
+          url: "topics/sewage-treatment/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/sewage-treatment/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜污水從哪裡來",
+          courses: [
+            { title: "沖下馬桶之後", url: "topics/sewage-treatment/lesson-01.html" },
+            { title: "污水裡有什麼", url: "topics/sewage-treatment/lesson-02.html" },
+            { title: "BOD：水有多髒怎麼量", url: "topics/sewage-treatment/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜處理廠裡的每一站",
+          courses: [
+            { title: "攔污柵、沉砂池與初沉池", url: "topics/sewage-treatment/lesson-04.html" },
+            { title: "活性污泥：養一池細菌", url: "topics/sewage-treatment/lesson-05.html" },
+            { title: "二級沉澱池與迴流污泥", url: "topics/sewage-treatment/lesson-06.html" },
+            { title: "消毒與放流", url: "topics/sewage-treatment/lesson-07.html" },
+            { title: "氮、磷與優養化", url: "topics/sewage-treatment/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜污泥、再生水與我們的責任",
+          courses: [
+            { title: "污泥怎麼辦", url: "topics/sewage-treatment/lesson-09.html" },
+            { title: "厭氧消化與沼氣", url: "topics/sewage-treatment/lesson-10.html" },
+            { title: "再生水", url: "topics/sewage-treatment/lesson-11.html" },
+            { title: "接管率、化糞池與你", url: "topics/sewage-treatment/lesson-12.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "roads-pavement",
+      category: "tech",
+      title: "道路是怎麼鋪的",
+      description:
+        "每天走的路，下面其實有面層、基層、底層和路基好幾層。從瀝青與混凝土的差別、路拱與排水，看坑洞為什麼需要「水＋車」，以及 1950 年代 AASHO 道路試驗得出的四次方定律：軸重加倍、損傷 16 倍；再談補坑與刨鋪、標線裡的玻璃珠為什麼晚上會亮、雨夜為什麼標線會消失、透水鋪面、減速丘與人孔蓋。附路面分層、軸重損傷與玻璃珠反光互動實驗。",
+      icon: "🛣️",
+      url: "topics/roads-pavement/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "分層、損壞、標線與年表",
+          icon: "📋",
+          url: "topics/roads-pavement/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/roads-pavement/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜一條路的剖面",
+          courses: [
+            { title: "切開一條路", url: "topics/roads-pavement/lesson-01.html" },
+            { title: "瀝青還是混凝土", url: "topics/roads-pavement/lesson-02.html" },
+            { title: "路拱與排水", url: "topics/roads-pavement/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜路為什麼會壞",
+          courses: [
+            { title: "坑洞是怎麼來的", url: "topics/roads-pavement/lesson-04.html" },
+            { title: "四次方定律", url: "topics/roads-pavement/lesson-05.html" },
+            { title: "車轍、龜裂與老化", url: "topics/roads-pavement/lesson-06.html" },
+            { title: "補坑、刨鋪與重建", url: "topics/roads-pavement/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜路面上的小設計",
+          courses: [
+            { title: "會發光的標線", url: "topics/roads-pavement/lesson-08.html" },
+            { title: "雨夜與反光道釘", url: "topics/roads-pavement/lesson-09.html" },
+            { title: "透水鋪面", url: "topics/roads-pavement/lesson-10.html" },
+            { title: "減速丘與人孔蓋", url: "topics/roads-pavement/lesson-11.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "high-speed-rail",
+      category: "tech",
+      title: "高鐵是怎麼跑的",
+      description:
+        "從 1964 年東海道新幹線到 2007 年台灣高鐵，時速 300 公里的列車怎麼不掉下軌道？看錐形車輪怎麼自動置中、蛇行為什麼有臨界速度、彎道為什麼要超高與大半徑；再談動力分散、集電弓與接觸線張力、再生煞車與好幾公里的煞車距離，以及車上號誌、地震偵測、隧道音爆與長鼻子、板式軌道與深夜維修。附錐形車輪、彎道超高與煞車距離互動實驗。",
+      icon: "🚄",
+      url: "topics/high-speed-rail/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/high-speed-rail/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/high-speed-rail/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜車輪與軌道",
+          courses: [
+            { title: "1964 年，子彈列車出發", url: "topics/high-speed-rail/lesson-01.html" },
+            { title: "錐形車輪", url: "topics/high-speed-rail/lesson-02.html" },
+            { title: "蛇行與臨界速度", url: "topics/high-speed-rail/lesson-03.html" },
+            { title: "彎道、超高與線形", url: "topics/high-speed-rail/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜電從哪裡來、怎麼停下來",
+          courses: [
+            { title: "動力分散", url: "topics/high-speed-rail/lesson-05.html" },
+            { title: "集電弓與接觸線", url: "topics/high-speed-rail/lesson-06.html" },
+            { title: "煞車：把動能變回電", url: "topics/high-speed-rail/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜安全與舒適",
+          courses: [
+            { title: "駕駛室號誌", url: "topics/high-speed-rail/lesson-08.html" },
+            { title: "地震來了怎麼辦", url: "topics/high-speed-rail/lesson-09.html" },
+            { title: "隧道音爆與長鼻子", url: "topics/high-speed-rail/lesson-10.html" },
+            { title: "板式軌道與維修", url: "topics/high-speed-rail/lesson-11.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "speakers-headphones",
+      category: "tech",
+      title: "耳機、喇叭與降噪",
+      description:
+        "喇叭裡的音圈怎麼把電流變成空氣的疏密波？從 1925 年的動圈喇叭專利談起，看低音為什麼需要大單體、分音器與箱體在做什麼、頻率響應怎麼決定耳機的「個性」；再認識動圈、電容與駐極體麥克風、各種耳機戴法、藍牙的壓縮與延遲，最後學主動降噪怎麼用反相聲波抵消低頻噪音、通透模式，以及 85 分貝與 3 dB 交換率的聽力保護。附動圈單體、頻率響應與反相降噪互動實驗。",
+      icon: "🎧",
+      url: "topics/speakers-headphones/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "原理、數據與年表",
+          icon: "📋",
+          url: "topics/speakers-headphones/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/speakers-headphones/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜喇叭怎麼發出聲音",
+          courses: [
+            { title: "動圈單體", url: "topics/speakers-headphones/lesson-01.html" },
+            { title: "大單體、小單體與分音器", url: "topics/speakers-headphones/lesson-02.html" },
+            { title: "箱體與頻率響應", url: "topics/speakers-headphones/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜麥克風、耳機與藍牙",
+          courses: [
+            { title: "麥克風：反過來的喇叭", url: "topics/speakers-headphones/lesson-04.html" },
+            { title: "入耳、耳罩、開放式與骨傳導", url: "topics/speakers-headphones/lesson-05.html" },
+            { title: "藍牙耳機：壓縮與延遲", url: "topics/speakers-headphones/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 C｜降噪與保護聽力",
+          courses: [
+            { title: "被動隔音", url: "topics/speakers-headphones/lesson-07.html" },
+            { title: "主動降噪：反相抵消", url: "topics/speakers-headphones/lesson-08.html" },
+            { title: "通透模式", url: "topics/speakers-headphones/lesson-09.html" },
+            { title: "保護你的耳朵", url: "topics/speakers-headphones/lesson-10.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "fireworks",
+      category: "tech",
+      title: "煙火為什麼有顏色",
+      description:
+        "從宋朝的爆竹到今天的煙火秀：黑火藥的硝石、木炭與硫各扮演什麼角色，為什麼封起來才會響；鍶紅、鋇綠、鈉黃、銅藍——電子在能階之間跳動，讓每種元素有自己的光譜指紋，而藍色為什麼最難做；再拆開一顆煙火彈，看發射藥、延時導火線、星與開花藥怎麼在最高點開出牡丹、柳與環，以及鹽水蜂炮與煙火的空氣代價。附元素光譜、煙火彈設計與升空延時互動實驗。",
+      icon: "🎆",
+      url: "topics/fireworks/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "火藥、顏色與年表",
+          icon: "📋",
+          url: "topics/fireworks/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/fireworks/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜火藥",
+          courses: [
+            { title: "從爆竹到煙火", url: "topics/fireworks/lesson-01.html" },
+            { title: "黑火藥：自帶氧氣的燃料", url: "topics/fireworks/lesson-02.html" },
+            { title: "爆燃與爆轟", url: "topics/fireworks/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜顏色從哪裡來",
+          courses: [
+            { title: "焰色：元素的指紋", url: "topics/fireworks/lesson-04.html" },
+            { title: "為什麼是這些顏色", url: "topics/fireworks/lesson-05.html" },
+            { title: "藍色為什麼最難", url: "topics/fireworks/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 C｜一顆煙火彈的旅程",
+          courses: [
+            { title: "煙火彈的構造", url: "topics/fireworks/lesson-07.html" },
+            { title: "升空與開花", url: "topics/fireworks/lesson-08.html" },
+            { title: "鹽水蜂炮", url: "topics/fireworks/lesson-09.html" },
+            { title: "煙火之後：空氣與噪音", url: "topics/fireworks/lesson-10.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "wifi-bluetooth",
+      category: "tech",
+      title: "Wi-Fi 與藍牙",
+      description:
+        "家裡的 Wi-Fi 為什麼有死角？從 1997 年的 802.11 標準談起，比較 2.4、5、6 GHz 的個性，看 2.4 GHz 的頻道為什麼只能用 1、6、11；再認識 Wi-Fi 4 到 Wi-Fi 7、MIMO 與更寬的頻道、Mesh 接力和 WPA2／WPA3 加密；最後看藍牙怎麼在 79 個頻道間每秒跳 1,600 次、低功耗藍牙與追蹤器、微波爐的干擾，以及只有幾公分的 NFC。附家中訊號地圖、頻道重疊與藍牙跳頻互動實驗。",
+      icon: "📶",
+      url: "topics/wifi-bluetooth/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "頻段、世代與年表",
+          icon: "📋",
+          url: "topics/wifi-bluetooth/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/wifi-bluetooth/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜Wi-Fi 的基本功",
+          courses: [
+            { title: "家裡的 Wi-Fi 長什麼樣", url: "topics/wifi-bluetooth/lesson-01.html" },
+            { title: "2.4、5、6 GHz", url: "topics/wifi-bluetooth/lesson-02.html" },
+            { title: "頻道與干擾", url: "topics/wifi-bluetooth/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜越來越快的 Wi-Fi",
+          courses: [
+            { title: "Wi-Fi 4 到 Wi-Fi 7", url: "topics/wifi-bluetooth/lesson-04.html" },
+            { title: "MIMO 與頻寬", url: "topics/wifi-bluetooth/lesson-05.html" },
+            { title: "Mesh：多台接力", url: "topics/wifi-bluetooth/lesson-06.html" },
+            { title: "Wi-Fi 安全", url: "topics/wifi-bluetooth/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜藍牙與 NFC",
+          courses: [
+            { title: "藍牙：統一的國王", url: "topics/wifi-bluetooth/lesson-08.html" },
+            { title: "配對與低功耗藍牙", url: "topics/wifi-bluetooth/lesson-09.html" },
+            { title: "2.4 GHz 的共存", url: "topics/wifi-bluetooth/lesson-10.html" },
+            { title: "NFC：嗶一下", url: "topics/wifi-bluetooth/lesson-11.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "data-centers",
+      category: "tech",
+      title: "資料中心",
+      description:
+        "「雲端」其實是一棟棟裝滿機櫃的大樓，2024 年用掉全球約 1.5% 的電。從選址與 Tier 等級談起，看 UPS、發電機與 A／B 雙路供電怎麼讓電不斷，冷熱通道與浸沒式冷卻怎麼把熱搬走，PUE 怎麼衡量電有沒有浪費；再用 N、N+1、2N 與異地備援理解服務為什麼不倒，以及當機的教訓、碳排與用水。附冷熱通道、PUE 計算器與備援模擬互動實驗。",
+      icon: "🗄️",
+      url: "topics/data-centers/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "指標、備援與年表",
+          icon: "📋",
+          url: "topics/data-centers/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/data-centers/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜雲端其實是一棟大樓",
+          courses: [
+            { title: "雲端在哪裡", url: "topics/data-centers/lesson-01.html" },
+            { title: "選地點", url: "topics/data-centers/lesson-02.html" },
+            { title: "等級與可用率", url: "topics/data-centers/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜電力與冷卻",
+          courses: [
+            { title: "不能斷的電", url: "topics/data-centers/lesson-04.html" },
+            { title: "冷熱通道", url: "topics/data-centers/lesson-05.html" },
+            { title: "PUE：電都用到哪裡去了", url: "topics/data-centers/lesson-06.html" },
+            { title: "液冷與浸沒式冷卻", url: "topics/data-centers/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜不會倒的服務",
+          courses: [
+            { title: "N、N+1 與 2N", url: "topics/data-centers/lesson-08.html" },
+            { title: "異地備援", url: "topics/data-centers/lesson-09.html" },
+            { title: "當機的教訓", url: "topics/data-centers/lesson-10.html" },
+            { title: "碳排與用水", url: "topics/data-centers/lesson-11.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "maps-projections",
+      category: "tech",
+      title: "地圖是怎麼做的",
+      description:
+        "橘子皮攤不平，所以每張地圖都在變形：從 1569 年的麥卡托投影看格陵蘭為什麼和非洲一樣大（實際差 14 倍），學會用提索指標判斷投影保留了什麼；再認識 WGS 84 與台灣的 TWD97、比例尺與等高線，最後看衛星與街景車怎麼收集資料、網路地圖的圖磚怎麼一級變四塊、導航怎麼用 Dijkstra 演算法找最短路線，以及人人都能編輯的 OpenStreetMap。附投影變形、等高線剖面與最短路徑互動實驗。",
+      icon: "🗺️",
+      url: "topics/maps-projections/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "投影、坐標與年表",
+          icon: "📋",
+          url: "topics/maps-projections/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/maps-projections/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜把地球攤平",
+          courses: [
+            { title: "橘子皮攤不平", url: "topics/maps-projections/lesson-01.html" },
+            { title: "麥卡托：格陵蘭有多大", url: "topics/maps-projections/lesson-02.html" },
+            { title: "選對投影", url: "topics/maps-projections/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜坐標、比例尺與等高線",
+          courses: [
+            { title: "經緯度與 WGS 84", url: "topics/maps-projections/lesson-04.html" },
+            { title: "台灣的坐標：TWD97", url: "topics/maps-projections/lesson-05.html" },
+            { title: "比例尺與等高線", url: "topics/maps-projections/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 C｜數位地圖",
+          courses: [
+            { title: "從空中與街上拍地圖", url: "topics/maps-projections/lesson-07.html" },
+            { title: "圖磚與向量地圖", url: "topics/maps-projections/lesson-08.html" },
+            { title: "導航怎麼找路", url: "topics/maps-projections/lesson-09.html" },
+            { title: "OpenStreetMap：大家一起畫地圖", url: "topics/maps-projections/lesson-10.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "weather-forecasting",
+      category: "science",
+      title: "天氣預報怎麼做",
+      description:
+        "明天會不會下雨，是怎麼算出來的？從地面測站、每天兩次的探空氣球、都卜勒與雙偏極化雷達、氣象衛星談起，看數值天氣預報怎麼把大氣切成格子用超級電腦往前推；再從 1961 年勞倫茲的四捨五入理解蝴蝶效應與約兩週的預報極限、系集預報與 AI 天氣模式；最後學會讀降雨機率 70%、預報評分、預報員的工作與颱風潛勢路徑圖。附雷達回波、混沌模型與系集降雨機率互動實驗。",
+      icon: "🌦️",
+      url: "topics/weather-forecasting/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "觀測、模式與年表",
+          icon: "📋",
+          url: "topics/weather-forecasting/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/weather-forecasting/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜觀測：先知道現在",
+          courses: [
+            { title: "地面測站與探空氣球", url: "topics/weather-forecasting/lesson-01.html" },
+            { title: "氣象雷達", url: "topics/weather-forecasting/lesson-02.html" },
+            { title: "氣象衛星", url: "topics/weather-forecasting/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜用電腦算出明天",
+          courses: [
+            { title: "數值天氣預報", url: "topics/weather-forecasting/lesson-04.html" },
+            { title: "蝴蝶效應", url: "topics/weather-forecasting/lesson-05.html" },
+            { title: "系集預報", url: "topics/weather-forecasting/lesson-06.html" },
+            { title: "AI 天氣模式", url: "topics/weather-forecasting/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜讀懂預報",
+          courses: [
+            { title: "降雨機率 70% 是什麼意思", url: "topics/weather-forecasting/lesson-08.html" },
+            { title: "預報準不準？", url: "topics/weather-forecasting/lesson-09.html" },
+            { title: "預報員的工作", url: "topics/weather-forecasting/lesson-10.html" },
+            { title: "颱風的不確定性", url: "topics/weather-forecasting/lesson-11.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "desalination",
+      category: "tech",
+      title: "海水淡化",
+      description:
+        "海水有 3.5% 的鹽，為什麼不能喝、又怎麼變成自來水？從滲透與約 27 bar 的滲透壓談起，看逆滲透廠怎麼用高壓泵、膜管與能量回收裝置把耗電從 1970 年的 20～30 度降到約 3 度；再看多級閃蒸怎麼讓熱鹽水在低壓下一級級沸騰、重複利用熱量；最後算算每度水的能源成本、濃鹽水的去向、澎湖金門等台灣離島的海水淡化，以及未來的方向。附逆滲透壓力、多級閃蒸與能源成本互動實驗。",
+      icon: "🌊",
+      url: "topics/desalination/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/desalination/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/desalination/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜為什麼要淡化海水",
+          courses: [
+            { title: "滿滿的水卻不能喝", url: "topics/desalination/lesson-01.html" },
+            { title: "誰在靠海水淡化", url: "topics/desalination/lesson-02.html" },
+          ],
+        },
+        {
+          title: "模組 B｜兩種淡化方法",
+          courses: [
+            { title: "滲透與逆滲透", url: "topics/desalination/lesson-03.html" },
+            { title: "逆滲透廠的一天", url: "topics/desalination/lesson-04.html" },
+            { title: "能量回收", url: "topics/desalination/lesson-05.html" },
+            { title: "多級閃蒸", url: "topics/desalination/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 C｜代價與取捨",
+          courses: [
+            { title: "一度水要花多少電", url: "topics/desalination/lesson-07.html" },
+            { title: "濃鹽水去哪裡", url: "topics/desalination/lesson-08.html" },
+            { title: "台灣的海水淡化", url: "topics/desalination/lesson-09.html" },
+            { title: "未來的淡水", url: "topics/desalination/lesson-10.html" },
+          ],
+        },
+      ],
     }
   ]
 };
