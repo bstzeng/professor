@@ -54219,6 +54219,58 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "sewage-treatment",
+      category: "tech",
+      title: "污水處理廠",
+      description:
+        "沖下馬桶的水去了哪裡？從 1908 年英國選定的 5 天 BOD 試驗學會怎麼量水有多髒，走過攔污柵、沉砂池、初沉池，看 1913 年曼徹斯特發明的活性污泥怎麼靠一池細菌把有機物吃掉；再談氮磷與優養化、污泥厭氧消化產生沼氣、再生水，以及化糞池、接管與你能做的事。附處理流程、活性污泥曝氣與 BOD 瓶子試驗互動實驗。",
+      icon: "🦠",
+      url: "topics/sewage-treatment/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "流程、數據與年表",
+          icon: "📋",
+          url: "topics/sewage-treatment/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/sewage-treatment/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜污水從哪裡來",
+          courses: [
+            { title: "沖下馬桶之後", url: "topics/sewage-treatment/lesson-01.html" },
+            { title: "污水裡有什麼", url: "topics/sewage-treatment/lesson-02.html" },
+            { title: "BOD：水有多髒怎麼量", url: "topics/sewage-treatment/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜處理廠裡的每一站",
+          courses: [
+            { title: "攔污柵、沉砂池與初沉池", url: "topics/sewage-treatment/lesson-04.html" },
+            { title: "活性污泥：養一池細菌", url: "topics/sewage-treatment/lesson-05.html" },
+            { title: "二級沉澱池與迴流污泥", url: "topics/sewage-treatment/lesson-06.html" },
+            { title: "消毒與放流", url: "topics/sewage-treatment/lesson-07.html" },
+            { title: "氮、磷與優養化", url: "topics/sewage-treatment/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜污泥、再生水與我們的責任",
+          courses: [
+            { title: "污泥怎麼辦", url: "topics/sewage-treatment/lesson-09.html" },
+            { title: "厭氧消化與沼氣", url: "topics/sewage-treatment/lesson-10.html" },
+            { title: "再生水", url: "topics/sewage-treatment/lesson-11.html" },
+            { title: "接管率、化糞池與你", url: "topics/sewage-treatment/lesson-12.html" },
+          ],
+        },
+      ],
     }
   ]
 };
