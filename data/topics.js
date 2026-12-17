@@ -53732,6 +53732,493 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "rail-crossings",
+      category: "tech",
+      title: "平交道與鐵路號誌",
+      description:
+        "火車還在一公里外，平交道怎麼知道它要來？從 1872 年魯賓遜「斷電＝有車」的故障安全軌道電路、計軸器，看平交道的燈、鈴與遮斷桿怎麼依序動作、卡在平交道時要怎麼做；再看鐵路怎麼用閉塞區間把列車隔開、黃燈為什麼代表「下一個是紅燈」、聯鎖怎麼讓衝突的進路不可能同時開放，以及 ATP 與立體化。附平交道警報、閉塞號誌與聯鎖面板互動實驗。",
+      icon: "🚂",
+      url: "topics/rail-crossings/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "設備、規則與年表",
+          icon: "📋",
+          url: "topics/rail-crossings/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/rail-crossings/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜平交道",
+          courses: [
+            { title: "平交道有哪些設備", url: "topics/rail-crossings/lesson-01.html" },
+            { title: "列車怎麼「通知」平交道", url: "topics/rail-crossings/lesson-02.html" },
+            { title: "警報要多早開始響", url: "topics/rail-crossings/lesson-03.html" },
+            { title: "卡在平交道怎麼辦", url: "topics/rail-crossings/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜鐵路號誌",
+          courses: [
+            { title: "閉塞：一段軌道只能有一列車", url: "topics/rail-crossings/lesson-05.html" },
+            { title: "號誌燈怎麼看", url: "topics/rail-crossings/lesson-06.html" },
+            { title: "道岔與聯鎖", url: "topics/rail-crossings/lesson-07.html" },
+            { title: "ATP 與 ATS：司機看錯也不會撞", url: "topics/rail-crossings/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜事故與消除平交道",
+          courses: [
+            { title: "平交道事故", url: "topics/rail-crossings/lesson-09.html" },
+            { title: "立體化：讓平交道消失", url: "topics/rail-crossings/lesson-10.html" },
+            { title: "總覽與時間線", url: "topics/rail-crossings/lesson-11.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "metro-signaling",
+      category: "tech",
+      title: "捷運號誌與無人駕駛",
+      description:
+        "捷運為什麼能兩分鐘一班，文湖線為什麼不用司機？從固定閉塞的瓶頸談到「安全距離跟著前車走」的移動閉塞與 CBTC，看 ATP、ATO、ATS 三層怎麼分工，列車在地下沒有 GPS 要怎麼停準到讓車門對上月台門，自動化等級 GoA 0～4 的差別，以及無人駕駛出狀況時誰來處理。附移動閉塞、精確停車與自動化等級互動實驗。",
+      icon: "🚇",
+      url: "topics/metro-signaling/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "名詞、等級與年表",
+          icon: "📋",
+          url: "topics/metro-signaling/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/metro-signaling/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜從固定閉塞到 CBTC",
+          courses: [
+            { title: "捷運為什麼要更密的班次", url: "topics/metro-signaling/lesson-01.html" },
+            { title: "移動閉塞與 CBTC", url: "topics/metro-signaling/lesson-02.html" },
+            { title: "ATP、ATO、ATS", url: "topics/metro-signaling/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜月台門與無人駕駛",
+          courses: [
+            { title: "月台門", url: "topics/metro-signaling/lesson-04.html" },
+            { title: "精確停車與定位信標", url: "topics/metro-signaling/lesson-05.html" },
+            { title: "自動化等級 GoA 0～4", url: "topics/metro-signaling/lesson-06.html" },
+            { title: "文湖線：台灣的無人駕駛", url: "topics/metro-signaling/lesson-07.html" },
+            { title: "出狀況時怎麼辦", url: "topics/metro-signaling/lesson-08.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "utility-poles",
+      category: "tech",
+      title: "電線桿上有什麼",
+      description:
+        "抬頭看看街上的電線桿：最上面的裸線有幾千伏？那個灰色桶子怎麼把高壓變成 110／220 伏？為什麼燈會熄一下又自己亮？從 1843 年第一批電報桿談起，認識礙子、桿上變壓器、熔絲鏈開關、避雷器、接地線、自動重合器與共桿的通訊線，以及地下化的綠色箱子與電線桿安全。附電線桿構造圖、變壓器匝數比與重合器互動實驗。",
+      icon: "🔌",
+      url: "topics/utility-poles/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "零件、數據與年表",
+          icon: "📋",
+          url: "topics/utility-poles/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/utility-poles/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜抬頭看電線桿",
+          courses: [
+            { title: "從發電廠到你家", url: "topics/utility-poles/lesson-01.html" },
+            { title: "電桿本身", url: "topics/utility-poles/lesson-02.html" },
+            { title: "礙子與橫擔", url: "topics/utility-poles/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜變壓器與保護",
+          courses: [
+            { title: "桿上變壓器", url: "topics/utility-poles/lesson-04.html" },
+            { title: "為什麼要用高壓送電", url: "topics/utility-poles/lesson-05.html" },
+            { title: "熔絲鏈開關與避雷器", url: "topics/utility-poles/lesson-06.html" },
+            { title: "自動重合器", url: "topics/utility-poles/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜地下化與安全",
+          courses: [
+            { title: "電信線與共桿", url: "topics/utility-poles/lesson-08.html" },
+            { title: "地下化與綠色箱子", url: "topics/utility-poles/lesson-09.html" },
+            { title: "電線桿的安全", url: "topics/utility-poles/lesson-10.html" },
+            { title: "總覽", url: "topics/utility-poles/lesson-11.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "underground-utilities",
+      category: "tech",
+      title: "人孔蓋下面有什麼",
+      description:
+        "你腳下的馬路其實是好幾條管線的屋頂。自來水、污水、雨水、瓦斯、電力、電信各埋在哪裡？為什麼下水道要一路下坡、通常埋得最深？人孔蓋為什麼是圓的，勒洛三角形又為什麼也行？下大雨時合流式下水道為什麼會把污水排進河裡、倫敦怎麼用超級隧道解決？再談共同管道、挖之前先查圖資，以及人孔裡看不見的致命危險。附道路橫斷面、人孔蓋形狀與下水道溢流互動實驗。",
+      icon: "🕳️",
+      url: "topics/underground-utilities/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "管線、數據與安全",
+          icon: "📋",
+          url: "topics/underground-utilities/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的四個互動練習",
+          icon: "🧪",
+          url: "topics/underground-utilities/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜路面與人孔蓋",
+          courses: [
+            { title: "馬路底下有幾層", url: "topics/underground-utilities/lesson-01.html" },
+            { title: "人孔蓋為什麼是圓的", url: "topics/underground-utilities/lesson-02.html" },
+            { title: "人孔蓋上的字", url: "topics/underground-utilities/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜水、污水與瓦斯",
+          courses: [
+            { title: "自來水管", url: "topics/underground-utilities/lesson-04.html" },
+            { title: "污水與雨水：合流還是分流", url: "topics/underground-utilities/lesson-05.html" },
+            { title: "倫敦的超級下水道", url: "topics/underground-utilities/lesson-06.html" },
+            { title: "瓦斯管線", url: "topics/underground-utilities/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜共同管道與安全",
+          courses: [
+            { title: "電力與電信管道", url: "topics/underground-utilities/lesson-08.html" },
+            { title: "共同管道", url: "topics/underground-utilities/lesson-09.html" },
+            { title: "挖之前先查", url: "topics/underground-utilities/lesson-10.html" },
+            { title: "人孔裡的危險", url: "topics/underground-utilities/lesson-11.html" },
+            { title: "總覽", url: "topics/underground-utilities/lesson-12.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "tap-water",
+      category: "tech",
+      title: "自來水從哪裡到你家",
+      description:
+        "打開水龍頭，水是怎麼爬上你家樓層的？從 1908 年澤西市第一個連續加氯的供水系統談起，看餘氯怎麼在管網裡當保鑣、每 10 公分約 1 kPa 的水壓決定水能送到幾樓、大樓為什麼要蓄水池加馬達加屋頂水塔、水塔為什麼像電池又為什麼要清洗；再學會讀水表、用測漏指針抓出馬桶漏水，以及老舊鉛管的風險。附水壓樓層、水塔一日與水表測漏互動實驗。",
+      icon: "🚰",
+      url: "topics/tap-water/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據、設備與年表",
+          icon: "📋",
+          url: "topics/tap-water/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/tap-water/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜從水庫到管網",
+          courses: [
+            { title: "從水庫到水龍頭", url: "topics/tap-water/lesson-01.html" },
+            { title: "加氯：讓水在管子裡保持乾淨", url: "topics/tap-water/lesson-02.html" },
+            { title: "水壓：水能爬多高", url: "topics/tap-water/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜水塔與加壓",
+          courses: [
+            { title: "蓄水池、加壓馬達與水塔", url: "topics/tap-water/lesson-04.html" },
+            { title: "水塔是緩衝器", url: "topics/tap-water/lesson-05.html" },
+            { title: "水塔的清潔與水質", url: "topics/tap-water/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 C｜水表與管線",
+          courses: [
+            { title: "水表怎麼量", url: "topics/tap-water/lesson-07.html" },
+            { title: "檢查家裡有沒有漏水", url: "topics/tap-water/lesson-08.html" },
+            { title: "老舊管線與停水", url: "topics/tap-water/lesson-09.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "vending-claw",
+      category: "tech",
+      title: "自動販賣機與夾娃娃機",
+      description:
+        "投一枚硬幣進去，販賣機怎麼知道它是真的？從一世紀希羅的聖水機、1883 年倫敦的明信片機談到日本每 23 人一台，看硬幣辨識器怎麼量直徑、重量與電磁特徵，紙鈔辨識器怎麼用紫外線，螺旋貨道與掉落感測器怎麼出貨；再看夾娃娃機從 1926 年的 Erie Digger 到台灣一萬家店，爪力與保證取物怎麼運作，用機率算出一隻娃娃平均要花多少錢，以及讓人停不下來的心理。附硬幣辨識、螺旋貨道與夾娃娃期望值互動實驗。",
+      icon: "🧸",
+      url: "topics/vending-claw/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "辨識、出貨、機率與年表",
+          icon: "📋",
+          url: "topics/vending-claw/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/vending-claw/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜自動販賣機",
+          courses: [
+            { title: "從聖水機到明信片", url: "topics/vending-claw/lesson-01.html" },
+            { title: "硬幣怎麼被辨識", url: "topics/vending-claw/lesson-02.html" },
+            { title: "紙鈔辨識", url: "topics/vending-claw/lesson-03.html" },
+            { title: "商品怎麼出來", url: "topics/vending-claw/lesson-04.html" },
+            { title: "冷熱、電子支付與聯網", url: "topics/vending-claw/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜夾娃娃機",
+          courses: [
+            { title: "夾娃娃機的歷史", url: "topics/vending-claw/lesson-06.html" },
+            { title: "爪力與保證取物", url: "topics/vending-claw/lesson-07.html" },
+            { title: "期望值：平均要花多少", url: "topics/vending-claw/lesson-08.html" },
+            { title: "為什麼停不下來", url: "topics/vending-claw/lesson-09.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "gnss",
+      category: "tech",
+      title: "GPS 與衛星定位",
+      description:
+        "手機怎麼知道你在地圖上的哪一點？GPS 衛星在兩萬公里高空不停廣播「現在幾點、我在哪」，接收器用時間乘以光速算距離；因為手機的時鐘不準，必須把時鐘當成未知數，所以需要第四顆衛星。再看相對論為什麼讓衛星時鐘每天快 38 微秒、電離層與高樓反射造成的誤差、衛星擠在一起為什麼不準、RTK 怎麼做到公分級，以及北斗、Galileo、A-GPS 與 GPS 欺騙。附距離圓定位、相對論時鐘與精度因子互動實驗。",
+      icon: "🛰️",
+      url: "topics/gnss/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據、誤差與系統",
+          icon: "📋",
+          url: "topics/gnss/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/gnss/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜GPS 怎麼算出你在哪裡",
+          courses: [
+            { title: "GPS 的誕生", url: "topics/gnss/lesson-01.html" },
+            { title: "量距離：時間乘以光速", url: "topics/gnss/lesson-02.html" },
+            { title: "為什麼需要第四顆衛星", url: "topics/gnss/lesson-03.html" },
+            { title: "原子鐘與相對論", url: "topics/gnss/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜精度與誤差",
+          courses: [
+            { title: "誤差從哪裡來", url: "topics/gnss/lesson-05.html" },
+            { title: "衛星幾何：精度因子 DOP", url: "topics/gnss/lesson-06.html" },
+            { title: "DGPS 與 RTK：公分級定位", url: "topics/gnss/lesson-07.html" },
+            { title: "不只 GPS：四大全球系統", url: "topics/gnss/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜手機定位與安全",
+          courses: [
+            { title: "手機怎麼定位得那麼快", url: "topics/gnss/lesson-09.html" },
+            { title: "干擾與欺騙", url: "topics/gnss/lesson-10.html" },
+            { title: "總覽", url: "topics/gnss/lesson-11.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "banknotes",
+      category: "tech",
+      title: "鈔票防偽與 ATM 點鈔",
+      description:
+        "一張鈔票藏了多少祕密？從不加螢光劑的特殊紙談起，用「一摸二看三傾斜」認識凹版印刷、浮水印、開窗安全線、變色油墨、全像條、微小字與紫外線螢光；再看點鈔機與 ATM 怎麼用厚度、磁性、紅外線與影像辨識抓假鈔、影印機為什麼看到 EURion 五個小圓就拒絕複製，以及現行版新台幣與拿到假鈔時該怎麼做。附虛構示範券的檢查、機器感測與 EURion 互動實驗。",
+      icon: "💵",
+      url: "topics/banknotes/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "特徵、檢查方法與年表",
+          icon: "📋",
+          url: "topics/banknotes/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/banknotes/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜一張鈔票的防偽特徵",
+          courses: [
+            { title: "鈔票用什麼做的", url: "topics/banknotes/lesson-01.html" },
+            { title: "一摸：凹版印刷", url: "topics/banknotes/lesson-02.html" },
+            { title: "二看：浮水印與安全線", url: "topics/banknotes/lesson-03.html" },
+            { title: "三傾斜：變色油墨與全像", url: "topics/banknotes/lesson-04.html" },
+            { title: "微小字與紫外線", url: "topics/banknotes/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜新台幣、機器與 ATM",
+          courses: [
+            { title: "新台幣的防偽", url: "topics/banknotes/lesson-06.html" },
+            { title: "機器怎麼辨識鈔票", url: "topics/banknotes/lesson-07.html" },
+            { title: "EURion：讓影印機拒絕印鈔票", url: "topics/banknotes/lesson-08.html" },
+            { title: "ATM 裡面的鈔票", url: "topics/banknotes/lesson-09.html" },
+            { title: "拿到假鈔怎麼辦", url: "topics/banknotes/lesson-10.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "bridges",
+      category: "tech",
+      title: "橋樑是怎麼蓋的",
+      description:
+        "為什麼有的橋是一根梁、有的是拱、有的掛在大纜上？從拉力與壓力談起，看梁橋為什麼跨不遠、三千年前的石拱橋為什麼還站著、桁架為什麼用三角形、平衡懸臂工法怎麼從橋墩向兩邊長出來，以及跨度兩千公尺的懸索橋與斜張橋；再看基礎與沖刷、被風吹垮的塔科馬海峽橋、因鏽蝕倒塌的南方澳大橋，和讓橋撐過地震的支承與防落設施。附橋型受力、梁的彎曲與跨度選型互動實驗。",
+      icon: "🌉",
+      url: "topics/bridges/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "橋型、紀錄與事故",
+          icon: "📋",
+          url: "topics/bridges/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/bridges/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜力與基本橋型",
+          courses: [
+            { title: "拉力與壓力", url: "topics/bridges/lesson-01.html" },
+            { title: "梁橋：最簡單的橋", url: "topics/bridges/lesson-02.html" },
+            { title: "拱橋：把重量變成壓力", url: "topics/bridges/lesson-03.html" },
+            { title: "桁架與懸臂", url: "topics/bridges/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜纜索橋：懸索與斜張",
+          courses: [
+            { title: "懸索橋：跨度之王", url: "topics/bridges/lesson-05.html" },
+            { title: "斜張橋：直接從塔拉住橋面", url: "topics/bridges/lesson-06.html" },
+            { title: "跨度怎麼選", url: "topics/bridges/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜基礎、事故與耐震",
+          courses: [
+            { title: "看不見的基礎", url: "topics/bridges/lesson-08.html" },
+            { title: "塔科馬海峽橋：被風吹垮的橋", url: "topics/bridges/lesson-09.html" },
+            { title: "南方澳大橋：維護的重要", url: "topics/bridges/lesson-10.html" },
+            { title: "地震與支承", url: "topics/bridges/lesson-11.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "tunnels",
+      category: "tech",
+      title: "隧道與潛盾機",
+      description:
+        "山、河與城市底下的路是怎麼挖出來的？從明挖覆蓋法、鑽炸法與讓岩盤自己撐住自己的新奧工法，到 1825 年布魯內爾的潛盾與今天直徑 17 公尺的潛盾機：土壓平衡式與泥水式怎麼撐住開挖面、環片怎麼一圈圈組起來；再看沉埋管怎麼把隧道放進水底、雪山隧道十五年與斷層湧水的苦戰、英法海底隧道，以及隧道通風與火災避難。附潛盾機推進、工法選擇與隧道火災通風互動實驗。",
+      icon: "🚇",
+      url: "topics/tunnels/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "工法、數據與年表",
+          icon: "📋",
+          url: "topics/tunnels/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/tunnels/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜為什麼挖、怎麼挖",
+          courses: [
+            { title: "為什麼要挖隧道", url: "topics/tunnels/lesson-01.html" },
+            { title: "明挖覆蓋法", url: "topics/tunnels/lesson-02.html" },
+            { title: "鑽炸法", url: "topics/tunnels/lesson-03.html" },
+            { title: "新奧工法：讓岩盤自己撐住自己", url: "topics/tunnels/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜潛盾機與沉埋管",
+          courses: [
+            { title: "潛盾機：地下的巨型蚯蚓", url: "topics/tunnels/lesson-05.html" },
+            { title: "環片：一圈一圈的隧道", url: "topics/tunnels/lesson-06.html" },
+            { title: "沉埋管：把隧道放進水底", url: "topics/tunnels/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜兩條傳奇隧道與防災",
+          courses: [
+            { title: "雪山隧道：十五年的苦戰", url: "topics/tunnels/lesson-08.html" },
+            { title: "英法海底隧道", url: "topics/tunnels/lesson-09.html" },
+            { title: "通風與火災", url: "topics/tunnels/lesson-10.html" },
+          ],
+        },
+      ],
     }
   ]
 };
