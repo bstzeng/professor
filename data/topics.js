@@ -54575,6 +54575,56 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "maps-projections",
+      category: "tech",
+      title: "地圖是怎麼做的",
+      description:
+        "橘子皮攤不平，所以每張地圖都在變形：從 1569 年的麥卡托投影看格陵蘭為什麼和非洲一樣大（實際差 14 倍），學會用提索指標判斷投影保留了什麼；再認識 WGS 84 與台灣的 TWD97、比例尺與等高線，最後看衛星與街景車怎麼收集資料、網路地圖的圖磚怎麼一級變四塊、導航怎麼用 Dijkstra 演算法找最短路線，以及人人都能編輯的 OpenStreetMap。附投影變形、等高線剖面與最短路徑互動實驗。",
+      icon: "🗺️",
+      url: "topics/maps-projections/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "投影、坐標與年表",
+          icon: "📋",
+          url: "topics/maps-projections/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/maps-projections/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜把地球攤平",
+          courses: [
+            { title: "橘子皮攤不平", url: "topics/maps-projections/lesson-01.html" },
+            { title: "麥卡托：格陵蘭有多大", url: "topics/maps-projections/lesson-02.html" },
+            { title: "選對投影", url: "topics/maps-projections/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜坐標、比例尺與等高線",
+          courses: [
+            { title: "經緯度與 WGS 84", url: "topics/maps-projections/lesson-04.html" },
+            { title: "台灣的坐標：TWD97", url: "topics/maps-projections/lesson-05.html" },
+            { title: "比例尺與等高線", url: "topics/maps-projections/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 C｜數位地圖",
+          courses: [
+            { title: "從空中與街上拍地圖", url: "topics/maps-projections/lesson-07.html" },
+            { title: "圖磚與向量地圖", url: "topics/maps-projections/lesson-08.html" },
+            { title: "導航怎麼找路", url: "topics/maps-projections/lesson-09.html" },
+            { title: "OpenStreetMap：大家一起畫地圖", url: "topics/maps-projections/lesson-10.html" },
+          ],
+        },
+      ],
     }
   ]
 };
