@@ -54169,6 +54169,56 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "tunnels",
+      category: "tech",
+      title: "隧道與潛盾機",
+      description:
+        "山、河與城市底下的路是怎麼挖出來的？從明挖覆蓋法、鑽炸法與讓岩盤自己撐住自己的新奧工法，到 1825 年布魯內爾的潛盾與今天直徑 17 公尺的潛盾機：土壓平衡式與泥水式怎麼撐住開挖面、環片怎麼一圈圈組起來；再看沉埋管怎麼把隧道放進水底、雪山隧道十五年與斷層湧水的苦戰、英法海底隧道，以及隧道通風與火災避難。附潛盾機推進、工法選擇與隧道火災通風互動實驗。",
+      icon: "🚇",
+      url: "topics/tunnels/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "工法、數據與年表",
+          icon: "📋",
+          url: "topics/tunnels/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/tunnels/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜為什麼挖、怎麼挖",
+          courses: [
+            { title: "為什麼要挖隧道", url: "topics/tunnels/lesson-01.html" },
+            { title: "明挖覆蓋法", url: "topics/tunnels/lesson-02.html" },
+            { title: "鑽炸法", url: "topics/tunnels/lesson-03.html" },
+            { title: "新奧工法：讓岩盤自己撐住自己", url: "topics/tunnels/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜潛盾機與沉埋管",
+          courses: [
+            { title: "潛盾機：地下的巨型蚯蚓", url: "topics/tunnels/lesson-05.html" },
+            { title: "環片：一圈一圈的隧道", url: "topics/tunnels/lesson-06.html" },
+            { title: "沉埋管：把隧道放進水底", url: "topics/tunnels/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜兩條傳奇隧道與防災",
+          courses: [
+            { title: "雪山隧道：十五年的苦戰", url: "topics/tunnels/lesson-08.html" },
+            { title: "英法海底隧道", url: "topics/tunnels/lesson-09.html" },
+            { title: "通風與火災", url: "topics/tunnels/lesson-10.html" },
+          ],
+        },
+      ],
     }
   ]
 };
