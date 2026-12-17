@@ -33,7 +33,7 @@ JS = r"""
     us.push(slider(root, '停車位置誤差', -1.5, 1.5, 0.05, E, function (v) { return (v > 0 ? '+' : '') + f2(v) + ' 公尺'; }, 'e', function (v) { E = v; draw(); }));
     function draw() { var o = '', TOL = 0.35, ok = Math.abs(E) <= TOL, S = 40, X = function (m) { return 40 + m * S; };
       o += rc(20, 120, 600, 60, '#c9ced6', '', 0) + tx(30, 170, '月台', 10, '#445', 'start');
-      for (var d = 0; d < 4; d++) { var c = 1.5 + d * 3.6; o += rc(X(c - 1), 110, 2 * S, 10, ok ? GN : '#888', '', 1) + tx(X(c), 104, '月台門', 9, 'var(--text-muted)'); }
+      for (var d = 0; d < 4; d++) { var c = 1.5 + d * 3.6; o += rc(X(c - 1), 110, 2 * S, 10, ok ? GN : '#888', '', 1) + tx(X(c), 136, '月台門', 9, '#445'); }
       o += rc(X(E), 50, 14 * S, 50, '#dfe7f0', BL, 6);
       for (var e = 0; e < 4; e++) { var c2 = 1.5 + e * 3.6 + E; o += rc(X(c2 - 0.65), 58, 1.3 * S, 42, ok ? '#fff' : '#9cc3ea', BL, 2); }
       o += tx(X(E) + 7 * S, 44, '列車', 10, BL);

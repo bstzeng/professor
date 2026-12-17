@@ -53783,6 +53783,49 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "metro-signaling",
+      category: "tech",
+      title: "捷運號誌與無人駕駛",
+      description:
+        "捷運為什麼能兩分鐘一班，文湖線為什麼不用司機？從固定閉塞的瓶頸談到「安全距離跟著前車走」的移動閉塞與 CBTC，看 ATP、ATO、ATS 三層怎麼分工，列車在地下沒有 GPS 要怎麼停準到讓車門對上月台門，自動化等級 GoA 0～4 的差別，以及無人駕駛出狀況時誰來處理。附移動閉塞、精確停車與自動化等級互動實驗。",
+      icon: "🚇",
+      url: "topics/metro-signaling/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "名詞、等級與年表",
+          icon: "📋",
+          url: "topics/metro-signaling/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/metro-signaling/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜從固定閉塞到 CBTC",
+          courses: [
+            { title: "捷運為什麼要更密的班次", url: "topics/metro-signaling/lesson-01.html" },
+            { title: "移動閉塞與 CBTC", url: "topics/metro-signaling/lesson-02.html" },
+            { title: "ATP、ATO、ATS", url: "topics/metro-signaling/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜月台門與無人駕駛",
+          courses: [
+            { title: "月台門", url: "topics/metro-signaling/lesson-04.html" },
+            { title: "精確停車與定位信標", url: "topics/metro-signaling/lesson-05.html" },
+            { title: "自動化等級 GoA 0～4", url: "topics/metro-signaling/lesson-06.html" },
+            { title: "文湖線：台灣的無人駕駛", url: "topics/metro-signaling/lesson-07.html" },
+            { title: "出狀況時怎麼辦", url: "topics/metro-signaling/lesson-08.html" },
+          ],
+        },
+      ],
     }
   ]
 };
