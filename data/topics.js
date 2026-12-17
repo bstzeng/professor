@@ -53443,6 +53443,76 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "speed-enforcement",
+      category: "tech",
+      title: "測速照相、雷達測速與酒測器",
+      description:
+        "路邊的灰盒子怎麼知道你開多快？從 1958 年的 Gatsometer 談起：雷達測速的都卜勒效應與 v ＝ Δf/f × c/2、X／K／Ka 頻段與餘弦效應、雷射測速的光脈衝計時、路面下的地感線圈、為什麼要拍兩張照片、區間測速與車牌辨識背後的均值定理、闖紅燈照相與研究成效；再看酒測器：酒精的吸收分布代謝、Widmark 公式、血液與呼氣的換算、燃料電池與紅外線原理、口腔殘留酒精。附都卜勒雷達、區間測速、餘弦效應與血液酒精濃度估算互動實驗。",
+      icon: "📸",
+      url: "topics/speed-enforcement/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "公式、數據與年表",
+          icon: "📋",
+          url: "topics/speed-enforcement/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/speed-enforcement/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜為什麼要測速、怎麼量速度",
+          courses: [
+            { title: "速度與事故", url: "topics/speed-enforcement/lesson-01.html" },
+            { title: "量速度的方法總覽", url: "topics/speed-enforcement/lesson-02.html" },
+            { title: "測速照相的歷史", url: "topics/speed-enforcement/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜雷達測速",
+          courses: [
+            { title: "都卜勒效應", url: "topics/speed-enforcement/lesson-04.html" },
+            { title: "雷達測速槍怎麼算車速", url: "topics/speed-enforcement/lesson-05.html" },
+            { title: "頻段與餘弦效應", url: "topics/speed-enforcement/lesson-06.html" },
+            { title: "雷達偵測器與干擾器", url: "topics/speed-enforcement/lesson-07.html" },
+            { title: "小結：雷達的優缺點", url: "topics/speed-enforcement/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜雷射、感測器與固定式照相",
+          courses: [
+            { title: "雷射測速", url: "topics/speed-enforcement/lesson-09.html" },
+            { title: "地感線圈與壓電感測器", url: "topics/speed-enforcement/lesson-10.html" },
+            { title: "為什麼拍兩張照片", url: "topics/speed-enforcement/lesson-11.html" },
+            { title: "區間測速與車牌辨識", url: "topics/speed-enforcement/lesson-12.html" },
+          ],
+        },
+        {
+          title: "模組 D｜闖紅燈照相與效果",
+          courses: [
+            { title: "闖紅燈照相", url: "topics/speed-enforcement/lesson-13.html" },
+            { title: "測速照相有用嗎", url: "topics/speed-enforcement/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 E｜酒測器",
+          courses: [
+            { title: "酒精在身體裡的旅程", url: "topics/speed-enforcement/lesson-15.html" },
+            { title: "Widmark 公式", url: "topics/speed-enforcement/lesson-16.html" },
+            { title: "從呼氣量到血液濃度", url: "topics/speed-enforcement/lesson-17.html" },
+            { title: "酒測器怎麼量", url: "topics/speed-enforcement/lesson-18.html" },
+            { title: "誤差與口腔殘留酒精", url: "topics/speed-enforcement/lesson-19.html" },
+            { title: "總覽與時間線", url: "topics/speed-enforcement/lesson-20.html" },
+          ],
+        },
+      ],
     }
   ]
 };
