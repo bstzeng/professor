@@ -54022,6 +54022,57 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "gnss",
+      category: "tech",
+      title: "GPS 與衛星定位",
+      description:
+        "手機怎麼知道你在地圖上的哪一點？GPS 衛星在兩萬公里高空不停廣播「現在幾點、我在哪」，接收器用時間乘以光速算距離；因為手機的時鐘不準，必須把時鐘當成未知數，所以需要第四顆衛星。再看相對論為什麼讓衛星時鐘每天快 38 微秒、電離層與高樓反射造成的誤差、衛星擠在一起為什麼不準、RTK 怎麼做到公分級，以及北斗、Galileo、A-GPS 與 GPS 欺騙。附距離圓定位、相對論時鐘與精度因子互動實驗。",
+      icon: "🛰️",
+      url: "topics/gnss/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據、誤差與系統",
+          icon: "📋",
+          url: "topics/gnss/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/gnss/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜GPS 怎麼算出你在哪裡",
+          courses: [
+            { title: "GPS 的誕生", url: "topics/gnss/lesson-01.html" },
+            { title: "量距離：時間乘以光速", url: "topics/gnss/lesson-02.html" },
+            { title: "為什麼需要第四顆衛星", url: "topics/gnss/lesson-03.html" },
+            { title: "原子鐘與相對論", url: "topics/gnss/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜精度與誤差",
+          courses: [
+            { title: "誤差從哪裡來", url: "topics/gnss/lesson-05.html" },
+            { title: "衛星幾何：精度因子 DOP", url: "topics/gnss/lesson-06.html" },
+            { title: "DGPS 與 RTK：公分級定位", url: "topics/gnss/lesson-07.html" },
+            { title: "不只 GPS：四大全球系統", url: "topics/gnss/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜手機定位與安全",
+          courses: [
+            { title: "手機怎麼定位得那麼快", url: "topics/gnss/lesson-09.html" },
+            { title: "干擾與欺騙", url: "topics/gnss/lesson-10.html" },
+            { title: "總覽", url: "topics/gnss/lesson-11.html" },
+          ],
+        },
+      ],
     }
   ]
 };
