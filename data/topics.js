@@ -54524,6 +54524,57 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "data-centers",
+      category: "tech",
+      title: "資料中心",
+      description:
+        "「雲端」其實是一棟棟裝滿機櫃的大樓，2024 年用掉全球約 1.5% 的電。從選址與 Tier 等級談起，看 UPS、發電機與 A／B 雙路供電怎麼讓電不斷，冷熱通道與浸沒式冷卻怎麼把熱搬走，PUE 怎麼衡量電有沒有浪費；再用 N、N+1、2N 與異地備援理解服務為什麼不倒，以及當機的教訓、碳排與用水。附冷熱通道、PUE 計算器與備援模擬互動實驗。",
+      icon: "🗄️",
+      url: "topics/data-centers/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "指標、備援與年表",
+          icon: "📋",
+          url: "topics/data-centers/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/data-centers/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜雲端其實是一棟大樓",
+          courses: [
+            { title: "雲端在哪裡", url: "topics/data-centers/lesson-01.html" },
+            { title: "選地點", url: "topics/data-centers/lesson-02.html" },
+            { title: "等級與可用率", url: "topics/data-centers/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜電力與冷卻",
+          courses: [
+            { title: "不能斷的電", url: "topics/data-centers/lesson-04.html" },
+            { title: "冷熱通道", url: "topics/data-centers/lesson-05.html" },
+            { title: "PUE：電都用到哪裡去了", url: "topics/data-centers/lesson-06.html" },
+            { title: "液冷與浸沒式冷卻", url: "topics/data-centers/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜不會倒的服務",
+          courses: [
+            { title: "N、N+1 與 2N", url: "topics/data-centers/lesson-08.html" },
+            { title: "異地備援", url: "topics/data-centers/lesson-09.html" },
+            { title: "當機的教訓", url: "topics/data-centers/lesson-10.html" },
+            { title: "碳排與用水", url: "topics/data-centers/lesson-11.html" },
+          ],
+        },
+      ],
     }
   ]
 };
