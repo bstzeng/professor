@@ -53301,6 +53301,148 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "approach-charts",
+      category: "tech",
+      title: "怎麼看飛機進場圖：STAR、ILS 與儀器進場",
+      description:
+        "飛機在雲裡、霧裡怎麼找到跑道？以虛構的示範機場讀懂儀器進場圖：STAR 與進場的五個航段、圖面版面、精確與非精確進場；ILS 的左右定位台與滑降台、CAT I 到 CAT III、VOR／NDB 與衛星 LPV 進場、PAPI 燈；平面圖、剖面圖、最低標準與等待航線；重飛、穩定進場、自動降落與目視進場，以及雷達引導、進場簡報與韓亞 214 等事故教訓。附示範進場圖、ILS 儀表、下滑道計算與 PAPI 互動實驗。僅供教學，不可用於實際飛航。",
+      icon: "🛬",
+      url: "topics/approach-charts/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "名詞、等級與數字",
+          icon: "📋",
+          url: "topics/approach-charts/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/approach-charts/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜從航路到跑道",
+          courses: [
+            { title: "進場的五個航段", url: "topics/approach-charts/lesson-01.html" },
+            { title: "STAR：到場航線", url: "topics/approach-charts/lesson-02.html" },
+            { title: "進場圖的版面", url: "topics/approach-charts/lesson-03.html" },
+            { title: "三種進場", url: "topics/approach-charts/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜導航系統",
+          courses: [
+            { title: "ILS：兩道看不見的光束", url: "topics/approach-charts/lesson-05.html" },
+            { title: "ILS 的等級", url: "topics/approach-charts/lesson-06.html" },
+            { title: "VOR 與 NDB 進場", url: "topics/approach-charts/lesson-07.html" },
+            { title: "RNAV 與衛星進場", url: "topics/approach-charts/lesson-08.html" },
+            { title: "進場燈光與 PAPI", url: "topics/approach-charts/lesson-09.html" },
+          ],
+        },
+        {
+          title: "模組 C｜讀懂圖面",
+          courses: [
+            { title: "平面圖", url: "topics/approach-charts/lesson-10.html" },
+            { title: "剖面圖", url: "topics/approach-charts/lesson-11.html" },
+            { title: "最低標準", url: "topics/approach-charts/lesson-12.html" },
+            { title: "等待航線", url: "topics/approach-charts/lesson-13.html" },
+            { title: "逐段讀一遍", url: "topics/approach-charts/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 D｜天氣與失敗",
+          courses: [
+            { title: "重飛", url: "topics/approach-charts/lesson-15.html" },
+            { title: "穩定進場與側風", url: "topics/approach-charts/lesson-16.html" },
+            { title: "低能見度與自動降落", url: "topics/approach-charts/lesson-17.html" },
+            { title: "目視進場與盤旋進場", url: "topics/approach-charts/lesson-18.html" },
+          ],
+        },
+        {
+          title: "模組 E｜實戰與總覽",
+          courses: [
+            { title: "雷達引導與進場許可", url: "topics/approach-charts/lesson-19.html" },
+            { title: "進場簡報", url: "topics/approach-charts/lesson-20.html" },
+            { title: "事故的教訓", url: "topics/approach-charts/lesson-21.html" },
+            { title: "總覽與時間線", url: "topics/approach-charts/lesson-22.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "aviation-weather",
+      category: "science",
+      title: "怎麼看航空天氣報告：METAR 與 TAF",
+      description:
+        "「RCTP 150800Z 05012KT 9999 FEW020 24/18 Q1018」是什麼意思？從 1968 年開始國際使用的 METAR 談起，逐欄解碼機場代碼與 UTC 時間、風與陣風、能見度與跑道視程、天氣現象代碼、雲量與雲幕、溫度露點與高度表設定、趨勢與備註；讀懂 TAF 機場預報的 FM、BECMG、TEMPO、PROB；再用天氣做決定：飛行類別、側風、密度高度、SIGMET 與風切。附 METAR 解碼器（可貼上自己的報告）、TAF 時間軸、側風計算與飛行類別互動實驗。",
+      icon: "🌦️",
+      url: "topics/aviation-weather/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "METAR／TAF 代碼",
+          icon: "📋",
+          url: "topics/aviation-weather/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/aviation-weather/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜為什麼需要航空天氣報告",
+          courses: [
+            { title: "天氣與飛行安全", url: "topics/aviation-weather/lesson-01.html" },
+            { title: "METAR 的標準與歷史", url: "topics/aviation-weather/lesson-02.html" },
+            { title: "觀測從哪裡來", url: "topics/aviation-weather/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜逐欄解碼 METAR",
+          courses: [
+            { title: "站名與時間", url: "topics/aviation-weather/lesson-04.html" },
+            { title: "風", url: "topics/aviation-weather/lesson-05.html" },
+            { title: "能見度、跑道視程與 CAVOK", url: "topics/aviation-weather/lesson-06.html" },
+            { title: "天氣現象代碼", url: "topics/aviation-weather/lesson-07.html" },
+            { title: "雲與雲幕", url: "topics/aviation-weather/lesson-08.html" },
+            { title: "溫度、露點與氣壓", url: "topics/aviation-weather/lesson-09.html" },
+            { title: "趨勢與備註", url: "topics/aviation-weather/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜TAF 機場預報",
+          courses: [
+            { title: "TAF 的結構", url: "topics/aviation-weather/lesson-11.html" },
+            { title: "變化群組", url: "topics/aviation-weather/lesson-12.html" },
+            { title: "實例練習", url: "topics/aviation-weather/lesson-13.html" },
+          ],
+        },
+        {
+          title: "模組 D｜用天氣做決定",
+          courses: [
+            { title: "飛行類別", url: "topics/aviation-weather/lesson-14.html" },
+            { title: "側風", url: "topics/aviation-weather/lesson-15.html" },
+            { title: "密度高度", url: "topics/aviation-weather/lesson-16.html" },
+            { title: "SIGMET 與重要天氣", url: "topics/aviation-weather/lesson-17.html" },
+            { title: "風切與雷雨", url: "topics/aviation-weather/lesson-18.html" },
+          ],
+        },
+        {
+          title: "模組 E｜實戰與總覽",
+          courses: [
+            { title: "台灣機場練習", url: "topics/aviation-weather/lesson-19.html" },
+            { title: "總覽與時間線", url: "topics/aviation-weather/lesson-20.html" },
+          ],
+        },
+      ],
     }
   ]
 };
