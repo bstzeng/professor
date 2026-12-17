@@ -53929,6 +53929,55 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "tap-water",
+      category: "tech",
+      title: "自來水從哪裡到你家",
+      description:
+        "打開水龍頭，水是怎麼爬上你家樓層的？從 1908 年澤西市第一個連續加氯的供水系統談起，看餘氯怎麼在管網裡當保鑣、每 10 公分約 1 kPa 的水壓決定水能送到幾樓、大樓為什麼要蓄水池加馬達加屋頂水塔、水塔為什麼像電池又為什麼要清洗；再學會讀水表、用測漏指針抓出馬桶漏水，以及老舊鉛管的風險。附水壓樓層、水塔一日與水表測漏互動實驗。",
+      icon: "🚰",
+      url: "topics/tap-water/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據、設備與年表",
+          icon: "📋",
+          url: "topics/tap-water/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/tap-water/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜從水庫到管網",
+          courses: [
+            { title: "從水庫到水龍頭", url: "topics/tap-water/lesson-01.html" },
+            { title: "加氯：讓水在管子裡保持乾淨", url: "topics/tap-water/lesson-02.html" },
+            { title: "水壓：水能爬多高", url: "topics/tap-water/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜水塔與加壓",
+          courses: [
+            { title: "蓄水池、加壓馬達與水塔", url: "topics/tap-water/lesson-04.html" },
+            { title: "水塔是緩衝器", url: "topics/tap-water/lesson-05.html" },
+            { title: "水塔的清潔與水質", url: "topics/tap-water/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 C｜水表與管線",
+          courses: [
+            { title: "水表怎麼量", url: "topics/tap-water/lesson-07.html" },
+            { title: "檢查家裡有沒有漏水", url: "topics/tap-water/lesson-08.html" },
+            { title: "老舊管線與停水", url: "topics/tap-water/lesson-09.html" },
+          ],
+        },
+      ],
     }
   ]
 };
