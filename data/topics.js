@@ -54118,6 +54118,57 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "bridges",
+      category: "tech",
+      title: "橋樑是怎麼蓋的",
+      description:
+        "為什麼有的橋是一根梁、有的是拱、有的掛在大纜上？從拉力與壓力談起，看梁橋為什麼跨不遠、三千年前的石拱橋為什麼還站著、桁架為什麼用三角形、平衡懸臂工法怎麼從橋墩向兩邊長出來，以及跨度兩千公尺的懸索橋與斜張橋；再看基礎與沖刷、被風吹垮的塔科馬海峽橋、因鏽蝕倒塌的南方澳大橋，和讓橋撐過地震的支承與防落設施。附橋型受力、梁的彎曲與跨度選型互動實驗。",
+      icon: "🌉",
+      url: "topics/bridges/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "橋型、紀錄與事故",
+          icon: "📋",
+          url: "topics/bridges/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/bridges/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜力與基本橋型",
+          courses: [
+            { title: "拉力與壓力", url: "topics/bridges/lesson-01.html" },
+            { title: "梁橋：最簡單的橋", url: "topics/bridges/lesson-02.html" },
+            { title: "拱橋：把重量變成壓力", url: "topics/bridges/lesson-03.html" },
+            { title: "桁架與懸臂", url: "topics/bridges/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜纜索橋：懸索與斜張",
+          courses: [
+            { title: "懸索橋：跨度之王", url: "topics/bridges/lesson-05.html" },
+            { title: "斜張橋：直接從塔拉住橋面", url: "topics/bridges/lesson-06.html" },
+            { title: "跨度怎麼選", url: "topics/bridges/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜基礎、事故與耐震",
+          courses: [
+            { title: "看不見的基礎", url: "topics/bridges/lesson-08.html" },
+            { title: "塔科馬海峽橋：被風吹垮的橋", url: "topics/bridges/lesson-09.html" },
+            { title: "南方澳大橋：維護的重要", url: "topics/bridges/lesson-10.html" },
+            { title: "地震與支承", url: "topics/bridges/lesson-11.html" },
+          ],
+        },
+      ],
     }
   ]
 };
