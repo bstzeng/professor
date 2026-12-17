@@ -54473,6 +54473,57 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "wifi-bluetooth",
+      category: "tech",
+      title: "Wi-Fi 與藍牙",
+      description:
+        "家裡的 Wi-Fi 為什麼有死角？從 1997 年的 802.11 標準談起，比較 2.4、5、6 GHz 的個性，看 2.4 GHz 的頻道為什麼只能用 1、6、11；再認識 Wi-Fi 4 到 Wi-Fi 7、MIMO 與更寬的頻道、Mesh 接力和 WPA2／WPA3 加密；最後看藍牙怎麼在 79 個頻道間每秒跳 1,600 次、低功耗藍牙與追蹤器、微波爐的干擾，以及只有幾公分的 NFC。附家中訊號地圖、頻道重疊與藍牙跳頻互動實驗。",
+      icon: "📶",
+      url: "topics/wifi-bluetooth/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "頻段、世代與年表",
+          icon: "📋",
+          url: "topics/wifi-bluetooth/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/wifi-bluetooth/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜Wi-Fi 的基本功",
+          courses: [
+            { title: "家裡的 Wi-Fi 長什麼樣", url: "topics/wifi-bluetooth/lesson-01.html" },
+            { title: "2.4、5、6 GHz", url: "topics/wifi-bluetooth/lesson-02.html" },
+            { title: "頻道與干擾", url: "topics/wifi-bluetooth/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜越來越快的 Wi-Fi",
+          courses: [
+            { title: "Wi-Fi 4 到 Wi-Fi 7", url: "topics/wifi-bluetooth/lesson-04.html" },
+            { title: "MIMO 與頻寬", url: "topics/wifi-bluetooth/lesson-05.html" },
+            { title: "Mesh：多台接力", url: "topics/wifi-bluetooth/lesson-06.html" },
+            { title: "Wi-Fi 安全", url: "topics/wifi-bluetooth/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜藍牙與 NFC",
+          courses: [
+            { title: "藍牙：統一的國王", url: "topics/wifi-bluetooth/lesson-08.html" },
+            { title: "配對與低功耗藍牙", url: "topics/wifi-bluetooth/lesson-09.html" },
+            { title: "2.4 GHz 的共存", url: "topics/wifi-bluetooth/lesson-10.html" },
+            { title: "NFC：嗶一下", url: "topics/wifi-bluetooth/lesson-11.html" },
+          ],
+        },
+      ],
     }
   ]
 };
