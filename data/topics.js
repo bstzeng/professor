@@ -54322,6 +54322,57 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "high-speed-rail",
+      category: "tech",
+      title: "高鐵是怎麼跑的",
+      description:
+        "從 1964 年東海道新幹線到 2007 年台灣高鐵，時速 300 公里的列車怎麼不掉下軌道？看錐形車輪怎麼自動置中、蛇行為什麼有臨界速度、彎道為什麼要超高與大半徑；再談動力分散、集電弓與接觸線張力、再生煞車與好幾公里的煞車距離，以及車上號誌、地震偵測、隧道音爆與長鼻子、板式軌道與深夜維修。附錐形車輪、彎道超高與煞車距離互動實驗。",
+      icon: "🚄",
+      url: "topics/high-speed-rail/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/high-speed-rail/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/high-speed-rail/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜車輪與軌道",
+          courses: [
+            { title: "1964 年，子彈列車出發", url: "topics/high-speed-rail/lesson-01.html" },
+            { title: "錐形車輪", url: "topics/high-speed-rail/lesson-02.html" },
+            { title: "蛇行與臨界速度", url: "topics/high-speed-rail/lesson-03.html" },
+            { title: "彎道、超高與線形", url: "topics/high-speed-rail/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜電從哪裡來、怎麼停下來",
+          courses: [
+            { title: "動力分散", url: "topics/high-speed-rail/lesson-05.html" },
+            { title: "集電弓與接觸線", url: "topics/high-speed-rail/lesson-06.html" },
+            { title: "煞車：把動能變回電", url: "topics/high-speed-rail/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜安全與舒適",
+          courses: [
+            { title: "駕駛室號誌", url: "topics/high-speed-rail/lesson-08.html" },
+            { title: "地震來了怎麼辦", url: "topics/high-speed-rail/lesson-09.html" },
+            { title: "隧道音爆與長鼻子", url: "topics/high-speed-rail/lesson-10.html" },
+            { title: "板式軌道與維修", url: "topics/high-speed-rail/lesson-11.html" },
+          ],
+        },
+      ],
     }
   ]
 };
