@@ -53655,6 +53655,83 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "traffic-signals",
+      category: "tech",
+      title: "交通號誌機與路口設計",
+      description:
+        "路口角落那個灰色箱子裡有什麼？從 1868 年倫敦會爆炸的第一座號誌談起，打開號誌控制箱：控制器、負載開關、衝突監視器與閃光轉換繼電器、偵測器放大卡、通訊設備、電源與備援電池，以及警察面板與手控按鈕——警察怎麼控制紅綠燈、為什麼怎麼按都不會兩向同時綠燈；再看地感線圈、時相與環－屏障圖、感應控制、黃燈與全紅；最後是路口設計：32 個衝突點、左轉、渠化、視距、現代圓環、非傳統路口、行人專用時相與台灣的兩段式左轉。附控制箱拆解、訊號流程與故障模擬、時相編排、感應控制與路口衝突點計算互動實驗。",
+      icon: "🚦",
+      url: "topics/traffic-signals/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "控制箱、控制邏輯、路口設計與年表",
+          icon: "📋",
+          url: "topics/traffic-signals/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的七個互動練習",
+          icon: "🧪",
+          url: "topics/traffic-signals/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜紅綠燈的歷史",
+          courses: [
+            { title: "第一座紅綠燈", url: "topics/traffic-signals/lesson-01.html" },
+            { title: "電力號誌與三色燈", url: "topics/traffic-signals/lesson-02.html" },
+            { title: "從計時齒輪到電腦", url: "topics/traffic-signals/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜路口的控制箱",
+          courses: [
+            { title: "路邊的灰色箱子", url: "topics/traffic-signals/lesson-04.html" },
+            { title: "打開箱門", url: "topics/traffic-signals/lesson-05.html" },
+            { title: "電源與配電", url: "topics/traffic-signals/lesson-06.html" },
+            { title: "備援電池", url: "topics/traffic-signals/lesson-07.html" },
+            { title: "號誌控制器", url: "topics/traffic-signals/lesson-08.html" },
+            { title: "負載開關與燈頭", url: "topics/traffic-signals/lesson-09.html" },
+            { title: "衝突監視器與閃光", url: "topics/traffic-signals/lesson-10.html" },
+            { title: "偵測器卡與通訊", url: "topics/traffic-signals/lesson-11.html" },
+            { title: "警察面板與手控", url: "topics/traffic-signals/lesson-12.html" },
+            { title: "維修與常見故障", url: "topics/traffic-signals/lesson-13.html" },
+          ],
+        },
+        {
+          title: "模組 C｜偵測與控制邏輯",
+          courses: [
+            { title: "車輛偵測器", url: "topics/traffic-signals/lesson-14.html" },
+            { title: "時相與環－屏障圖", url: "topics/traffic-signals/lesson-15.html" },
+            { title: "感應控制", url: "topics/traffic-signals/lesson-16.html" },
+            { title: "黃燈與全紅", url: "topics/traffic-signals/lesson-17.html" },
+          ],
+        },
+        {
+          title: "模組 D｜路口設計",
+          courses: [
+            { title: "衝突點", url: "topics/traffic-signals/lesson-18.html" },
+            { title: "左轉的難題", url: "topics/traffic-signals/lesson-19.html" },
+            { title: "渠化與槽化島", url: "topics/traffic-signals/lesson-20.html" },
+            { title: "視距與轉角半徑", url: "topics/traffic-signals/lesson-21.html" },
+            { title: "現代圓環", url: "topics/traffic-signals/lesson-22.html" },
+            { title: "特殊路口", url: "topics/traffic-signals/lesson-23.html" },
+          ],
+        },
+        {
+          title: "模組 E｜行人、機車與未來",
+          courses: [
+            { title: "行人號誌", url: "topics/traffic-signals/lesson-24.html" },
+            { title: "台灣特色：機車與兩段式左轉", url: "topics/traffic-signals/lesson-25.html" },
+            { title: "未來的路口", url: "topics/traffic-signals/lesson-26.html" },
+            { title: "總覽與時間線", url: "topics/traffic-signals/lesson-27.html" },
+          ],
+        },
+      ],
     }
   ]
 };
