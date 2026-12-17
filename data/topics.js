@@ -54625,6 +54625,57 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "weather-forecasting",
+      category: "science",
+      title: "天氣預報怎麼做",
+      description:
+        "明天會不會下雨，是怎麼算出來的？從地面測站、每天兩次的探空氣球、都卜勒與雙偏極化雷達、氣象衛星談起，看數值天氣預報怎麼把大氣切成格子用超級電腦往前推；再從 1961 年勞倫茲的四捨五入理解蝴蝶效應與約兩週的預報極限、系集預報與 AI 天氣模式；最後學會讀降雨機率 70%、預報評分、預報員的工作與颱風潛勢路徑圖。附雷達回波、混沌模型與系集降雨機率互動實驗。",
+      icon: "🌦️",
+      url: "topics/weather-forecasting/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "觀測、模式與年表",
+          icon: "📋",
+          url: "topics/weather-forecasting/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/weather-forecasting/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜觀測：先知道現在",
+          courses: [
+            { title: "地面測站與探空氣球", url: "topics/weather-forecasting/lesson-01.html" },
+            { title: "氣象雷達", url: "topics/weather-forecasting/lesson-02.html" },
+            { title: "氣象衛星", url: "topics/weather-forecasting/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜用電腦算出明天",
+          courses: [
+            { title: "數值天氣預報", url: "topics/weather-forecasting/lesson-04.html" },
+            { title: "蝴蝶效應", url: "topics/weather-forecasting/lesson-05.html" },
+            { title: "系集預報", url: "topics/weather-forecasting/lesson-06.html" },
+            { title: "AI 天氣模式", url: "topics/weather-forecasting/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜讀懂預報",
+          courses: [
+            { title: "降雨機率 70% 是什麼意思", url: "topics/weather-forecasting/lesson-08.html" },
+            { title: "預報準不準？", url: "topics/weather-forecasting/lesson-09.html" },
+            { title: "預報員的工作", url: "topics/weather-forecasting/lesson-10.html" },
+            { title: "颱風的不確定性", url: "topics/weather-forecasting/lesson-11.html" },
+          ],
+        },
+      ],
     }
   ]
 };
