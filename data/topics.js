@@ -54073,6 +54073,51 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "banknotes",
+      category: "tech",
+      title: "鈔票防偽與 ATM 點鈔",
+      description:
+        "一張鈔票藏了多少祕密？從不加螢光劑的特殊紙談起，用「一摸二看三傾斜」認識凹版印刷、浮水印、開窗安全線、變色油墨、全像條、微小字與紫外線螢光；再看點鈔機與 ATM 怎麼用厚度、磁性、紅外線與影像辨識抓假鈔、影印機為什麼看到 EURion 五個小圓就拒絕複製，以及現行版新台幣與拿到假鈔時該怎麼做。附虛構示範券的檢查、機器感測與 EURion 互動實驗。",
+      icon: "💵",
+      url: "topics/banknotes/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "特徵、檢查方法與年表",
+          icon: "📋",
+          url: "topics/banknotes/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/banknotes/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜一張鈔票的防偽特徵",
+          courses: [
+            { title: "鈔票用什麼做的", url: "topics/banknotes/lesson-01.html" },
+            { title: "一摸：凹版印刷", url: "topics/banknotes/lesson-02.html" },
+            { title: "二看：浮水印與安全線", url: "topics/banknotes/lesson-03.html" },
+            { title: "三傾斜：變色油墨與全像", url: "topics/banknotes/lesson-04.html" },
+            { title: "微小字與紫外線", url: "topics/banknotes/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜新台幣、機器與 ATM",
+          courses: [
+            { title: "新台幣的防偽", url: "topics/banknotes/lesson-06.html" },
+            { title: "機器怎麼辨識鈔票", url: "topics/banknotes/lesson-07.html" },
+            { title: "EURion：讓影印機拒絕印鈔票", url: "topics/banknotes/lesson-08.html" },
+            { title: "ATM 裡面的鈔票", url: "topics/banknotes/lesson-09.html" },
+            { title: "拿到假鈔怎麼辦", url: "topics/banknotes/lesson-10.html" },
+          ],
+        },
+      ],
     }
   ]
 };
