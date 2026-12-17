@@ -53583,6 +53583,78 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "email",
+      category: "tech",
+      title: "Email 是怎麼建立、怎麼運作的",
+      description:
+        "按下「傳送」之後，信去了哪裡？從 1965 年的 CTSS MAIL 與 1971 年湯姆林森選用的 @ 談起，看 Email 地址的結構、註冊信箱與用自己的網域時發生了什麼、DNS 的 MX 紀錄；跟著一封信走過 MUA、MSA、MTA、MDA，看懂 SMTP 對話、信封與信紙、POP3 與 IMAP、退信代碼；再拆開信件標頭、MIME 與 Base64；最後是垃圾信、SPF、DKIM、DMARC、釣魚信與加密。附郵件旅程、SMTP 對話模擬、寄件網域驗證判定與釣魚信辨識互動練習。",
+      icon: "📧",
+      url: "topics/email/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "協定、埠號、代碼與年表",
+          icon: "📋",
+          url: "topics/email/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/email/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜Email 的誕生",
+          courses: [
+            { title: "在網路之前的郵件", url: "topics/email/lesson-01.html" },
+            { title: "@ 的誕生", url: "topics/email/lesson-02.html" },
+            { title: "從 ARPANET 到每個人", url: "topics/email/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜地址、帳號與網域",
+          courses: [
+            { title: "Email 地址的結構", url: "topics/email/lesson-04.html" },
+            { title: "建立一個信箱帳號", url: "topics/email/lesson-05.html" },
+            { title: "用自己的網域收信", url: "topics/email/lesson-06.html" },
+            { title: "DNS 與 MX 紀錄", url: "topics/email/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜一封信的旅程",
+          courses: [
+            { title: "郵件系統的四個角色", url: "topics/email/lesson-08.html" },
+            { title: "SMTP 對話", url: "topics/email/lesson-09.html" },
+            { title: "信封與信紙", url: "topics/email/lesson-10.html" },
+            { title: "收信：POP3 與 IMAP", url: "topics/email/lesson-11.html" },
+            { title: "退信", url: "topics/email/lesson-12.html" },
+          ],
+        },
+        {
+          title: "模組 D｜信的內容",
+          courses: [
+            { title: "信件標頭", url: "topics/email/lesson-13.html" },
+            { title: "MIME：附件與中文", url: "topics/email/lesson-14.html" },
+            { title: "Base64", url: "topics/email/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 E｜垃圾信、偽造與安全",
+          courses: [
+            { title: "垃圾信", url: "topics/email/lesson-16.html" },
+            { title: "SPF", url: "topics/email/lesson-17.html" },
+            { title: "DKIM", url: "topics/email/lesson-18.html" },
+            { title: "DMARC", url: "topics/email/lesson-19.html" },
+            { title: "釣魚信", url: "topics/email/lesson-20.html" },
+            { title: "加密：TLS 與 PGP", url: "topics/email/lesson-21.html" },
+            { title: "總覽與時間線", url: "topics/email/lesson-22.html" },
+          ],
+        },
+      ],
     }
   ]
 };
