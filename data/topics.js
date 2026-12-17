@@ -54676,6 +54676,56 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "desalination",
+      category: "tech",
+      title: "海水淡化",
+      description:
+        "海水有 3.5% 的鹽，為什麼不能喝、又怎麼變成自來水？從滲透與約 27 bar 的滲透壓談起，看逆滲透廠怎麼用高壓泵、膜管與能量回收裝置把耗電從 1970 年的 20～30 度降到約 3 度；再看多級閃蒸怎麼讓熱鹽水在低壓下一級級沸騰、重複利用熱量；最後算算每度水的能源成本、濃鹽水的去向、澎湖金門等台灣離島的海水淡化，以及未來的方向。附逆滲透壓力、多級閃蒸與能源成本互動實驗。",
+      icon: "🌊",
+      url: "topics/desalination/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/desalination/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/desalination/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜為什麼要淡化海水",
+          courses: [
+            { title: "滿滿的水卻不能喝", url: "topics/desalination/lesson-01.html" },
+            { title: "誰在靠海水淡化", url: "topics/desalination/lesson-02.html" },
+          ],
+        },
+        {
+          title: "模組 B｜兩種淡化方法",
+          courses: [
+            { title: "滲透與逆滲透", url: "topics/desalination/lesson-03.html" },
+            { title: "逆滲透廠的一天", url: "topics/desalination/lesson-04.html" },
+            { title: "能量回收", url: "topics/desalination/lesson-05.html" },
+            { title: "多級閃蒸", url: "topics/desalination/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 C｜代價與取捨",
+          courses: [
+            { title: "一度水要花多少電", url: "topics/desalination/lesson-07.html" },
+            { title: "濃鹽水去哪裡", url: "topics/desalination/lesson-08.html" },
+            { title: "台灣的海水淡化", url: "topics/desalination/lesson-09.html" },
+            { title: "未來的淡水", url: "topics/desalination/lesson-10.html" },
+          ],
+        },
+      ],
     }
   ]
 };
