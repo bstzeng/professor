@@ -54373,6 +54373,56 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "speakers-headphones",
+      category: "tech",
+      title: "耳機、喇叭與降噪",
+      description:
+        "喇叭裡的音圈怎麼把電流變成空氣的疏密波？從 1925 年的動圈喇叭專利談起，看低音為什麼需要大單體、分音器與箱體在做什麼、頻率響應怎麼決定耳機的「個性」；再認識動圈、電容與駐極體麥克風、各種耳機戴法、藍牙的壓縮與延遲，最後學主動降噪怎麼用反相聲波抵消低頻噪音、通透模式，以及 85 分貝與 3 dB 交換率的聽力保護。附動圈單體、頻率響應與反相降噪互動實驗。",
+      icon: "🎧",
+      url: "topics/speakers-headphones/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "原理、數據與年表",
+          icon: "📋",
+          url: "topics/speakers-headphones/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/speakers-headphones/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜喇叭怎麼發出聲音",
+          courses: [
+            { title: "動圈單體", url: "topics/speakers-headphones/lesson-01.html" },
+            { title: "大單體、小單體與分音器", url: "topics/speakers-headphones/lesson-02.html" },
+            { title: "箱體與頻率響應", url: "topics/speakers-headphones/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜麥克風、耳機與藍牙",
+          courses: [
+            { title: "麥克風：反過來的喇叭", url: "topics/speakers-headphones/lesson-04.html" },
+            { title: "入耳、耳罩、開放式與骨傳導", url: "topics/speakers-headphones/lesson-05.html" },
+            { title: "藍牙耳機：壓縮與延遲", url: "topics/speakers-headphones/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 C｜降噪與保護聽力",
+          courses: [
+            { title: "被動隔音", url: "topics/speakers-headphones/lesson-07.html" },
+            { title: "主動降噪：反相抵消", url: "topics/speakers-headphones/lesson-08.html" },
+            { title: "通透模式", url: "topics/speakers-headphones/lesson-09.html" },
+            { title: "保護你的耳朵", url: "topics/speakers-headphones/lesson-10.html" },
+          ],
+        },
+      ],
     }
   ]
 };
