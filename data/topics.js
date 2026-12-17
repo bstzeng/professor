@@ -53301,6 +53301,360 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "approach-charts",
+      category: "tech",
+      title: "怎麼看飛機進場圖：STAR、ILS 與儀器進場",
+      description:
+        "飛機在雲裡、霧裡怎麼找到跑道？以虛構的示範機場讀懂儀器進場圖：STAR 與進場的五個航段、圖面版面、精確與非精確進場；ILS 的左右定位台與滑降台、CAT I 到 CAT III、VOR／NDB 與衛星 LPV 進場、PAPI 燈；平面圖、剖面圖、最低標準與等待航線；重飛、穩定進場、自動降落與目視進場，以及雷達引導、進場簡報與韓亞 214 等事故教訓。附示範進場圖、ILS 儀表、下滑道計算與 PAPI 互動實驗。僅供教學，不可用於實際飛航。",
+      icon: "🛬",
+      url: "topics/approach-charts/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "名詞、等級與數字",
+          icon: "📋",
+          url: "topics/approach-charts/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/approach-charts/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜從航路到跑道",
+          courses: [
+            { title: "進場的五個航段", url: "topics/approach-charts/lesson-01.html" },
+            { title: "STAR：到場航線", url: "topics/approach-charts/lesson-02.html" },
+            { title: "進場圖的版面", url: "topics/approach-charts/lesson-03.html" },
+            { title: "三種進場", url: "topics/approach-charts/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜導航系統",
+          courses: [
+            { title: "ILS：兩道看不見的光束", url: "topics/approach-charts/lesson-05.html" },
+            { title: "ILS 的等級", url: "topics/approach-charts/lesson-06.html" },
+            { title: "VOR 與 NDB 進場", url: "topics/approach-charts/lesson-07.html" },
+            { title: "RNAV 與衛星進場", url: "topics/approach-charts/lesson-08.html" },
+            { title: "進場燈光與 PAPI", url: "topics/approach-charts/lesson-09.html" },
+          ],
+        },
+        {
+          title: "模組 C｜讀懂圖面",
+          courses: [
+            { title: "平面圖", url: "topics/approach-charts/lesson-10.html" },
+            { title: "剖面圖", url: "topics/approach-charts/lesson-11.html" },
+            { title: "最低標準", url: "topics/approach-charts/lesson-12.html" },
+            { title: "等待航線", url: "topics/approach-charts/lesson-13.html" },
+            { title: "逐段讀一遍", url: "topics/approach-charts/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 D｜天氣與失敗",
+          courses: [
+            { title: "重飛", url: "topics/approach-charts/lesson-15.html" },
+            { title: "穩定進場與側風", url: "topics/approach-charts/lesson-16.html" },
+            { title: "低能見度與自動降落", url: "topics/approach-charts/lesson-17.html" },
+            { title: "目視進場與盤旋進場", url: "topics/approach-charts/lesson-18.html" },
+          ],
+        },
+        {
+          title: "模組 E｜實戰與總覽",
+          courses: [
+            { title: "雷達引導與進場許可", url: "topics/approach-charts/lesson-19.html" },
+            { title: "進場簡報", url: "topics/approach-charts/lesson-20.html" },
+            { title: "事故的教訓", url: "topics/approach-charts/lesson-21.html" },
+            { title: "總覽與時間線", url: "topics/approach-charts/lesson-22.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "aviation-weather",
+      category: "science",
+      title: "怎麼看航空天氣報告：METAR 與 TAF",
+      description:
+        "「RCTP 150800Z 05012KT 9999 FEW020 24/18 Q1018」是什麼意思？從 1968 年開始國際使用的 METAR 談起，逐欄解碼機場代碼與 UTC 時間、風與陣風、能見度與跑道視程、天氣現象代碼、雲量與雲幕、溫度露點與高度表設定、趨勢與備註；讀懂 TAF 機場預報的 FM、BECMG、TEMPO、PROB；再用天氣做決定：飛行類別、側風、密度高度、SIGMET 與風切。附 METAR 解碼器（可貼上自己的報告）、TAF 時間軸、側風計算與飛行類別互動實驗。",
+      icon: "🌦️",
+      url: "topics/aviation-weather/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "METAR／TAF 代碼",
+          icon: "📋",
+          url: "topics/aviation-weather/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/aviation-weather/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜為什麼需要航空天氣報告",
+          courses: [
+            { title: "天氣與飛行安全", url: "topics/aviation-weather/lesson-01.html" },
+            { title: "METAR 的標準與歷史", url: "topics/aviation-weather/lesson-02.html" },
+            { title: "觀測從哪裡來", url: "topics/aviation-weather/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜逐欄解碼 METAR",
+          courses: [
+            { title: "站名與時間", url: "topics/aviation-weather/lesson-04.html" },
+            { title: "風", url: "topics/aviation-weather/lesson-05.html" },
+            { title: "能見度、跑道視程與 CAVOK", url: "topics/aviation-weather/lesson-06.html" },
+            { title: "天氣現象代碼", url: "topics/aviation-weather/lesson-07.html" },
+            { title: "雲與雲幕", url: "topics/aviation-weather/lesson-08.html" },
+            { title: "溫度、露點與氣壓", url: "topics/aviation-weather/lesson-09.html" },
+            { title: "趨勢與備註", url: "topics/aviation-weather/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 C｜TAF 機場預報",
+          courses: [
+            { title: "TAF 的結構", url: "topics/aviation-weather/lesson-11.html" },
+            { title: "變化群組", url: "topics/aviation-weather/lesson-12.html" },
+            { title: "實例練習", url: "topics/aviation-weather/lesson-13.html" },
+          ],
+        },
+        {
+          title: "模組 D｜用天氣做決定",
+          courses: [
+            { title: "飛行類別", url: "topics/aviation-weather/lesson-14.html" },
+            { title: "側風", url: "topics/aviation-weather/lesson-15.html" },
+            { title: "密度高度", url: "topics/aviation-weather/lesson-16.html" },
+            { title: "SIGMET 與重要天氣", url: "topics/aviation-weather/lesson-17.html" },
+            { title: "風切與雷雨", url: "topics/aviation-weather/lesson-18.html" },
+          ],
+        },
+        {
+          title: "模組 E｜實戰與總覽",
+          courses: [
+            { title: "台灣機場練習", url: "topics/aviation-weather/lesson-19.html" },
+            { title: "總覽與時間線", url: "topics/aviation-weather/lesson-20.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "speed-enforcement",
+      category: "tech",
+      title: "測速照相、雷達測速與酒測器",
+      description:
+        "路邊的灰盒子怎麼知道你開多快？從 1958 年的 Gatsometer 談起：雷達測速的都卜勒效應與 v ＝ Δf/f × c/2、X／K／Ka 頻段與餘弦效應、雷射測速的光脈衝計時、路面下的地感線圈、為什麼要拍兩張照片、區間測速與車牌辨識背後的均值定理、闖紅燈照相與研究成效；再看酒測器：酒精的吸收分布代謝、Widmark 公式、血液與呼氣的換算、燃料電池與紅外線原理、口腔殘留酒精。附都卜勒雷達、區間測速、餘弦效應與血液酒精濃度估算互動實驗。",
+      icon: "📸",
+      url: "topics/speed-enforcement/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "公式、數據與年表",
+          icon: "📋",
+          url: "topics/speed-enforcement/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/speed-enforcement/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜為什麼要測速、怎麼量速度",
+          courses: [
+            { title: "速度與事故", url: "topics/speed-enforcement/lesson-01.html" },
+            { title: "量速度的方法總覽", url: "topics/speed-enforcement/lesson-02.html" },
+            { title: "測速照相的歷史", url: "topics/speed-enforcement/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜雷達測速",
+          courses: [
+            { title: "都卜勒效應", url: "topics/speed-enforcement/lesson-04.html" },
+            { title: "雷達測速槍怎麼算車速", url: "topics/speed-enforcement/lesson-05.html" },
+            { title: "頻段與餘弦效應", url: "topics/speed-enforcement/lesson-06.html" },
+            { title: "雷達偵測器與干擾器", url: "topics/speed-enforcement/lesson-07.html" },
+            { title: "小結：雷達的優缺點", url: "topics/speed-enforcement/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜雷射、感測器與固定式照相",
+          courses: [
+            { title: "雷射測速", url: "topics/speed-enforcement/lesson-09.html" },
+            { title: "地感線圈與壓電感測器", url: "topics/speed-enforcement/lesson-10.html" },
+            { title: "為什麼拍兩張照片", url: "topics/speed-enforcement/lesson-11.html" },
+            { title: "區間測速與車牌辨識", url: "topics/speed-enforcement/lesson-12.html" },
+          ],
+        },
+        {
+          title: "模組 D｜闖紅燈照相與效果",
+          courses: [
+            { title: "闖紅燈照相", url: "topics/speed-enforcement/lesson-13.html" },
+            { title: "測速照相有用嗎", url: "topics/speed-enforcement/lesson-14.html" },
+          ],
+        },
+        {
+          title: "模組 E｜酒測器",
+          courses: [
+            { title: "酒精在身體裡的旅程", url: "topics/speed-enforcement/lesson-15.html" },
+            { title: "Widmark 公式", url: "topics/speed-enforcement/lesson-16.html" },
+            { title: "從呼氣量到血液濃度", url: "topics/speed-enforcement/lesson-17.html" },
+            { title: "酒測器怎麼量", url: "topics/speed-enforcement/lesson-18.html" },
+            { title: "誤差與口腔殘留酒精", url: "topics/speed-enforcement/lesson-19.html" },
+            { title: "總覽與時間線", url: "topics/speed-enforcement/lesson-20.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "printers",
+      category: "tech",
+      title: "印表機是怎麼印出來的",
+      description:
+        "按下列印之後發生了什麼？從撞擊式的點陣與菊輪談起，看噴墨的熱泡式與壓電式怎麼噴出一兆分之一公升的墨滴、為什麼印表機便宜墨水貴；再從卡爾森 1938 年的「10-22-38 ASTORIA」到雷射印表機的充電、曝光、顯影、轉印、定影、清潔，以及收據為什麼會褪色；接著是半色調網點、CMYK 為什麼要加黑、彩色印表機的黃色追蹤點、PostScript 與 3D 列印。附雷射列印步驟動畫、噴墨噴頭、半色調網點與 CMYK 混色互動實驗。",
+      icon: "🖨️",
+      url: "topics/printers/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "原理、數據與年表",
+          icon: "📋",
+          url: "topics/printers/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/printers/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜印表機的家族",
+          courses: [
+            { title: "從印刷機到印表機", url: "topics/printers/lesson-01.html" },
+            { title: "撞擊式：點陣與菊輪", url: "topics/printers/lesson-02.html" },
+            { title: "點、dpi 與解析度", url: "topics/printers/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜噴墨印表機",
+          courses: [
+            { title: "噴墨的原理", url: "topics/printers/lesson-04.html" },
+            { title: "熱泡式噴墨", url: "topics/printers/lesson-05.html" },
+            { title: "壓電式噴墨", url: "topics/printers/lesson-06.html" },
+            { title: "墨水與商業模式", url: "topics/printers/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜影印機與雷射印表機",
+          courses: [
+            { title: "靜電複印的發明", url: "topics/printers/lesson-08.html" },
+            { title: "雷射印表機的誕生", url: "topics/printers/lesson-09.html" },
+            { title: "雷射列印的七個步驟", url: "topics/printers/lesson-10.html" },
+            { title: "碳粉與定影", url: "topics/printers/lesson-11.html" },
+            { title: "熱感應印表機", url: "topics/printers/lesson-12.html" },
+          ],
+        },
+        {
+          title: "模組 D｜顏色與影像",
+          courses: [
+            { title: "半色調", url: "topics/printers/lesson-13.html" },
+            { title: "調幅與調頻網點", url: "topics/printers/lesson-14.html" },
+            { title: "CMYK 四色", url: "topics/printers/lesson-15.html" },
+            { title: "黃色追蹤點", url: "topics/printers/lesson-16.html" },
+          ],
+        },
+        {
+          title: "模組 E｜頁面語言、3D 列印與總覽",
+          courses: [
+            { title: "頁面描述語言", url: "topics/printers/lesson-17.html" },
+            { title: "3D 列印", url: "topics/printers/lesson-18.html" },
+            { title: "怎麼選印表機", url: "topics/printers/lesson-19.html" },
+            { title: "總覽與時間線", url: "topics/printers/lesson-20.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "email",
+      category: "tech",
+      title: "Email 是怎麼建立、怎麼運作的",
+      description:
+        "按下「傳送」之後，信去了哪裡？從 1965 年的 CTSS MAIL 與 1971 年湯姆林森選用的 @ 談起，看 Email 地址的結構、註冊信箱與用自己的網域時發生了什麼、DNS 的 MX 紀錄；跟著一封信走過 MUA、MSA、MTA、MDA，看懂 SMTP 對話、信封與信紙、POP3 與 IMAP、退信代碼；再拆開信件標頭、MIME 與 Base64；最後是垃圾信、SPF、DKIM、DMARC、釣魚信與加密。附郵件旅程、SMTP 對話模擬、寄件網域驗證判定與釣魚信辨識互動練習。",
+      icon: "📧",
+      url: "topics/email/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "協定、埠號、代碼與年表",
+          icon: "📋",
+          url: "topics/email/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/email/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜Email 的誕生",
+          courses: [
+            { title: "在網路之前的郵件", url: "topics/email/lesson-01.html" },
+            { title: "@ 的誕生", url: "topics/email/lesson-02.html" },
+            { title: "從 ARPANET 到每個人", url: "topics/email/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜地址、帳號與網域",
+          courses: [
+            { title: "Email 地址的結構", url: "topics/email/lesson-04.html" },
+            { title: "建立一個信箱帳號", url: "topics/email/lesson-05.html" },
+            { title: "用自己的網域收信", url: "topics/email/lesson-06.html" },
+            { title: "DNS 與 MX 紀錄", url: "topics/email/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜一封信的旅程",
+          courses: [
+            { title: "郵件系統的四個角色", url: "topics/email/lesson-08.html" },
+            { title: "SMTP 對話", url: "topics/email/lesson-09.html" },
+            { title: "信封與信紙", url: "topics/email/lesson-10.html" },
+            { title: "收信：POP3 與 IMAP", url: "topics/email/lesson-11.html" },
+            { title: "退信", url: "topics/email/lesson-12.html" },
+          ],
+        },
+        {
+          title: "模組 D｜信的內容",
+          courses: [
+            { title: "信件標頭", url: "topics/email/lesson-13.html" },
+            { title: "MIME：附件與中文", url: "topics/email/lesson-14.html" },
+            { title: "Base64", url: "topics/email/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 E｜垃圾信、偽造與安全",
+          courses: [
+            { title: "垃圾信", url: "topics/email/lesson-16.html" },
+            { title: "SPF", url: "topics/email/lesson-17.html" },
+            { title: "DKIM", url: "topics/email/lesson-18.html" },
+            { title: "DMARC", url: "topics/email/lesson-19.html" },
+            { title: "釣魚信", url: "topics/email/lesson-20.html" },
+            { title: "加密：TLS 與 PGP", url: "topics/email/lesson-21.html" },
+            { title: "總覽與時間線", url: "topics/email/lesson-22.html" },
+          ],
+        },
+      ],
     }
   ]
 };
