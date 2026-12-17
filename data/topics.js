@@ -53978,6 +53978,50 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "vending-claw",
+      category: "tech",
+      title: "自動販賣機與夾娃娃機",
+      description:
+        "投一枚硬幣進去，販賣機怎麼知道它是真的？從一世紀希羅的聖水機、1883 年倫敦的明信片機談到日本每 23 人一台，看硬幣辨識器怎麼量直徑、重量與電磁特徵，紙鈔辨識器怎麼用紫外線，螺旋貨道與掉落感測器怎麼出貨；再看夾娃娃機從 1926 年的 Erie Digger 到台灣一萬家店，爪力與保證取物怎麼運作，用機率算出一隻娃娃平均要花多少錢，以及讓人停不下來的心理。附硬幣辨識、螺旋貨道與夾娃娃期望值互動實驗。",
+      icon: "🧸",
+      url: "topics/vending-claw/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "辨識、出貨、機率與年表",
+          icon: "📋",
+          url: "topics/vending-claw/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/vending-claw/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜自動販賣機",
+          courses: [
+            { title: "從聖水機到明信片", url: "topics/vending-claw/lesson-01.html" },
+            { title: "硬幣怎麼被辨識", url: "topics/vending-claw/lesson-02.html" },
+            { title: "紙鈔辨識", url: "topics/vending-claw/lesson-03.html" },
+            { title: "商品怎麼出來", url: "topics/vending-claw/lesson-04.html" },
+            { title: "冷熱、電子支付與聯網", url: "topics/vending-claw/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜夾娃娃機",
+          courses: [
+            { title: "夾娃娃機的歷史", url: "topics/vending-claw/lesson-06.html" },
+            { title: "爪力與保證取物", url: "topics/vending-claw/lesson-07.html" },
+            { title: "期望值：平均要花多少", url: "topics/vending-claw/lesson-08.html" },
+            { title: "為什麼停不下來", url: "topics/vending-claw/lesson-09.html" },
+          ],
+        },
+      ],
     }
   ]
 };
