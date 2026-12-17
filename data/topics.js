@@ -54271,6 +54271,57 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "roads-pavement",
+      category: "tech",
+      title: "道路是怎麼鋪的",
+      description:
+        "每天走的路，下面其實有面層、基層、底層和路基好幾層。從瀝青與混凝土的差別、路拱與排水，看坑洞為什麼需要「水＋車」，以及 1950 年代 AASHO 道路試驗得出的四次方定律：軸重加倍、損傷 16 倍；再談補坑與刨鋪、標線裡的玻璃珠為什麼晚上會亮、雨夜為什麼標線會消失、透水鋪面、減速丘與人孔蓋。附路面分層、軸重損傷與玻璃珠反光互動實驗。",
+      icon: "🛣️",
+      url: "topics/roads-pavement/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "分層、損壞、標線與年表",
+          icon: "📋",
+          url: "topics/roads-pavement/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/roads-pavement/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜一條路的剖面",
+          courses: [
+            { title: "切開一條路", url: "topics/roads-pavement/lesson-01.html" },
+            { title: "瀝青還是混凝土", url: "topics/roads-pavement/lesson-02.html" },
+            { title: "路拱與排水", url: "topics/roads-pavement/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜路為什麼會壞",
+          courses: [
+            { title: "坑洞是怎麼來的", url: "topics/roads-pavement/lesson-04.html" },
+            { title: "四次方定律", url: "topics/roads-pavement/lesson-05.html" },
+            { title: "車轍、龜裂與老化", url: "topics/roads-pavement/lesson-06.html" },
+            { title: "補坑、刨鋪與重建", url: "topics/roads-pavement/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜路面上的小設計",
+          courses: [
+            { title: "會發光的標線", url: "topics/roads-pavement/lesson-08.html" },
+            { title: "雨夜與反光道釘", url: "topics/roads-pavement/lesson-09.html" },
+            { title: "透水鋪面", url: "topics/roads-pavement/lesson-10.html" },
+            { title: "減速丘與人孔蓋", url: "topics/roads-pavement/lesson-11.html" },
+          ],
+        },
+      ],
     }
   ]
 };
