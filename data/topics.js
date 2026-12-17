@@ -53732,6 +53732,57 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "rail-crossings",
+      category: "tech",
+      title: "平交道與鐵路號誌",
+      description:
+        "火車還在一公里外，平交道怎麼知道它要來？從 1872 年魯賓遜「斷電＝有車」的故障安全軌道電路、計軸器，看平交道的燈、鈴與遮斷桿怎麼依序動作、卡在平交道時要怎麼做；再看鐵路怎麼用閉塞區間把列車隔開、黃燈為什麼代表「下一個是紅燈」、聯鎖怎麼讓衝突的進路不可能同時開放，以及 ATP 與立體化。附平交道警報、閉塞號誌與聯鎖面板互動實驗。",
+      icon: "🚂",
+      url: "topics/rail-crossings/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "設備、規則與年表",
+          icon: "📋",
+          url: "topics/rail-crossings/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/rail-crossings/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜平交道",
+          courses: [
+            { title: "平交道有哪些設備", url: "topics/rail-crossings/lesson-01.html" },
+            { title: "列車怎麼「通知」平交道", url: "topics/rail-crossings/lesson-02.html" },
+            { title: "警報要多早開始響", url: "topics/rail-crossings/lesson-03.html" },
+            { title: "卡在平交道怎麼辦", url: "topics/rail-crossings/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜鐵路號誌",
+          courses: [
+            { title: "閉塞：一段軌道只能有一列車", url: "topics/rail-crossings/lesson-05.html" },
+            { title: "號誌燈怎麼看", url: "topics/rail-crossings/lesson-06.html" },
+            { title: "道岔與聯鎖", url: "topics/rail-crossings/lesson-07.html" },
+            { title: "ATP 與 ATS：司機看錯也不會撞", url: "topics/rail-crossings/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜事故與消除平交道",
+          courses: [
+            { title: "平交道事故", url: "topics/rail-crossings/lesson-09.html" },
+            { title: "立體化：讓平交道消失", url: "topics/rail-crossings/lesson-10.html" },
+            { title: "總覽與時間線", url: "topics/rail-crossings/lesson-11.html" },
+          ],
+        },
+      ],
     }
   ]
 };
