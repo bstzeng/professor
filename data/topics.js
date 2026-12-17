@@ -54423,6 +54423,56 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "fireworks",
+      category: "tech",
+      title: "煙火為什麼有顏色",
+      description:
+        "從宋朝的爆竹到今天的煙火秀：黑火藥的硝石、木炭與硫各扮演什麼角色，為什麼封起來才會響；鍶紅、鋇綠、鈉黃、銅藍——電子在能階之間跳動，讓每種元素有自己的光譜指紋，而藍色為什麼最難做；再拆開一顆煙火彈，看發射藥、延時導火線、星與開花藥怎麼在最高點開出牡丹、柳與環，以及鹽水蜂炮與煙火的空氣代價。附元素光譜、煙火彈設計與升空延時互動實驗。",
+      icon: "🎆",
+      url: "topics/fireworks/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "火藥、顏色與年表",
+          icon: "📋",
+          url: "topics/fireworks/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/fireworks/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜火藥",
+          courses: [
+            { title: "從爆竹到煙火", url: "topics/fireworks/lesson-01.html" },
+            { title: "黑火藥：自帶氧氣的燃料", url: "topics/fireworks/lesson-02.html" },
+            { title: "爆燃與爆轟", url: "topics/fireworks/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜顏色從哪裡來",
+          courses: [
+            { title: "焰色：元素的指紋", url: "topics/fireworks/lesson-04.html" },
+            { title: "為什麼是這些顏色", url: "topics/fireworks/lesson-05.html" },
+            { title: "藍色為什麼最難", url: "topics/fireworks/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 C｜一顆煙火彈的旅程",
+          courses: [
+            { title: "煙火彈的構造", url: "topics/fireworks/lesson-07.html" },
+            { title: "升空與開花", url: "topics/fireworks/lesson-08.html" },
+            { title: "鹽水蜂炮", url: "topics/fireworks/lesson-09.html" },
+            { title: "煙火之後：空氣與噪音", url: "topics/fireworks/lesson-10.html" },
+          ],
+        },
+      ],
     }
   ]
 };
