@@ -53513,6 +53513,76 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "printers",
+      category: "tech",
+      title: "印表機是怎麼印出來的",
+      description:
+        "按下列印之後發生了什麼？從撞擊式的點陣與菊輪談起，看噴墨的熱泡式與壓電式怎麼噴出一兆分之一公升的墨滴、為什麼印表機便宜墨水貴；再從卡爾森 1938 年的「10-22-38 ASTORIA」到雷射印表機的充電、曝光、顯影、轉印、定影、清潔，以及收據為什麼會褪色；接著是半色調網點、CMYK 為什麼要加黑、彩色印表機的黃色追蹤點、PostScript 與 3D 列印。附雷射列印步驟動畫、噴墨噴頭、半色調網點與 CMYK 混色互動實驗。",
+      icon: "🖨️",
+      url: "topics/printers/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "原理、數據與年表",
+          icon: "📋",
+          url: "topics/printers/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/printers/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜印表機的家族",
+          courses: [
+            { title: "從印刷機到印表機", url: "topics/printers/lesson-01.html" },
+            { title: "撞擊式：點陣與菊輪", url: "topics/printers/lesson-02.html" },
+            { title: "點、dpi 與解析度", url: "topics/printers/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜噴墨印表機",
+          courses: [
+            { title: "噴墨的原理", url: "topics/printers/lesson-04.html" },
+            { title: "熱泡式噴墨", url: "topics/printers/lesson-05.html" },
+            { title: "壓電式噴墨", url: "topics/printers/lesson-06.html" },
+            { title: "墨水與商業模式", url: "topics/printers/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜影印機與雷射印表機",
+          courses: [
+            { title: "靜電複印的發明", url: "topics/printers/lesson-08.html" },
+            { title: "雷射印表機的誕生", url: "topics/printers/lesson-09.html" },
+            { title: "雷射列印的七個步驟", url: "topics/printers/lesson-10.html" },
+            { title: "碳粉與定影", url: "topics/printers/lesson-11.html" },
+            { title: "熱感應印表機", url: "topics/printers/lesson-12.html" },
+          ],
+        },
+        {
+          title: "模組 D｜顏色與影像",
+          courses: [
+            { title: "半色調", url: "topics/printers/lesson-13.html" },
+            { title: "調幅與調頻網點", url: "topics/printers/lesson-14.html" },
+            { title: "CMYK 四色", url: "topics/printers/lesson-15.html" },
+            { title: "黃色追蹤點", url: "topics/printers/lesson-16.html" },
+          ],
+        },
+        {
+          title: "模組 E｜頁面語言、3D 列印與總覽",
+          courses: [
+            { title: "頁面描述語言", url: "topics/printers/lesson-17.html" },
+            { title: "3D 列印", url: "topics/printers/lesson-18.html" },
+            { title: "怎麼選印表機", url: "topics/printers/lesson-19.html" },
+            { title: "總覽與時間線", url: "topics/printers/lesson-20.html" },
+          ],
+        },
+      ],
     }
   ]
 };
