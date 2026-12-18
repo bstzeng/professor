@@ -13,7 +13,7 @@ JS = r"""
     NM.forEach(function (n, j) { us.push(slider(root, n, 0, 100, 1, M[j], function (v) { return v + '%'; }, 'm' + j, function (v) { M[j] = v; draw(); })); });
     function draw() { var T = M.reduce(function (a, b) { return a + b; }, 0), pitch = (M[2] + M[3]) - (M[0] + M[1]), roll = (M[0] + M[2]) - (M[1] + M[3]), yaw = (M[1] + M[2]) - (M[0] + M[3]), o = '', cx = 160, cy = 135;
       o += ln(cx - 70, cy - 70, cx + 70, cy + 70, '#546e7a', 8) + ln(cx + 70, cy - 70, cx - 70, cy + 70, '#546e7a', 8) + rc(cx - 22, cy - 22, 44, 44, '#37474f', '', 8) + pa('M ' + (cx - 8) + ' ' + (cy - 30) + ' L ' + cx + ' ' + (cy - 42) + ' L ' + (cx + 8) + ' ' + (cy - 30) + ' Z', RD, 1, RD) + tx(cx, cy - 46, '機頭', 9, RD);
-      POS.forEach(function (p, j) { var x = cx + p[0] * 70, y = cy + p[1] * 70, r = 18 + M[j] * 0.22; o += ci(x, y, r, DIR[j] > 0 ? 'rgba(58,110,165,0.25)' : 'rgba(217,130,43,0.25)', DIR[j] > 0 ? BL : OR, 2) + tx(x, y + 4, M[j] + '%', 10, 'var(--text)') + pa('M ' + (x + r * 0.7) + ' ' + (y - r * 0.7) + ' a ' + r + ' ' + r + ' 0 0 ' + (DIR[j] > 0 ? 1 : 0) + ' ' + (DIR[j] > 0 ? 1 : -1) * r * 0.3 + ' ' + r * 0.4, DIR[j] > 0 ? BL : OR, 1.5); });
+      POS.forEach(function (p, j) { var x = cx + p[0] * 70, y = cy + p[1] * 70, r = 18 + M[j] * 0.22; o += ci(x, y, r, DIR[j] > 0 ? '#dbe7f3' : '#f8e3cc', DIR[j] > 0 ? BL : OR, 2) + tx(x, y + 4, M[j] + '%', 10, 'var(--text)') + pa('M ' + (x + r * 0.7) + ' ' + (y - r * 0.7) + ' a ' + r + ' ' + r + ' 0 0 ' + (DIR[j] > 0 ? 1 : 0) + ' ' + (DIR[j] > 0 ? 1 : -1) * r * 0.3 + ' ' + r * 0.4, DIR[j] > 0 ? BL : OR, 1.5); });
       var acts = [];
       var up = T - 200; acts.push(Math.abs(up) < 10 ? '高度維持' : up > 0 ? '<b>上升</b>' : '<b>下降</b>');
       if (pitch > 8) acts.push('機頭下壓 → <b>往前飛</b>'); else if (pitch < -8) acts.push('機頭上仰 → <b>往後飛</b>');
@@ -29,7 +29,7 @@ JS = r"""
 
   /* 2. PID 控制高度 */
   function initPid(root, cfg) { head(root, cfg.q);
-    var KP = 2, KI = 0, KD = 0, us = [], PR = [[2, 0, 0], [2, 0, 1.5], [2, 0.8, 1.5]];
+    var KP = 2, KI = 0, KD = 0, us = [], PR = [[2, 0, 0], [2, 0, 1.5], [2, 0.5, 2.5]];
     var view = el('div'); root.appendChild(view);
     presets(root, ['只有 P', 'P＋D', 'P＋I＋D'], function (i) { var p = PR[clamp(i, 0, 2)]; KP = p[0]; KI = p[1]; KD = p[2]; setS(root, 'p', KP); setS(root, 'i', KI); setS(root, 'd', KD); us.forEach(function (u) { u(); }); });
     var inf = info(root);

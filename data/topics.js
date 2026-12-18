@@ -54980,6 +54980,57 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "drones-helicopters",
+      category: "tech",
+      title: "無人機與直升機",
+      description:
+        "直升機怎麼在空中停住？從 1936 年第一架實用直升機談起，看尾槳怎麼抵消反扭力、總距與週期變距怎麼控制升降與方向、引擎熄火時怎麼靠自轉安全降落；再看四軸無人機怎麼只靠四顆馬達的轉速前進轉彎、飛控與陀螺儀加速度計怎麼每秒修正上千次、PID 控制的比例積分微分、電池為什麼不是越大越好；最後談航拍農業巡檢與火星上的機智號、台灣的無人機規定與禁航區，以及未來的空中交通。附四軸馬達、PID 控制與電池續航互動實驗。",
+      icon: "🚁",
+      url: "topics/drones-helicopters/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/drones-helicopters/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/drones-helicopters/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜直升機怎麼飛",
+          courses: [
+            { title: "垂直起降的夢想", url: "topics/drones-helicopters/lesson-01.html" },
+            { title: "尾槳與反扭力", url: "topics/drones-helicopters/lesson-02.html" },
+            { title: "總距與週期變距", url: "topics/drones-helicopters/lesson-03.html" },
+            { title: "引擎熄火怎麼辦", url: "topics/drones-helicopters/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜四軸無人機",
+          courses: [
+            { title: "只靠轉速控制一切", url: "topics/drones-helicopters/lesson-05.html" },
+            { title: "飛控與感測器", url: "topics/drones-helicopters/lesson-06.html" },
+            { title: "PID 控制", url: "topics/drones-helicopters/lesson-07.html" },
+            { title: "電池與續航", url: "topics/drones-helicopters/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜無人機的應用與規範",
+          courses: [
+            { title: "無人機能做什麼", url: "topics/drones-helicopters/lesson-09.html" },
+            { title: "飛之前要知道的規定", url: "topics/drones-helicopters/lesson-10.html" },
+            { title: "無人機的產業與未來", url: "topics/drones-helicopters/lesson-11.html" },
+          ],
+        },
+      ],
     }
   ]
 };
