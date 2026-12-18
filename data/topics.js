@@ -54726,6 +54726,461 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "aurora-space-weather",
+      category: "science",
+      title: "極光與太空天氣",
+      description:
+        "極光是怎麼來的？從每秒 250～750 公里的太陽風、太陽黑子、閃焰與日冕物質拋射談起，看地球磁場怎麼把帶電粒子引到兩極，為什麼綠光、紅光、紫光出現在不同高度，極光橢圓帶在哪裡、台灣看不看得到；再看 1859 年卡靈頓事件、1989 年魁北克大停電、2024 年 5 月 G5 磁暴，以及太空天氣怎麼影響衛星、GPS、短波與電網，Kp 指數又怎麼預報。附磁力線、極光顏色與 Kp 可見緯度互動實驗。",
+      icon: "🌌",
+      url: "topics/aurora-space-weather/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/aurora-space-weather/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/aurora-space-weather/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜太陽：風暴的源頭",
+          courses: [
+            { title: "天空的布幕", url: "topics/aurora-space-weather/lesson-01.html" },
+            { title: "太陽風與太陽黑子", url: "topics/aurora-space-weather/lesson-02.html" },
+            { title: "閃焰與日冕物質拋射", url: "topics/aurora-space-weather/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜地球的磁場與極光",
+          courses: [
+            { title: "地球的磁場盾牌", url: "topics/aurora-space-weather/lesson-04.html" },
+            { title: "綠、紅、紫：極光的顏色", url: "topics/aurora-space-weather/lesson-05.html" },
+            { title: "極光橢圓帶", url: "topics/aurora-space-weather/lesson-06.html" },
+            { title: "台灣看得到極光嗎？", url: "topics/aurora-space-weather/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜太空天氣的影響",
+          courses: [
+            { title: "卡靈頓事件與魁北克大停電", url: "topics/aurora-space-weather/lesson-08.html" },
+            { title: "衛星、GPS 與無線電", url: "topics/aurora-space-weather/lesson-09.html" },
+            { title: "太空天氣預報", url: "topics/aurora-space-weather/lesson-10.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "tides-currents",
+      category: "science",
+      title: "潮汐與洋流",
+      description:
+        "海水為什麼一天漲退兩次？從月球與太陽的引力差、兩個海水隆起、新月滿月的大潮與上下弦月的小潮談起，看台灣海峽為什麼潮差大、東岸為什麼小；再看風吹出的環流圈、讓洋流偏轉的科氏力、台灣東邊寬約 100 公里的黑潮，以及深海慢速的溫鹽環流；最後談潮汐表與海邊安全、朗斯與始華湖潮汐電廠、黑潮發電與聖嬰現象。附大小潮、科氏力與潮汐表互動實驗。",
+      icon: "🌊",
+      url: "topics/tides-currents/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/tides-currents/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/tides-currents/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜潮汐：月亮拉著海水",
+          courses: [
+            { title: "海水的漲退", url: "topics/tides-currents/lesson-01.html" },
+            { title: "一天兩次潮", url: "topics/tides-currents/lesson-02.html" },
+            { title: "大潮與小潮", url: "topics/tides-currents/lesson-03.html" },
+            { title: "台灣的潮汐", url: "topics/tides-currents/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜洋流：海洋的輸送帶",
+          courses: [
+            { title: "風吹出來的洋流", url: "topics/tides-currents/lesson-05.html" },
+            { title: "科氏力：地球自轉的影響", url: "topics/tides-currents/lesson-06.html" },
+            { title: "黑潮", url: "topics/tides-currents/lesson-07.html" },
+            { title: "溫鹽環流", url: "topics/tides-currents/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜潮汐與洋流的用途",
+          courses: [
+            { title: "潮汐表與生活", url: "topics/tides-currents/lesson-09.html" },
+            { title: "潮汐發電與洋流發電", url: "topics/tides-currents/lesson-10.html" },
+            { title: "聖嬰現象與漂流物", url: "topics/tides-currents/lesson-11.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "earthquakes-seismic",
+      category: "science",
+      title: "地震與耐震建築",
+      description:
+        "台灣為什麼這麼多地震？從板塊與斷層、歐亞與菲律賓海板塊的擠壓談起，看 P 波和 S 波的差別、規模和震度怎麼區分；再看地震儀怎麼用三個測站定出震央、地震速報怎麼和 S 波賽跑、地震為什麼還無法預測；最後看建築的自然週期與共振、耐震隔震制震三種策略、台北 101 的阻尼球，以及從 921 集集地震到 2024 年花蓮地震學到的教訓與家庭防災。附震央定位與速報、建築共振、隔震比較互動實驗。",
+      icon: "🏢",
+      url: "topics/earthquakes-seismic/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/earthquakes-seismic/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/earthquakes-seismic/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜地震從哪裡來",
+          courses: [
+            { title: "移動的地殼", url: "topics/earthquakes-seismic/lesson-01.html" },
+            { title: "台灣為什麼這麼多地震", url: "topics/earthquakes-seismic/lesson-02.html" },
+            { title: "P 波與 S 波", url: "topics/earthquakes-seismic/lesson-03.html" },
+            { title: "規模與震度", url: "topics/earthquakes-seismic/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜偵測與預警",
+          courses: [
+            { title: "地震儀與定位震央", url: "topics/earthquakes-seismic/lesson-05.html" },
+            { title: "地震速報", url: "topics/earthquakes-seismic/lesson-06.html" },
+            { title: "地震能預測嗎？", url: "topics/earthquakes-seismic/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜讓建築不倒",
+          courses: [
+            { title: "共振：為什麼有些樓特別危險", url: "topics/earthquakes-seismic/lesson-08.html" },
+            { title: "耐震、隔震、制震", url: "topics/earthquakes-seismic/lesson-09.html" },
+            { title: "台北 101 的阻尼球", url: "topics/earthquakes-seismic/lesson-10.html" },
+            { title: "從 921 到 0403", url: "topics/earthquakes-seismic/lesson-11.html" },
+            { title: "家裡的地震準備", url: "topics/earthquakes-seismic/lesson-12.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "dinosaurs-fossils",
+      category: "science",
+      title: "恐龍與化石",
+      description:
+        "骨頭怎麼變成石頭？從化石形成需要的條件、礦化、印模鑄型、琥珀與生痕化石談起，認識發現魚龍的 Mary Anning；再看疊置定律怎麼排出地層先後、碳-14 與鉀-40、鈾-238 怎麼當原子時鐘、為什麼恐龍化石要靠火山灰定年、45 億年的地質年代表；最後認識恐龍的分類、為什麼鳥就是恐龍、6,600 萬年前的小行星撞擊，以及台灣的化石與澎湖 1 號丹尼索瓦人。附放射性定年、地層先後與地球時鐘互動實驗。",
+      icon: "🦕",
+      url: "topics/dinosaurs-fossils/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/dinosaurs-fossils/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/dinosaurs-fossils/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜化石是怎麼形成的",
+          courses: [
+            { title: "石頭裡的生命", url: "topics/dinosaurs-fossils/lesson-01.html" },
+            { title: "骨頭變成石頭", url: "topics/dinosaurs-fossils/lesson-02.html" },
+            { title: "腳印與便便", url: "topics/dinosaurs-fossils/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜化石有多老",
+          courses: [
+            { title: "越下面越老", url: "topics/dinosaurs-fossils/lesson-04.html" },
+            { title: "原子時鐘", url: "topics/dinosaurs-fossils/lesson-05.html" },
+            { title: "地質年代表", url: "topics/dinosaurs-fossils/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 C｜恐龍的世界",
+          courses: [
+            { title: "恐龍是什麼", url: "topics/dinosaurs-fossils/lesson-07.html" },
+            { title: "鳥就是恐龍", url: "topics/dinosaurs-fossils/lesson-08.html" },
+            { title: "6,600 萬年前的那一天", url: "topics/dinosaurs-fossils/lesson-09.html" },
+            { title: "台灣的化石", url: "topics/dinosaurs-fossils/lesson-10.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "toilets-plumbing",
+      category: "tech",
+      title: "馬桶與排水",
+      description:
+        "按下沖水鈕，為什麼會「咕嚕」一聲把東西吸走？從 1775 年的 S 型存水彎談起，看虹吸式與沖落式馬桶的差別、水箱裡的浮球與進水閥、省水馬桶怎麼從 13 公升降到 6 公升以下；再看存水彎的水封為什麼會破、通氣管為什麼要通到屋頂、排水管要多斜才不會堵、關水龍頭的水錘聲；最後談免治馬桶、公共廁所的設計，以及全球仍有數十億人沒有安全的衛生設施。附虹吸沖水、水封與排水坡度互動實驗。",
+      icon: "🚽",
+      url: "topics/toilets-plumbing/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/toilets-plumbing/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/toilets-plumbing/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜馬桶怎麼沖",
+          courses: [
+            { title: "每天用好幾次的發明", url: "topics/toilets-plumbing/lesson-01.html" },
+            { title: "虹吸的魔法", url: "topics/toilets-plumbing/lesson-02.html" },
+            { title: "水箱裡面", url: "topics/toilets-plumbing/lesson-03.html" },
+            { title: "省水馬桶", url: "topics/toilets-plumbing/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜排水系統",
+          courses: [
+            { title: "存水彎：一段水做的門", url: "topics/toilets-plumbing/lesson-05.html" },
+            { title: "排水、污水、通氣", url: "topics/toilets-plumbing/lesson-06.html" },
+            { title: "坡度與堵塞", url: "topics/toilets-plumbing/lesson-07.html" },
+            { title: "砰！水錘", url: "topics/toilets-plumbing/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜廁所與世界",
+          courses: [
+            { title: "免治馬桶", url: "topics/toilets-plumbing/lesson-09.html" },
+            { title: "公共廁所的設計", url: "topics/toilets-plumbing/lesson-10.html" },
+            { title: "還有數十億人沒有安全的廁所", url: "topics/toilets-plumbing/lesson-11.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "drones-helicopters",
+      category: "tech",
+      title: "無人機與直升機",
+      description:
+        "直升機怎麼在空中停住？從 1936 年第一架實用直升機談起，看尾槳怎麼抵消反扭力、總距與週期變距怎麼控制升降與方向、引擎熄火時怎麼靠自轉安全降落；再看四軸無人機怎麼只靠四顆馬達的轉速前進轉彎、飛控與陀螺儀加速度計怎麼每秒修正上千次、PID 控制的比例積分微分、電池為什麼不是越大越好；最後談航拍農業巡檢與火星上的機智號、台灣的無人機規定與禁航區，以及未來的空中交通。附四軸馬達、PID 控制與電池續航互動實驗。",
+      icon: "🚁",
+      url: "topics/drones-helicopters/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/drones-helicopters/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/drones-helicopters/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜直升機怎麼飛",
+          courses: [
+            { title: "垂直起降的夢想", url: "topics/drones-helicopters/lesson-01.html" },
+            { title: "尾槳與反扭力", url: "topics/drones-helicopters/lesson-02.html" },
+            { title: "總距與週期變距", url: "topics/drones-helicopters/lesson-03.html" },
+            { title: "引擎熄火怎麼辦", url: "topics/drones-helicopters/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜四軸無人機",
+          courses: [
+            { title: "只靠轉速控制一切", url: "topics/drones-helicopters/lesson-05.html" },
+            { title: "飛控與感測器", url: "topics/drones-helicopters/lesson-06.html" },
+            { title: "PID 控制", url: "topics/drones-helicopters/lesson-07.html" },
+            { title: "電池與續航", url: "topics/drones-helicopters/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜無人機的應用與規範",
+          courses: [
+            { title: "無人機能做什麼", url: "topics/drones-helicopters/lesson-09.html" },
+            { title: "飛之前要知道的規定", url: "topics/drones-helicopters/lesson-10.html" },
+            { title: "無人機的產業與未來", url: "topics/drones-helicopters/lesson-11.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "glass-ceramics",
+      category: "tech",
+      title: "玻璃與陶瓷",
+      description:
+        "玻璃是固體還是液體？從非晶質的原子排列、沙子加純鹼的配方、讓窗戶平得像鏡子的浮法製程談起，破解「老窗戶玻璃會流動」的迷思；再看強化玻璃為什麼強四倍、破了碎成小顆粒，夾層玻璃、Pyrex 硼矽玻璃、手機的化學強化玻璃與光纖；最後看陶器炻器瓷器的差別、燒結與上釉、源自中國的瓷器，以及太空梭隔熱瓦等精密陶瓷。附強化玻璃應力、冷卻與結晶、燒結互動實驗。",
+      icon: "🏺",
+      url: "topics/glass-ceramics/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/glass-ceramics/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/glass-ceramics/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜玻璃是什麼",
+          courses: [
+            { title: "凍結的液體", url: "topics/glass-ceramics/lesson-01.html" },
+            { title: "沙子加上助熔劑", url: "topics/glass-ceramics/lesson-02.html" },
+            { title: "平得像鏡子", url: "topics/glass-ceramics/lesson-03.html" },
+            { title: "玻璃會流動嗎？", url: "topics/glass-ceramics/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜各式各樣的玻璃",
+          courses: [
+            { title: "強化玻璃", url: "topics/glass-ceramics/lesson-05.html" },
+            { title: "夾層、硼矽與手機玻璃", url: "topics/glass-ceramics/lesson-06.html" },
+            { title: "會導光的玻璃", url: "topics/glass-ceramics/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜陶瓷：火與土的藝術",
+          courses: [
+            { title: "從泥土到瓷器", url: "topics/glass-ceramics/lesson-08.html" },
+            { title: "燒結與上釉", url: "topics/glass-ceramics/lesson-09.html" },
+            { title: "從中國瓷器到太空梭", url: "topics/glass-ceramics/lesson-10.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "convenience-stores",
+      category: "tech",
+      title: "便利商店是怎麼運作的",
+      description:
+        "台灣約兩千人就有一家便利商店，它們是怎麼運作的？從 7-Eleven 名字的由來、開店選址與商圈評估、為什麼飲料櫃常在店的最裡面談起；再看每一聲「嗶」背後的條碼與 POS 資料、便當要訂幾個的報童問題、物流中心一天好幾趟的配送路線，以及從工廠到冷藏櫃的冷鏈；最後看代收、店到店取貨、ATM 等服務，台灣的品牌與密度，以及無人店、會員與減少浪費的未來。附鮮食訂貨、配送路線與店內動線互動實驗。",
+      icon: "🏪",
+      url: "topics/convenience-stores/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/convenience-stores/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/convenience-stores/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜一家店的設計",
+          courses: [
+            { title: "巷口的那家店", url: "topics/convenience-stores/lesson-01.html" },
+            { title: "店要開在哪裡", url: "topics/convenience-stores/lesson-02.html" },
+            { title: "店裡的動線", url: "topics/convenience-stores/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜看不見的系統",
+          courses: [
+            { title: "嗶一聲之後", url: "topics/convenience-stores/lesson-04.html" },
+            { title: "便當要訂幾個", url: "topics/convenience-stores/lesson-05.html" },
+            { title: "物流中心與配送", url: "topics/convenience-stores/lesson-06.html" },
+            { title: "冷鏈", url: "topics/convenience-stores/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜不只是賣東西",
+          courses: [
+            { title: "什麼都能辦", url: "topics/convenience-stores/lesson-08.html" },
+            { title: "台灣的便利商店密度", url: "topics/convenience-stores/lesson-09.html" },
+            { title: "便利商店的未來", url: "topics/convenience-stores/lesson-10.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "etc-plate-recognition",
+      category: "tech",
+      title: "高速公路 ETC 與車牌辨識",
+      description:
+        "收費站消失之後，國道怎麼知道你開了多遠？從 2013 年 12 月台灣改為全電子計程收費談起，看 eTag 這張不用電池的 RFID 貼紙怎麼被門架讀取、經過哪些門架就收多少、沒有 eTag 時車牌怎麼成為帳號；再看電腦讀車牌的七個步驟、夜晚眩光與高速為什麼會認錯、深度學習怎麼改變辨識；最後談停車場、科技執法、用均值定理說明的區間測速，以及交通資料帶來的隱私問題。附計程收費、車牌辨識步驟與辨識率互動實驗。",
+      icon: "🛣️",
+      url: "topics/etc-plate-recognition/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/etc-plate-recognition/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/etc-plate-recognition/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜不停車收費",
+          courses: [
+            { title: "收費站消失了", url: "topics/etc-plate-recognition/lesson-01.html" },
+            { title: "eTag 與 RFID", url: "topics/etc-plate-recognition/lesson-02.html" },
+            { title: "門架與計程收費", url: "topics/etc-plate-recognition/lesson-03.html" },
+            { title: "沒有 eTag 怎麼辦", url: "topics/etc-plate-recognition/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜電腦怎麼讀車牌",
+          courses: [
+            { title: "車牌辨識的步驟", url: "topics/etc-plate-recognition/lesson-05.html" },
+            { title: "夜晚、眩光與高速", url: "topics/etc-plate-recognition/lesson-06.html" },
+            { title: "深度學習登場", url: "topics/etc-plate-recognition/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜車牌辨識的應用與隱私",
+          courses: [
+            { title: "停車場與科技執法", url: "topics/etc-plate-recognition/lesson-08.html" },
+            { title: "區間測速", url: "topics/etc-plate-recognition/lesson-09.html" },
+            { title: "交通資料與隱私", url: "topics/etc-plate-recognition/lesson-10.html" },
+          ],
+        },
+      ],
     }
   ]
 };
