@@ -54879,6 +54879,56 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "dinosaurs-fossils",
+      category: "science",
+      title: "恐龍與化石",
+      description:
+        "骨頭怎麼變成石頭？從化石形成需要的條件、礦化、印模鑄型、琥珀與生痕化石談起，認識發現魚龍的 Mary Anning；再看疊置定律怎麼排出地層先後、碳-14 與鉀-40、鈾-238 怎麼當原子時鐘、為什麼恐龍化石要靠火山灰定年、45 億年的地質年代表；最後認識恐龍的分類、為什麼鳥就是恐龍、6,600 萬年前的小行星撞擊，以及台灣的化石與澎湖 1 號丹尼索瓦人。附放射性定年、地層先後與地球時鐘互動實驗。",
+      icon: "🦕",
+      url: "topics/dinosaurs-fossils/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/dinosaurs-fossils/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/dinosaurs-fossils/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜化石是怎麼形成的",
+          courses: [
+            { title: "石頭裡的生命", url: "topics/dinosaurs-fossils/lesson-01.html" },
+            { title: "骨頭變成石頭", url: "topics/dinosaurs-fossils/lesson-02.html" },
+            { title: "腳印與便便", url: "topics/dinosaurs-fossils/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜化石有多老",
+          courses: [
+            { title: "越下面越老", url: "topics/dinosaurs-fossils/lesson-04.html" },
+            { title: "原子時鐘", url: "topics/dinosaurs-fossils/lesson-05.html" },
+            { title: "地質年代表", url: "topics/dinosaurs-fossils/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 C｜恐龍的世界",
+          courses: [
+            { title: "恐龍是什麼", url: "topics/dinosaurs-fossils/lesson-07.html" },
+            { title: "鳥就是恐龍", url: "topics/dinosaurs-fossils/lesson-08.html" },
+            { title: "6,600 萬年前的那一天", url: "topics/dinosaurs-fossils/lesson-09.html" },
+            { title: "台灣的化石", url: "topics/dinosaurs-fossils/lesson-10.html" },
+          ],
+        },
+      ],
     }
   ]
 };

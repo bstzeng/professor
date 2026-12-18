@@ -63,7 +63,7 @@ JS = r"""
       EV.forEach(function (e) { var a = hm(e[0]) / 24 * 2 * Math.PI - Math.PI / 2; o += ci(cx + (R - 22) * Math.cos(a), cy + (R - 22) * Math.sin(a), 3, RD); });
       var ah = H / 24 * 2 * Math.PI - Math.PI / 2; o += ln(cx, cy, cx + (R - 14) * Math.cos(ah), cy + (R - 14) * Math.sin(ah), '#263238', 3) + ci(cx, cy, 4, '#263238');
       var y = 26; EV.forEach(function (e) { var past = ma <= e[0]; o += tx(300, y, hs(hm(e[0])) + '　' + e[1], 10, past ? 'var(--text)' : '#b0bec5', 'start'); y += 22; });
-      o += tx(300, y + 6, '■ 古生代　■ 中生代（恐龍）　■ 新生代', 9.5, '#8d6e63', 'start');
+      o += rc(300, y - 3, 10, 10, '#a5d6a7', '', 1) + tx(314, y + 6, '古生代', 9.5, 'var(--text)', 'start') + rc(360, y - 3, 10, 10, '#ffab91', '', 1) + tx(374, y + 6, '中生代（恐龍）', 9.5, 'var(--text)', 'start') + rc(460, y - 3, 10, 10, '#ffe082', '', 1) + tx(474, y + 6, '新生代', 9.5, 'var(--text)', 'start');
       view.innerHTML = svgw('0 0 640 280', o);
       inf.innerHTML = '把地球 <b>45.4 億年</b>的歷史壓縮成 24 小時，1 秒鐘約等於 5 萬 2 千年。現在時鐘指著 ' + hs(H) + '，相當於 <b>' + (ma >= 1 ? Math.round(ma) + ' 百萬年前' : Math.round(ma * 1000) + ' 千年前') + '</b>。' +
         '<br>恐龍從晚上 10 點 46 分左右出現，到 23:39 左右（6,600 萬年前）被小行星滅絕；現代人類只出現在午夜前最後幾秒。' + small('地球年齡、寒武紀、二疊紀、恐龍出現與滅絕年代依英文維基百科；標示「依記憶」者未逐字查證。');
