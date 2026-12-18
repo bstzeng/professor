@@ -14,7 +14,7 @@ JS = r"""
     function ev(q) { var sd = Math.max(4, MU * 0.25), sold = 0, waste = 0, lost = 0, w = 0; for (var d = 0; d <= 120; d++) { var p = npdf(d, MU, sd); w += p; sold += p * Math.min(d, q); waste += p * Math.max(0, q - d); lost += p * Math.max(0, d - q); } return [sold / w, waste / w, lost / w, (sold * PRICE - q * w * COST) / w]; }
     function draw() { var d = [], best = -1e9, bq = 0; for (var q = 5; q <= 70; q++) { var r = ev(q); d.push([q, r[3]]); if (r[3] > best) { best = r[3]; bq = q; } }
       var r0 = ev(Q);
-      view.innerHTML = chart(620, 250, [{ d: d, c: BL, n: '平均每天利潤（元）' }], { x0: 5, x1: 70, xl: '訂貨量（個）', pts: [{ x: Q, y: r0[3], c: RD, n: Math.round(r0[3]) + ' 元' }], vl: [{ x: bq, c: GN, n: '最佳約 ' + bq + ' 個' }, { x: MU, c: GY, n: '平均需求 ' + MU }] });
+      view.innerHTML = chart(620, 250, [{ d: d, c: BL, n: '平均每天利潤（元）' }], { x0: 5, x1: 70, y0: -300, xl: '訂貨量（個）；灰色虛線＝平均需求', pts: [{ x: Q, y: r0[3], c: RD, n: Math.round(r0[3]) + ' 元' }], vl: [{ x: bq, c: GN, n: '最佳約 ' + bq + ' 個' }, { x: MU, c: GY, n: '' }] });
       inf.innerHTML = '訂 ' + Q + ' 個：平均賣出 <b>' + f1(r0[0]) + '</b> 個、報廢 <b>' + f1(r0[1]) + '</b> 個、想買卻買不到 <b>' + f1(r0[2]) + '</b> 人，平均利潤約 ' + Math.round(r0[3]) + ' 元。' +
         '<br>最佳訂貨量約 <b>' + bq + ' 個</b>：' + (bq > MU ? '毛利高（賣出一個賺 ' + (PRICE - COST) + ' 元、丟一個賠 ' + COST + ' 元），所以寧可多訂一點，接受一些報廢。' : bq < MU ? '進貨成本高，丟掉一個的損失比少賣一個大，所以訂得比平均需求少。' : '損失與機會成本差不多，訂平均需求附近。') +
         '<br>門市會參考 POS 銷售紀錄、天氣、星期、附近活動來調整訂貨，這就是經典的「報童問題」。' + small('需求假設為常態分布；價格、成本為教學示意，依記憶整理。');

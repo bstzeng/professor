@@ -55081,6 +55081,56 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "convenience-stores",
+      category: "tech",
+      title: "便利商店是怎麼運作的",
+      description:
+        "台灣約兩千人就有一家便利商店，它們是怎麼運作的？從 7-Eleven 名字的由來、開店選址與商圈評估、為什麼飲料櫃常在店的最裡面談起；再看每一聲「嗶」背後的條碼與 POS 資料、便當要訂幾個的報童問題、物流中心一天好幾趟的配送路線，以及從工廠到冷藏櫃的冷鏈；最後看代收、店到店取貨、ATM 等服務，台灣的品牌與密度，以及無人店、會員與減少浪費的未來。附鮮食訂貨、配送路線與店內動線互動實驗。",
+      icon: "🏪",
+      url: "topics/convenience-stores/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/convenience-stores/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/convenience-stores/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜一家店的設計",
+          courses: [
+            { title: "巷口的那家店", url: "topics/convenience-stores/lesson-01.html" },
+            { title: "店要開在哪裡", url: "topics/convenience-stores/lesson-02.html" },
+            { title: "店裡的動線", url: "topics/convenience-stores/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜看不見的系統",
+          courses: [
+            { title: "嗶一聲之後", url: "topics/convenience-stores/lesson-04.html" },
+            { title: "便當要訂幾個", url: "topics/convenience-stores/lesson-05.html" },
+            { title: "物流中心與配送", url: "topics/convenience-stores/lesson-06.html" },
+            { title: "冷鏈", url: "topics/convenience-stores/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜不只是賣東西",
+          courses: [
+            { title: "什麼都能辦", url: "topics/convenience-stores/lesson-08.html" },
+            { title: "台灣的便利商店密度", url: "topics/convenience-stores/lesson-09.html" },
+            { title: "便利商店的未來", url: "topics/convenience-stores/lesson-10.html" },
+          ],
+        },
+      ],
     }
   ]
 };
