@@ -54827,6 +54827,58 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "earthquakes-seismic",
+      category: "science",
+      title: "地震與耐震建築",
+      description:
+        "台灣為什麼這麼多地震？從板塊與斷層、歐亞與菲律賓海板塊的擠壓談起，看 P 波和 S 波的差別、規模和震度怎麼區分；再看地震儀怎麼用三個測站定出震央、地震速報怎麼和 S 波賽跑、地震為什麼還無法預測；最後看建築的自然週期與共振、耐震隔震制震三種策略、台北 101 的阻尼球，以及從 921 集集地震到 2024 年花蓮地震學到的教訓與家庭防災。附震央定位與速報、建築共振、隔震比較互動實驗。",
+      icon: "🏢",
+      url: "topics/earthquakes-seismic/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/earthquakes-seismic/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/earthquakes-seismic/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜地震從哪裡來",
+          courses: [
+            { title: "移動的地殼", url: "topics/earthquakes-seismic/lesson-01.html" },
+            { title: "台灣為什麼這麼多地震", url: "topics/earthquakes-seismic/lesson-02.html" },
+            { title: "P 波與 S 波", url: "topics/earthquakes-seismic/lesson-03.html" },
+            { title: "規模與震度", url: "topics/earthquakes-seismic/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜偵測與預警",
+          courses: [
+            { title: "地震儀與定位震央", url: "topics/earthquakes-seismic/lesson-05.html" },
+            { title: "地震速報", url: "topics/earthquakes-seismic/lesson-06.html" },
+            { title: "地震能預測嗎？", url: "topics/earthquakes-seismic/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜讓建築不倒",
+          courses: [
+            { title: "共振：為什麼有些樓特別危險", url: "topics/earthquakes-seismic/lesson-08.html" },
+            { title: "耐震、隔震、制震", url: "topics/earthquakes-seismic/lesson-09.html" },
+            { title: "台北 101 的阻尼球", url: "topics/earthquakes-seismic/lesson-10.html" },
+            { title: "從 921 到 0403", url: "topics/earthquakes-seismic/lesson-11.html" },
+            { title: "家裡的地震準備", url: "topics/earthquakes-seismic/lesson-12.html" },
+          ],
+        },
+      ],
     }
   ]
 };
