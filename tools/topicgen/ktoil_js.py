@@ -10,16 +10,16 @@ JS = r"""
     var inf = info(root);
     us.push(slider(root, '倒進馬桶的水量', 0.5, 9, 0.5, V, function (v) { return f1(v) + ' 公升'; }, 'v', function (v) { V = v; draw(); }));
     us.push(slider(root, '倒水的速度', 0.1, 3, 0.1, Q, function (v) { return f1(v) + ' 公升／秒'; }, 'q', function (v) { Q = v; draw(); }));
-    function draw() { var need = 2.5 + Math.max(0, 1.2 - Q) * 3, siph = Q >= 1.2 && V >= need * 0.999, o = '', lv = siph ? 0.15 : Math.min(1, 0.35 + Math.min(V, 2) * 0.05);
+    function draw() { var need = 2.5, siph = Q >= 1.2 && V >= need * 0.999, o = '', lv = siph ? 0.15 : Math.min(1, 0.35 + Math.min(V, 2) * 0.05);
       o += pa('M 40 40 Q 40 210 150 210 Q 200 210 210 180', '#78909c', 10) + pa('M 260 40 Q 260 140 220 160', '#78909c', 10);
       o += pa('M 214 172 Q 250 120 300 120 Q 330 120 330 160 L 330 250', '#78909c', 10);
       var wy = 210 - lv * 120; o += pa('M ' + (52 + (1 - lv) * 12) + ' ' + n1(wy) + ' Q 150 ' + n1(wy + 6) + ' 246 ' + n1(wy), BL, 3) + pa('M 60 200 Q 150 202 200 185', BL, siph ? 2 : 10, 'none', 'opacity="0.5"');
       if (siph) o += pa('M 214 172 Q 250 120 300 120 Q 330 120 330 160 L 330 250', BL, 6, 'none', 'opacity="0.7"') + tx(380, 140, '水充滿管路 → 虹吸啟動', 11, BL, 'start') + tx(380, 160, '「咕嚕」一聲把碗裡的水和穢物吸走', 10, BL, 'start');
       else o += tx(380, 140, '水只是漫過存水彎頂端，慢慢流走', 11, OR, 'start') + tx(380, 160, '沒有虹吸，污物可能留在碗裡', 10, OR, 'start');
-      o += ln(214, 120, 320, 120, RD, 1, 'stroke-dasharray="3 3"') + tx(260, 112, '存水彎頂點（堰）', 9, RD) + tx(150, 236, '馬桶碗', 10, '#607d8b') + tx(330, 266, '往化糞池／污水管', 9, '#607d8b');
+      o += ln(214, 120, 320, 120, RD, 1, 'stroke-dasharray="3 3"') + tx(265, 100, '存水彎頂點（堰）', 9, RD) + tx(150, 236, '馬桶碗', 10, '#607d8b') + tx(330, 266, '往化糞池／污水管', 9, '#607d8b');
       view.innerHTML = svgw('0 0 640 272', o);
       inf.innerHTML = (siph ? '<b>成功沖乾淨！</b>' : '<b>沒有形成虹吸。</b>') + '虹吸式馬桶的存水彎像一條彎曲的吸管：水要在短時間內大量湧入，把彎管<b>整段灌滿</b>，越過頂點往下流的水才會把後面的水一起「拉」走，形成虹吸。' +
-        '<br>這組設定需要至少約 ' + f1(need) + ' 公升，且倒水速度要夠快（本模型約 1.2 公升／秒以上）。' + (Q < 1.2 ? '倒太慢時，再多水也只是從頂點溢流過去。' : '') +
+        (Q >= 1.2 ? '<br>本模型需要倒水速度約 1.2 公升／秒以上、水量至少約 ' + f1(need) + ' 公升。' : '<br>倒水速度低於約 1.2 公升／秒（本模型），再多水也只是從頂點溢流過去。') +
         small('依英文維基百科：美國 1992 年起新馬桶每次沖水上限約 6 公升，高效能馬桶 4.9 公升以下。門檻數字為教學示意。');
     }
     us.forEach(function (u) { u(); });
@@ -40,9 +40,9 @@ JS = r"""
       if (lvl > 0) o += pa('M 80 ' + n1(y0 + depth - lvl) + ' L 80 ' + (y0 + depth) + ' Q 80 ' + (y0 + depth + 50) + ' 130 ' + (y0 + depth + 50) + ' Q 180 ' + (y0 + depth + 50) + ' 180 ' + (y0 + depth) + ' L 180 ' + n1(y0 + depth - lvl), BL, 10);
       else o += pa('M 130 ' + (y0 + depth + 50) + ' l 0 1', BL, 10);
       o += ln(60, y0 + depth, 200, y0 + depth, RD, 1, 'stroke-dasharray="3 3"') + tx(205, y0 + depth + 4, '水封底線', 9, RD, 'start') + tx(80, 14, '水槽／地板排水口', 9.5, '#607d8b') + tx(300, y0 - 8, '→ 污水管', 9.5, '#607d8b', 'end');
-      if (VENT) o += ln(260, y0, 260, 10, '#90a4ae', 8) + tx(270, 20, '通氣管（通到屋頂）', 9.5, '#607d8b', 'start');
+      if (VENT) o += ln(215, y0, 215, 10, '#90a4ae', 8) + tx(225, 20, '通氣管（通到屋頂）', 9.5, '#607d8b', 'start');
       if (left <= 0) for (var i = 0; i < 4; i++) o += pa('M ' + (120 + i * 14) + ' 70 q 6 -12 0 -24 q -6 -12 0 -24', '#8d6e63', 2);
-      o += rc(360, 40, 260, 22, '#eceff1', '', 4) + rc(360, 40, clamp(left / S, 0, 1) * 260, 22, left > 0 ? GN : RD, '', 4) + tx(490, 55, '水封剩下 ' + Math.max(0, Math.round(left)) + ' / ' + S + ' mm', 10, '#fff');
+      o += rc(360, 40, 260, 22, '#eceff1', '', 4) + rc(360, 40, clamp(left / S, 0, 1) * 260, 22, left > 0 ? GN : RD, '', 4) + tx(490, 55, '水封剩下 ' + Math.max(0, Math.round(left)) + ' / ' + S + ' mm', 10, left / S > 0.45 ? '#fff' : RD);
       o += tx(360, 90, '蒸發損失：' + Math.round(ev) + ' mm', 10, 'var(--text)', 'start') + tx(360, 110, '負壓吸走：' + Math.round(suck) + ' mm' + (VENT ? '（通氣管補進空氣）' : ''), 10, 'var(--text)', 'start');
       view.innerHTML = svgw('0 0 640 ' + (y0 + depth + 70), o);
       inf.innerHTML = (left > 0 ? '<b>水封還在</b>，下水道的臭味和蟲被擋在外面。' : '<b>水封破了！</b>臭味、蟑螂可以從排水管直接進到屋裡。') +

@@ -54929,6 +54929,57 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "toilets-plumbing",
+      category: "tech",
+      title: "馬桶與排水",
+      description:
+        "按下沖水鈕，為什麼會「咕嚕」一聲把東西吸走？從 1775 年的 S 型存水彎談起，看虹吸式與沖落式馬桶的差別、水箱裡的浮球與進水閥、省水馬桶怎麼從 13 公升降到 6 公升以下；再看存水彎的水封為什麼會破、通氣管為什麼要通到屋頂、排水管要多斜才不會堵、關水龍頭的水錘聲；最後談免治馬桶、公共廁所的設計，以及全球仍有數十億人沒有安全的衛生設施。附虹吸沖水、水封與排水坡度互動實驗。",
+      icon: "🚽",
+      url: "topics/toilets-plumbing/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/toilets-plumbing/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/toilets-plumbing/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜馬桶怎麼沖",
+          courses: [
+            { title: "每天用好幾次的發明", url: "topics/toilets-plumbing/lesson-01.html" },
+            { title: "虹吸的魔法", url: "topics/toilets-plumbing/lesson-02.html" },
+            { title: "水箱裡面", url: "topics/toilets-plumbing/lesson-03.html" },
+            { title: "省水馬桶", url: "topics/toilets-plumbing/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜排水系統",
+          courses: [
+            { title: "存水彎：一段水做的門", url: "topics/toilets-plumbing/lesson-05.html" },
+            { title: "排水、污水、通氣", url: "topics/toilets-plumbing/lesson-06.html" },
+            { title: "坡度與堵塞", url: "topics/toilets-plumbing/lesson-07.html" },
+            { title: "砰！水錘", url: "topics/toilets-plumbing/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜廁所與世界",
+          courses: [
+            { title: "免治馬桶", url: "topics/toilets-plumbing/lesson-09.html" },
+            { title: "公共廁所的設計", url: "topics/toilets-plumbing/lesson-10.html" },
+            { title: "還有數十億人沒有安全的廁所", url: "topics/toilets-plumbing/lesson-11.html" },
+          ],
+        },
+      ],
     }
   ]
 };
