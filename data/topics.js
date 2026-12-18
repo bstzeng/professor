@@ -55131,6 +55131,56 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "etc-plate-recognition",
+      category: "tech",
+      title: "高速公路 ETC 與車牌辨識",
+      description:
+        "收費站消失之後，國道怎麼知道你開了多遠？從 2013 年 12 月台灣改為全電子計程收費談起，看 eTag 這張不用電池的 RFID 貼紙怎麼被門架讀取、經過哪些門架就收多少、沒有 eTag 時車牌怎麼成為帳號；再看電腦讀車牌的七個步驟、夜晚眩光與高速為什麼會認錯、深度學習怎麼改變辨識；最後談停車場、科技執法、用均值定理說明的區間測速，以及交通資料帶來的隱私問題。附計程收費、車牌辨識步驟與辨識率互動實驗。",
+      icon: "🛣️",
+      url: "topics/etc-plate-recognition/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/etc-plate-recognition/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/etc-plate-recognition/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜不停車收費",
+          courses: [
+            { title: "收費站消失了", url: "topics/etc-plate-recognition/lesson-01.html" },
+            { title: "eTag 與 RFID", url: "topics/etc-plate-recognition/lesson-02.html" },
+            { title: "門架與計程收費", url: "topics/etc-plate-recognition/lesson-03.html" },
+            { title: "沒有 eTag 怎麼辦", url: "topics/etc-plate-recognition/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜電腦怎麼讀車牌",
+          courses: [
+            { title: "車牌辨識的步驟", url: "topics/etc-plate-recognition/lesson-05.html" },
+            { title: "夜晚、眩光與高速", url: "topics/etc-plate-recognition/lesson-06.html" },
+            { title: "深度學習登場", url: "topics/etc-plate-recognition/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜車牌辨識的應用與隱私",
+          courses: [
+            { title: "停車場與科技執法", url: "topics/etc-plate-recognition/lesson-08.html" },
+            { title: "區間測速", url: "topics/etc-plate-recognition/lesson-09.html" },
+            { title: "交通資料與隱私", url: "topics/etc-plate-recognition/lesson-10.html" },
+          ],
+        },
+      ],
     }
   ]
 };

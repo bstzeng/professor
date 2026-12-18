@@ -16,7 +16,7 @@ JS = r"""
       var g = 0; for (var k = 5; k < 370; k += 12) { var on = k >= lo && k <= hi; if (on) g++; o += ln(X(k), 70, X(k), 110, on ? GN : '#b0bec5', on ? 2.5 : 1) + ln(X(k) - 4, 70, X(k) + 4, 70, on ? GN : '#b0bec5', 3); }
       CITY.forEach(function (c) { o += tx(X(c[0]), 135, c[1], 9.5, '#546e7a') + ln(X(c[0]), 115, X(c[0]), 122, '#90a4ae', 1); });
       o += tx(320, 40, '經過 ' + g + ' 座門架（綠色），單趟 ' + km + ' km', 11, 'var(--text)');
-      var y = 160, bar = function (lab, v, mx, c) { var s = rc(140, y, Math.min(470, v / mx * 470), 20, c, '', 3) + tx(130, y + 14, lab, 10, 'var(--text)', 'end') + tx(146 + Math.min(470, v / mx * 470), y + 14, Math.round(v) + ' 元', 10, 'var(--text)', 'start'); y += 30; return s; };
+      var y = 160, bar = function (lab, v, mx, c) { var s = rc(140, y, Math.min(420, v / mx * 420), 20, c, '', 3) + tx(130, y + 14, lab, 10, 'var(--text)', 'end') + tx(146 + Math.min(420, v / mx * 420), y + 14, Math.round(v) + ' 元', 10, 'var(--text)', 'start'); y += 30; return s; };
       var mx = Math.max(60, money, tot * 1.2); o += bar('今天總里程計費', money, mx, BL) + bar('若沒有每日優惠', tot * 1.2, mx, GY);
       view.innerHTML = svgw('0 0 640 230', o);
       inf.innerHTML = '今天總共 <b>' + tot + ' km</b>：前 20 km 免費，接著每公里 1.2 元' + (tot > 200 ? '，超過 200 km 的部分打折（本模型以每公里 0.9 元計）' : '') + '，合計約 <b>' + Math.round(money) + ' 元</b>。' +
@@ -36,11 +36,11 @@ JS = r"""
     us.push(slider(root, '雜訊／髒污', 0, 80, 5, NZ, function (v) { return v + '%'; }, 'z', function (v) { NZ = v; draw(); }));
     function draw() { var o = '', r = rng(11), cx = 320, cy = 130, ang = STEP >= 2 ? 0 : SK, conf = clamp(99 - Math.abs(SK) * (STEP >= 2 ? 0.3 : 2) - NZ * 0.55, 5, 99), CONF = { 'B': '8', '8': 'B', '1': 'I', '0': 'D', 'C': 'G' };
       if (STEP === 0) { o += rc(120, 20, 400, 220, '#455a64', '', 20) + rc(150, 50, 340, 70, '#90a4ae', '', 10) + ci(170, 200, 18, '#fff59d') + ci(470, 200, 18, '#fff59d'); }
-      var bg = STEP === 3 ? '#fff' : '#f5f5f5', fg = STEP === 3 ? '#000' : '#263238';
+      var bg = STEP >= 3 ? '#fff' : '#f5f5f5', fg = STEP >= 3 ? '#000' : '#263238';
       o += '<g transform="rotate(' + ang + ' ' + cx + ' ' + cy + ')">' + rc(cx - 120, cy - 32, 240, 64, bg, STEP === 1 ? RD : '#424242', 4).replace('/>', (STEP === 1 ? ' stroke-width="3"' : '') + '/>');
       for (var i = 0; i < PLATE.length; i++) { var x = cx - 100 + i * 28.5; o += tx(x, cy + 15, PLATE[i], 40, fg, 'middle').replace('<text', '<text font-family="monospace" font-weight="bold"'); if (STEP >= 4 && PLATE[i] !== '-') o += rc(x - 13, cy - 26, 26, 52, 'none', GN, 2); }
       o += '</g>';
-      var nn = STEP === 3 ? Math.round(NZ * 0.4) : Math.round(NZ * 1.5); for (var j = 0; j < nn; j++) o += ci(cx - 130 + r() * 260, cy - 40 + r() * 80, 1 + r() * 2.5, STEP === 3 ? '#000' : 'rgba(80,60,40,0.6)');
+      var nn = STEP >= 3 ? Math.round(NZ * 0.4) : Math.round(NZ * 1.5); for (var j = 0; j < nn; j++) o += ci(cx - 130 + r() * 260, cy - 40 + r() * 80, 1 + r() * 2.5, STEP >= 3 ? '#000' : 'rgba(80,60,40,0.6)');
       var out = ''; for (var k = 0; k < PLATE.length; k++) { var c = PLATE[k], bad = CONF[c] && r() * 100 > conf + 8; out += bad ? '<b style="color:#d0564f">' + CONF[c] + '</b>' : c; }
       if (STEP === 1) o += tx(cx, 30, '用邊緣、顏色、長寬比找出像車牌的矩形', 11, RD);
       view.innerHTML = svgw('0 0 640 250', o);
@@ -61,11 +61,11 @@ JS = r"""
     us.push(slider(root, '車速', 10, 200, 10, V, function (v) { return v + ' km/h'; }, 'v', function (v) { V = v; draw(); }));
     us.push(slider(root, '逆光／頭燈眩光', 0, 100, 5, GL, function (v) { return v + '%'; }, 'g', function (v) { GL = v; draw(); }));
     function acc(lx, v, sh, gl, ir) { var blur = v / 3.6 / sh * 1000, light = ir ? 1 : clamp(0.55 + 0.15 * lx, 0.1, 1), expo = clamp(sh <= 250 ? 1 : sh <= 1000 ? (lx >= 1 || ir ? 1 : 0.85) : (lx >= 2 || ir ? 1 : 0.7), 0, 1);
-      return clamp(0.985 * light * expo * Math.exp(-blur / 120) * (1 - gl / 100 * 0.45), 0, 1); }
+      return clamp(0.985 * light * expo * Math.exp(-blur / 300) * (1 - gl / 100 * 0.3), 0, 1); }
     function draw() { var d1 = [], d2 = []; for (var l = -1; l <= 5.001; l += 0.1) { d1.push([l, acc(l, V, SH, GL, false) * 100]); d2.push([l, acc(l, V, SH, GL, true) * 100]); }
       var a = acc(LX, V, SH, GL, false), b = acc(LX, V, SH, GL, true), blur = V / 3.6 / SH * 1000;
       view.innerHTML = chart(620, 240, [{ d: d1, c: OR, n: '一般攝影機' }, { d: d2, c: BL, n: '加紅外線補光' }], { x0: -1, x1: 5, y0: 0, y1: 100, xl: '環境亮度（10 的次方 lux）', pts: [{ x: LX, y: a * 100, c: OR }, { x: LX, y: b * 100, c: BL }] });
-      inf.innerHTML = '曝光期間車子移動約 <b>' + Math.round(blur) + ' mm</b>，' + (blur > 60 ? '影像會糊掉。' : '還算清晰。') + '一般攝影機辨識率約 <b>' + Math.round(a * 100) + '%</b>，加上紅外線補光約 <b>' + Math.round(b * 100) + '%</b>；每 1 萬台車約有 ' + Math.round((1 - b) * 10000) + ' 台需要重拍或人工確認。' +
+      inf.innerHTML = '曝光期間車子移動約 <b>' + Math.round(blur) + ' mm</b>，' + (blur > 100 ? '影像會糊掉。' : '還算清晰。') + '一般攝影機辨識率約 <b>' + Math.round(a * 100) + '%</b>，加上紅外線補光約 <b>' + Math.round(b * 100) + '%</b>；每 1 萬台車約有 ' + Math.round((1 - b) * 10000) + ' 台需要重拍或人工確認。' +
         '<br>英文維基百科：專用攝影機理想快門約 1/1000 秒；常見困難包括解析度不足、動態模糊、眩光、拖車架擋住、各地車牌樣式不同。許多系統用紅外線補光與反光車牌，讓夜間也能讀取。' + small('辨識率模型為教學示意，非任何實際系統的數據。');
     }
     us.forEach(function (u) { u(); });
