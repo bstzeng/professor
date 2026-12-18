@@ -54776,6 +54776,57 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "tides-currents",
+      category: "science",
+      title: "潮汐與洋流",
+      description:
+        "海水為什麼一天漲退兩次？從月球與太陽的引力差、兩個海水隆起、新月滿月的大潮與上下弦月的小潮談起，看台灣海峽為什麼潮差大、東岸為什麼小；再看風吹出的環流圈、讓洋流偏轉的科氏力、台灣東邊寬約 100 公里的黑潮，以及深海慢速的溫鹽環流；最後談潮汐表與海邊安全、朗斯與始華湖潮汐電廠、黑潮發電與聖嬰現象。附大小潮、科氏力與潮汐表互動實驗。",
+      icon: "🌊",
+      url: "topics/tides-currents/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/tides-currents/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/tides-currents/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜潮汐：月亮拉著海水",
+          courses: [
+            { title: "海水的漲退", url: "topics/tides-currents/lesson-01.html" },
+            { title: "一天兩次潮", url: "topics/tides-currents/lesson-02.html" },
+            { title: "大潮與小潮", url: "topics/tides-currents/lesson-03.html" },
+            { title: "台灣的潮汐", url: "topics/tides-currents/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜洋流：海洋的輸送帶",
+          courses: [
+            { title: "風吹出來的洋流", url: "topics/tides-currents/lesson-05.html" },
+            { title: "科氏力：地球自轉的影響", url: "topics/tides-currents/lesson-06.html" },
+            { title: "黑潮", url: "topics/tides-currents/lesson-07.html" },
+            { title: "溫鹽環流", url: "topics/tides-currents/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜潮汐與洋流的用途",
+          courses: [
+            { title: "潮汐表與生活", url: "topics/tides-currents/lesson-09.html" },
+            { title: "潮汐發電與洋流發電", url: "topics/tides-currents/lesson-10.html" },
+            { title: "聖嬰現象與漂流物", url: "topics/tides-currents/lesson-11.html" },
+          ],
+        },
+      ],
     }
   ]
 };

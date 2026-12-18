@@ -32,10 +32,10 @@ JS = r"""
     var inf = info(root);
     us.push(slider(root, '緯度', 0, 90, 5, LAT, function (v) { return v + '°'; }, 'l', function (v) { LAT = v; draw(); }));
     us.push(slider(root, '移動速度', 1, 20, 1, V, function (v) { return v + ' m/s'; }, 'v', function (v) { V = v; draw(); }));
-    function draw() { var f = 2 * 7.292e-5 * Math.sin(LAT * Math.PI / 180) * (NH ? 1 : -1), o = '', x = 0, y = 0, vx = 0, vy = V, dt = 600, pts = [], sc = 0.0006;
-      for (var i = 0; i < 240; i++) { var ax = f * vy, ay = -f * vx; vx += ax * dt; vy += ay * dt; x += vx * dt; y += vy * dt; pts.push(n1(320 + x * sc) + ' ' + n1(250 - y * sc)); }
-      o += rc(20, 10, 600, 260, '#e3f2fd', '', 0) + ci(320, 250, 5, BL) + pa('M 320 250 L 320 20', '#90a4ae', 1, 'none', 'stroke-dasharray="4 4"') + tx(326, 30, '如果沒有科氏力', 9, '#78909c', 'start');
-      o += pa('M ' + pts.join(' L '), RD, 2.5) + tx(320, 268, '出發點（往北走）', 9.5, BL);
+    function draw() { var f = 2 * 7.292e-5 * Math.sin(LAT * Math.PI / 180) * (NH ? 1 : -1), o = '', x = 0, y = 0, vx = 0, vy = V, dt = 600, pts = [], Rm = Math.abs(f) > 1e-9 ? V / Math.abs(f) : 1e12, sc = Math.min(0.0006, 110 / Math.min(Rm, V * dt * 240));
+      for (var i = 0; i < 240; i++) { var ax = f * vy, ay = -f * vx; vx += ax * dt; vy += ay * dt; x += vx * dt; y += vy * dt; pts.push(n1(320 + x * sc) + ' ' + n1(140 - y * sc)); }
+      o += rc(20, 10, 600, 260, '#e3f2fd', '', 0) + ci(320, 140, 5, BL) + pa('M 320 140 L 320 20', '#90a4ae', 1, 'none', 'stroke-dasharray="4 4"') + tx(326, 30, '如果沒有科氏力', 9, '#78909c', 'start');
+      o += pa('M ' + pts.join(' L '), RD, 2.5) + tx(320, 160, '出發點（往北走）', 9.5, BL) + tx(30, 262, '圖的比例會自動縮放', 8.5, '#90a4ae', 'start');
       var R = Math.abs(f) > 1e-9 ? V / Math.abs(f) / 1000 : Infinity;
       view.innerHTML = svgw('0 0 640 280', o);
       inf.innerHTML = '在旋轉的地球上看，移動的水和空氣會被偏轉：<b>北半球向右、南半球向左</b>。這不是真的有一隻手在推，而是因為我們站在一個會轉的「轉盤」上。' +
