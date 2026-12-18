@@ -54726,6 +54726,56 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "aurora-space-weather",
+      category: "science",
+      title: "極光與太空天氣",
+      description:
+        "極光是怎麼來的？從每秒 250～750 公里的太陽風、太陽黑子、閃焰與日冕物質拋射談起，看地球磁場怎麼把帶電粒子引到兩極，為什麼綠光、紅光、紫光出現在不同高度，極光橢圓帶在哪裡、台灣看不看得到；再看 1859 年卡靈頓事件、1989 年魁北克大停電、2024 年 5 月 G5 磁暴，以及太空天氣怎麼影響衛星、GPS、短波與電網，Kp 指數又怎麼預報。附磁力線、極光顏色與 Kp 可見緯度互動實驗。",
+      icon: "🌌",
+      url: "topics/aurora-space-weather/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/aurora-space-weather/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/aurora-space-weather/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜太陽：風暴的源頭",
+          courses: [
+            { title: "天空的布幕", url: "topics/aurora-space-weather/lesson-01.html" },
+            { title: "太陽風與太陽黑子", url: "topics/aurora-space-weather/lesson-02.html" },
+            { title: "閃焰與日冕物質拋射", url: "topics/aurora-space-weather/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜地球的磁場與極光",
+          courses: [
+            { title: "地球的磁場盾牌", url: "topics/aurora-space-weather/lesson-04.html" },
+            { title: "綠、紅、紫：極光的顏色", url: "topics/aurora-space-weather/lesson-05.html" },
+            { title: "極光橢圓帶", url: "topics/aurora-space-weather/lesson-06.html" },
+            { title: "台灣看得到極光嗎？", url: "topics/aurora-space-weather/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜太空天氣的影響",
+          courses: [
+            { title: "卡靈頓事件與魁北克大停電", url: "topics/aurora-space-weather/lesson-08.html" },
+            { title: "衛星、GPS 與無線電", url: "topics/aurora-space-weather/lesson-09.html" },
+            { title: "太空天氣預報", url: "topics/aurora-space-weather/lesson-10.html" },
+          ],
+        },
+      ],
     }
   ]
 };
