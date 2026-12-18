@@ -14,7 +14,8 @@ JS = r"""
       o += ln(cx, top, cx, bot, '#90a4ae', 1) + tx(cx, 20, '0', 9, '#90a4ae');
       var pts = []; for (var z = 0; z <= 1.0001; z += 0.02) { var s = -C + C * 1.5 * (1 - Math.pow(2 * z - 1, 2)); pts.push([cx + s * sc, top + z * (bot - top)]); }
       o += pa(poly(pts) + ' L ' + cx + ' ' + bot + ' L ' + cx + ' ' + top + ' Z', BL, 2, 'rgba(58,110,165,0.15)');
-      o += tx(cx - 70, top + 12, '壓應力', 9.5, BL) + tx(cx + 70, (top + bot) / 2, '中心拉應力', 9.5, OR) + tx(cx, bot + 16, '玻璃厚度方向的應力分布', 9.5, '#78909c');
+      if (C === 0) o += tx(cx + 10, (top + bot) / 2, '退火玻璃：幾乎沒有殘餘應力', 9.5, '#78909c', 'start'); else o += tx(cx - 70, top + 12, '壓應力', 9.5, BL) + tx(cx + 70, (top + bot) / 2, '中心拉應力', 9.5, OR);
+      o += tx(cx, bot + 16, '玻璃厚度方向的應力分布', 9.5, '#78909c');
       var bx = 330, by = 40, bw = 280, bh = 190; o += rc(bx, by, bw, bh, brk ? '#eceff1' : 'rgba(129,212,250,0.25)', '#90a4ae', 4);
       if (brk) { var r = rng(3), n = C >= 69 ? 140 : C > 20 ? 25 : 8, cxx = bx + bw / 2, cyy = by + bh / 2;
         if (C >= 69) { for (var i = 0; i < n; i++) { var x = bx + r() * bw, y = by + r() * bh; o += pa('M ' + n1(x) + ' ' + n1(y) + ' l ' + n1(r() * 18 - 9) + ' ' + n1(r() * 18 - 9) + ' l ' + n1(r() * 18 - 9) + ' ' + n1(r() * 18 - 9), '#546e7a', 1); } }
@@ -62,7 +63,7 @@ JS = r"""
       var r0 = 22, sp = 2 * r0 * (1 - 0.18 * neck), grow = T > 1420 ? (T - 1420) / 80 : 0;
       for (var i = 0; i < 5; i++) for (var j = 0; j < 4; j++) { var x = 60 + i * sp, y = 50 + j * sp; o += ci(x, y, r0 * (1 + 0.08 * neck) * (1 + grow * ((i + j) % 3 === 0 ? 0.3 : -0.1)), '#d7ccc8', '#8d6e63', 1.2); }
       o += rc(300, 40, 300, 26, '#eceff1', '', 4) + rc(300, 40, rho * 300, 26, rho > 0.95 ? GN : OR, '', 4) + tx(450, 58, '緻密度 ' + Math.round(rho * 100) + '%', 11, '#fff');
-      o += tx(300, 95, '孔隙率：' + Math.round((1 - rho) * 100) + '%', 11, 'var(--text)', 'start') + tx(300, 118, '體積收縮（線收縮）：約 ' + f1(shrink) + '%', 11, 'var(--text)', 'start');
+      o += tx(300, 95, '孔隙率：' + Math.round((1 - rho) * 100) + '%', 11, 'var(--text)', 'start') + tx(300, 118, '尺寸收縮（每個方向）：約 ' + f1(shrink) + '%', 11, 'var(--text)', 'start');
       if (grow > 0) o += tx(300, 141, '溫度過高：晶粒異常長大、可能變形', 11, RD, 'start');
       view.innerHTML = svgw('0 0 640 240', o);
       inf.innerHTML = '<b>燒結</b>是在<b>不熔化</b>的溫度下，讓粉末顆粒之間的原子擴散、長出「頸部」連在一起，孔隙逐漸消失，整塊變得緻密堅硬（英文維基百科）。陶瓷燒結一般在材料熔點的 50～80% 開始。' +

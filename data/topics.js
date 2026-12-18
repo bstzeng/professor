@@ -55031,6 +55031,56 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "glass-ceramics",
+      category: "tech",
+      title: "玻璃與陶瓷",
+      description:
+        "玻璃是固體還是液體？從非晶質的原子排列、沙子加純鹼的配方、讓窗戶平得像鏡子的浮法製程談起，破解「老窗戶玻璃會流動」的迷思；再看強化玻璃為什麼強四倍、破了碎成小顆粒，夾層玻璃、Pyrex 硼矽玻璃、手機的化學強化玻璃與光纖；最後看陶器炻器瓷器的差別、燒結與上釉、源自中國的瓷器，以及太空梭隔熱瓦等精密陶瓷。附強化玻璃應力、冷卻與結晶、燒結互動實驗。",
+      icon: "🏺",
+      url: "topics/glass-ceramics/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/glass-ceramics/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/glass-ceramics/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜玻璃是什麼",
+          courses: [
+            { title: "凍結的液體", url: "topics/glass-ceramics/lesson-01.html" },
+            { title: "沙子加上助熔劑", url: "topics/glass-ceramics/lesson-02.html" },
+            { title: "平得像鏡子", url: "topics/glass-ceramics/lesson-03.html" },
+            { title: "玻璃會流動嗎？", url: "topics/glass-ceramics/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜各式各樣的玻璃",
+          courses: [
+            { title: "強化玻璃", url: "topics/glass-ceramics/lesson-05.html" },
+            { title: "夾層、硼矽與手機玻璃", url: "topics/glass-ceramics/lesson-06.html" },
+            { title: "會導光的玻璃", url: "topics/glass-ceramics/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜陶瓷：火與土的藝術",
+          courses: [
+            { title: "從泥土到瓷器", url: "topics/glass-ceramics/lesson-08.html" },
+            { title: "燒結與上釉", url: "topics/glass-ceramics/lesson-09.html" },
+            { title: "從中國瓷器到太空梭", url: "topics/glass-ceramics/lesson-10.html" },
+          ],
+        },
+      ],
     }
   ]
 };
