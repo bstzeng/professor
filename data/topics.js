@@ -55181,6 +55181,462 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "ai-coding",
+      category: "ai",
+      title: "用 AI 寫程式：從補全到程式代理",
+      description:
+        "從 2021 年 GitHub Copilot 的自動補全、聊天機器人除錯，到會自己讀檔、修改、跑測試的程式代理（Claude Code、Cursor 等）；認識 Karpathy 提出的 vibe coding、非工程師怎麼用 AI 做小工具，以及 METR 研究「自認快 20%、實際慢 19%」的落差；最後學會審查 AI 程式碼、用測試當安全網、注意資安與授權，並思考工程師的工作會怎麼變。附三種協作方式、找出程式問題、測試安全網互動實驗。",
+      icon: "💻",
+      url: "topics/ai-coding/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/ai-coding/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/ai-coding/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜從補全到代理",
+          courses: [
+            { title: "AI 寫程式的三個階段", url: "topics/ai-coding/lesson-01.html" },
+            { title: "主要的工具", url: "topics/ai-coding/lesson-02.html" },
+            { title: "代理是怎麼工作的", url: "topics/ai-coding/lesson-03.html" },
+            { title: "怎麼交代任務", url: "topics/ai-coding/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜vibe coding 與非工程師",
+          courses: [
+            { title: "什麼是 vibe coding", url: "topics/ai-coding/lesson-05.html" },
+            { title: "非工程師也能做小工具", url: "topics/ai-coding/lesson-06.html" },
+            { title: "真的變快了嗎", url: "topics/ai-coding/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜品質、安全與職涯",
+          courses: [
+            { title: "看懂並審查 AI 的程式碼", url: "topics/ai-coding/lesson-08.html" },
+            { title: "測試是安全網", url: "topics/ai-coding/lesson-09.html" },
+            { title: "資安與授權", url: "topics/ai-coding/lesson-10.html" },
+            { title: "工程師的工作會怎麼變", url: "topics/ai-coding/lesson-11.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "ai-evaluation",
+      category: "ai",
+      title: "怎麼評估 AI：看懂排行榜與自己做測試",
+      description:
+        "新模型總說在某某測驗「超越對手」，該怎麼看？認識 MMLU、HumanEval、SWE-bench、人類最後的考試、ARC-AGI 等基準測驗，以及分數飽和、題目出錯；再看分數為什麼會騙人：抽樣誤差、考古題外洩的資料污染、古德哈特定律，和 Arena 人類投票排行榜的優缺點；最後學會用 LLM 當評審、做一份自己的 20 題測試、上線後持續評估，以及看懂發表會的檢查清單。附誤差、資料污染、投票排名互動實驗。",
+      icon: "📏",
+      url: "topics/ai-evaluation/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/ai-evaluation/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/ai-evaluation/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜基準測驗是什麼",
+          courses: [
+            { title: "為什麼要考試", url: "topics/ai-evaluation/lesson-01.html" },
+            { title: "常見的基準測驗", url: "topics/ai-evaluation/lesson-02.html" },
+            { title: "分數飽和", url: "topics/ai-evaluation/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜分數為什麼會騙人",
+          courses: [
+            { title: "誤差：題目夠多嗎", url: "topics/ai-evaluation/lesson-04.html" },
+            { title: "資料污染", url: "topics/ai-evaluation/lesson-05.html" },
+            { title: "古德哈特定律", url: "topics/ai-evaluation/lesson-06.html" },
+            { title: "人類投票的排行榜", url: "topics/ai-evaluation/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜自己動手評估",
+          courses: [
+            { title: "LLM 當評審", url: "topics/ai-evaluation/lesson-08.html" },
+            { title: "做一份自己的測試題", url: "topics/ai-evaluation/lesson-09.html" },
+            { title: "上線之後的評估", url: "topics/ai-evaluation/lesson-10.html" },
+            { title: "看懂模型發表會", url: "topics/ai-evaluation/lesson-11.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "rag-knowledge-base",
+      category: "ai",
+      title: "RAG 與企業知識庫實作",
+      description:
+        "怎麼讓 AI 回答公司內部文件的問題？從 RAG（檢索增強生成）的四個步驟、把意思變成數字的嵌入、HNSW 向量資料庫談起；再學切塊、BM25 關鍵字加向量的混合檢索與重排序，以及企業最在意的引用出處、權限控管、文件更新與提示注入；最後看 RAG 為什麼還是會答錯、怎麼分開評估檢索與回答，和從原型到上線的實作清單。附切塊大小、向量與 top-k、混合檢索互動實驗。",
+      icon: "📚",
+      url: "topics/rag-knowledge-base/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/rag-knowledge-base/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/rag-knowledge-base/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜RAG 的原理",
+          courses: [
+            { title: "為什麼需要 RAG", url: "topics/rag-knowledge-base/lesson-01.html" },
+            { title: "RAG 的四個步驟", url: "topics/rag-knowledge-base/lesson-02.html" },
+            { title: "嵌入：把意思變成數字", url: "topics/rag-knowledge-base/lesson-03.html" },
+            { title: "向量資料庫", url: "topics/rag-knowledge-base/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜實作的關鍵選擇",
+          courses: [
+            { title: "切塊", url: "topics/rag-knowledge-base/lesson-05.html" },
+            { title: "混合檢索與重排序", url: "topics/rag-knowledge-base/lesson-06.html" },
+            { title: "引用、權限與更新", url: "topics/rag-knowledge-base/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜評估與進階",
+          courses: [
+            { title: "RAG 為什麼還是會答錯", url: "topics/rag-knowledge-base/lesson-08.html" },
+            { title: "怎麼評估 RAG", url: "topics/rag-knowledge-base/lesson-09.html" },
+            { title: "從原型到上線", url: "topics/rag-knowledge-base/lesson-10.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "ai-law-governance",
+      category: "ai",
+      title: "AI 的法規與治理",
+      description:
+        "AI 該怎麼管？從歐盟《人工智慧法》的四級風險、通用目的 AI 模型的特別規定與以營業額計算的罰款談起；比較美國、中國、英國的不同路線，認識台灣的《人工智慧基本法》與布萊切利以來的國際峰會；最後看 AI 訓練資料與生成作品的著作權爭議、個資與深偽、律師引用捏造判例被罰的責任問題，以及公司該怎麼訂 AI 使用政策。附風險分級練習、罰款計算、各國路線互動實驗。",
+      icon: "⚖️",
+      url: "topics/ai-law-governance/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/ai-law-governance/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/ai-law-governance/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜歐盟《人工智慧法》",
+          courses: [
+            { title: "為什麼要管 AI", url: "topics/ai-law-governance/lesson-01.html" },
+            { title: "依風險分級", url: "topics/ai-law-governance/lesson-02.html" },
+            { title: "通用目的 AI 與罰則", url: "topics/ai-law-governance/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜各國的做法",
+          courses: [
+            { title: "美國、中國、英國", url: "topics/ai-law-governance/lesson-04.html" },
+            { title: "台灣的《人工智慧基本法》", url: "topics/ai-law-governance/lesson-05.html" },
+            { title: "國際合作與峰會", url: "topics/ai-law-governance/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 C｜著作權、個資與企業治理",
+          courses: [
+            { title: "AI 與著作權", url: "topics/ai-law-governance/lesson-07.html" },
+            { title: "個資、深偽與責任", url: "topics/ai-law-governance/lesson-08.html" },
+            { title: "公司的 AI 使用政策", url: "topics/ai-law-governance/lesson-09.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "ai-industry-economics",
+      category: "ai",
+      title: "AI 的產業與經濟學",
+      description:
+        "AI 的錢從哪裡來、流到哪裡去？從晶片、代工封裝、雲端資料中心、模型到應用的五層產業鏈談起，看輝達為什麼是「賣鏟子的人」、台灣在供應鏈的位置；再看訓練與推論成本、DeepSeek 讓輝達單日重挫 18% 的衝擊、推論越來越便宜的傑文斯悖論，以及開源讓模型商品化；最後看星際之門與資料中心的電力競賽、AI 泡沫論的正反論點，和 AI 對工作與經濟的影響。附價值鏈、傑文斯悖論、資本支出回本互動實驗。",
+      icon: "💹",
+      url: "topics/ai-industry-economics/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/ai-industry-economics/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/ai-industry-economics/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜AI 產業鏈",
+          courses: [
+            { title: "從晶片到應用", url: "topics/ai-industry-economics/lesson-01.html" },
+            { title: "輝達：賣鏟子的人", url: "topics/ai-industry-economics/lesson-02.html" },
+            { title: "台灣在 AI 供應鏈的位置", url: "topics/ai-industry-economics/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜成本與價格",
+          courses: [
+            { title: "訓練一次要多少錢", url: "topics/ai-industry-economics/lesson-04.html" },
+            { title: "越來越便宜的推論", url: "topics/ai-industry-economics/lesson-05.html" },
+            { title: "開源與封閉", url: "topics/ai-industry-economics/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 C｜資本、泡沫與影響",
+          courses: [
+            { title: "巨額資本支出", url: "topics/ai-industry-economics/lesson-07.html" },
+            { title: "是泡沫嗎", url: "topics/ai-industry-economics/lesson-08.html" },
+            { title: "對工作與經濟的影響", url: "topics/ai-industry-economics/lesson-09.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "ai-literacy",
+      category: "ai",
+      title: "一般人的 AI 素養",
+      description:
+        "不需要懂技術，也能聰明地用 AI。先弄懂聊天機器人是「預測下一個字」，所以會一本正經地胡說八道，知道它擅長和不擅長什麼；再學怎麼問得好、哪些資料不能貼給 AI、查證回答的三個步驟，以及學生、上班族、長輩怎麼用 AI 幫自己學而不是替自己想；最後學會辨識深偽、防範聲音複製與視訊詐騙，並給自己訂一份 AI 使用守則。適合作為 AI 系列的入門。附出錯風險、隱私分類、查證效果互動練習。",
+      icon: "🧭",
+      url: "topics/ai-literacy/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/ai-literacy/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/ai-literacy/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜AI 是什麼、不是什麼",
+          courses: [
+            { title: "聊天機器人是怎麼回答的", url: "topics/ai-literacy/lesson-01.html" },
+            { title: "幻覺：一本正經地胡說八道", url: "topics/ai-literacy/lesson-02.html" },
+            { title: "AI 擅長和不擅長的事", url: "topics/ai-literacy/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜好好地用",
+          courses: [
+            { title: "怎麼問得好", url: "topics/ai-literacy/lesson-04.html" },
+            { title: "什麼不能貼給 AI", url: "topics/ai-literacy/lesson-05.html" },
+            { title: "查證三步驟", url: "topics/ai-literacy/lesson-06.html" },
+            { title: "學習與工作中的 AI", url: "topics/ai-literacy/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜假的越來越真",
+          courses: [
+            { title: "辨識 AI 生成的內容", url: "topics/ai-literacy/lesson-08.html" },
+            { title: "當 AI 被拿來詐騙", url: "topics/ai-literacy/lesson-09.html" },
+            { title: "在 AI 時代保持判斷力", url: "topics/ai-literacy/lesson-10.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "ai-security-scams",
+      category: "ai",
+      title: "AI 資安與 AI 詐騙",
+      description:
+        "AI 讓詐騙全面升級：15 秒錄音就能複製聲音、香港 Arup 員工在全員深偽的視訊會議中匯出 2 億港元、AI 寫的釣魚信點擊率高出三倍、殺豬盤詐騙園區用 AI 同時跟多國受害者「談戀愛」。再看攻擊 AI 系統本身的提示注入、越獄與資料外洩，以及「假設 AI 會被騙」的防禦原則；最後學會看詐騙流程而不是看臉、家庭防護清單，和被騙後該怎麼做。附詐騙紅旗、聲音複製來電、AI 釣魚信互動練習。",
+      icon: "🛡️",
+      url: "topics/ai-security-scams/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/ai-security-scams/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/ai-security-scams/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜AI 讓詐騙升級",
+          courses: [
+            { title: "聲音複製詐騙", url: "topics/ai-security-scams/lesson-01.html" },
+            { title: "深偽視訊會議", url: "topics/ai-security-scams/lesson-02.html" },
+            { title: "AI 寫的釣魚信", url: "topics/ai-security-scams/lesson-03.html" },
+            { title: "殺豬盤與詐騙園區", url: "topics/ai-security-scams/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜攻擊 AI 系統本身",
+          courses: [
+            { title: "提示注入", url: "topics/ai-security-scams/lesson-05.html" },
+            { title: "資料外洩與越獄", url: "topics/ai-security-scams/lesson-06.html" },
+            { title: "怎麼讓 AI 系統更安全", url: "topics/ai-security-scams/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜保護自己",
+          courses: [
+            { title: "詐騙的共同模式", url: "topics/ai-security-scams/lesson-08.html" },
+            { title: "家庭與個人的防護", url: "topics/ai-security-scams/lesson-09.html" },
+            { title: "如果已經被騙了", url: "topics/ai-security-scams/lesson-10.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "llm-finetuning",
+      category: "ai",
+      title: "微調實戰：從資料到上線",
+      description:
+        "已經懂 LoRA 的原理，接下來怎麼真的做一個微調專案？先判斷該用提示詞、RAG 還是微調，估算顯示記憶體與成本；再花最多力氣在資料：JSONL 對話格式、真實紀錄與合成資料、模型崩潰的風險、品質比數量重要與繁體中文用語；接著用 LoRA／QLoRA、TRL／Unsloth／LLaMA-Factory 等工具訓練，讀懂損失曲線、避開過擬合與災難性遺忘；最後評估成果、用 GGUF／Ollama／vLLM 部署，並注意授權與隱私，附一個完整的電商客服案例。附決策流程、顯示記憶體、LoRA 參數量、損失曲線互動實驗。",
+      icon: "🔧",
+      url: "topics/llm-finetuning/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/llm-finetuning/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/llm-finetuning/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜該不該微調",
+          courses: [
+            { title: "微調是什麼", url: "topics/llm-finetuning/lesson-01.html" },
+            { title: "提示詞、RAG、微調", url: "topics/llm-finetuning/lesson-02.html" },
+            { title: "成本與硬體", url: "topics/llm-finetuning/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜資料是一切",
+          courses: [
+            { title: "資料格式", url: "topics/llm-finetuning/lesson-04.html" },
+            { title: "資料從哪裡來", url: "topics/llm-finetuning/lesson-05.html" },
+            { title: "品質比數量重要", url: "topics/llm-finetuning/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 C｜訓練",
+          courses: [
+            { title: "LoRA 與 QLoRA", url: "topics/llm-finetuning/lesson-07.html" },
+            { title: "訓練工具與超參數", url: "topics/llm-finetuning/lesson-08.html" },
+            { title: "讀懂損失曲線", url: "topics/llm-finetuning/lesson-09.html" },
+          ],
+        },
+        {
+          title: "模組 D｜評估與上線",
+          courses: [
+            { title: "評估微調的成果", url: "topics/llm-finetuning/lesson-10.html" },
+            { title: "部署：讓模型跑起來", url: "topics/llm-finetuning/lesson-11.html" },
+            { title: "授權、隱私與一個完整案例", url: "topics/llm-finetuning/lesson-12.html" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "finetune-multimodal",
+      category: "ai",
+      title: "圖像、語音與嵌入模型的微調",
+      description:
+        "微調不只用在聊天模型。圖像：用文字反轉、LoRA、DreamBooth 讓模型學會你的貓、你的吉祥物或品牌畫風，學會挑照片、寫標註、避開過擬合；語音：從 15 秒聲音複製到用數小時錄音微調語音合成與辨識，以及同意與防濫用的倫理底線；最後是讓 RAG 找得更準的嵌入與重排序模型微調、小型分類模型，和讓模型看懂發票與瑕疵影像的視覺語言模型微調。是〈微調實戰〉的延伸。附圖像 LoRA 步數、嵌入模型微調、各模態資料量互動實驗。",
+      icon: "🎛️",
+      url: "topics/finetune-multimodal/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/finetune-multimodal/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/finetune-multimodal/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜圖像模型的微調",
+          courses: [
+            { title: "為什麼要微調圖像模型", url: "topics/finetune-multimodal/lesson-01.html" },
+            { title: "DreamBooth：幾張照片學會一個主體", url: "topics/finetune-multimodal/lesson-02.html" },
+            { title: "圖像 LoRA 實作", url: "topics/finetune-multimodal/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜語音模型的微調",
+          courses: [
+            { title: "聲音複製與語音合成", url: "topics/finetune-multimodal/lesson-04.html" },
+            { title: "語音辨識的微調", url: "topics/finetune-multimodal/lesson-05.html" },
+            { title: "聲音的倫理與法律", url: "topics/finetune-multimodal/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 C｜嵌入、重排序與視覺模型",
+          courses: [
+            { title: "微調嵌入模型", url: "topics/finetune-multimodal/lesson-07.html" },
+            { title: "重排序模型與分類器", url: "topics/finetune-multimodal/lesson-08.html" },
+            { title: "視覺語言模型的微調", url: "topics/finetune-multimodal/lesson-09.html" },
+          ],
+        },
+      ],
     }
   ]
 };

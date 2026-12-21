@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 6 課：混合檢索與重排序 ｜ RAG 與企業知識庫 ｜ 博雅書院</title>
+<meta name="description" content="關鍵字也很重要">
+<link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../../index.html" class="brand">🏛 博雅書院</a>
+    <nav class="site-nav">
+      <a href="../../index.html">首頁</a>
+      <a href="../../index.html#topics">主題</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <nav class="breadcrumb">
+      <a href="../../index.html">首頁</a>
+      <span class="sep">/</span>
+      <a href="index.html">RAG 與知識庫</a>
+      <span class="sep">/</span>
+      <span>第 6 課</span>
+    </nav>
+
+    <header class="lesson-header">
+      <div class="eyebrow">模組 B｜實作的關鍵選擇 · 第 6 課</div>
+      <h1>混合檢索與重排序</h1>
+    </header>
+
+    <article class="lesson-content">
+
+      <div class="callout">
+        <h3>這一課的目標</h3>
+        <ul>
+          <li>能回答：BM25 是怎麼判斷相關性的？</li>
+          <li>能回答：向量檢索在哪些情況容易失手？</li>
+          <li>能回答：重排序為什麼要分兩階段？</li>
+        </ul>
+      </div>
+
+      <script>
+      (function () {
+        if (window.__kragLib) return; window.__kragLib = 1;
+
+        function btn(t, k) { var b = document.createElement('button'); b.type = 'button'; b.textContent = t; if (k !== undefined) b.setAttribute('data-k', k);
+          b.style.cssText = 'padding:4px 10px;margin:4px 6px 0 0;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer;font:inherit;font-size:0.9em'; return b; }
+        function mark(bar, k) { bar.querySelectorAll('button').forEach(function (b) { var on = b.getAttribute('data-k') === String(k); b.style.background = on ? 'var(--accent-soft)' : 'var(--surface)'; b.style.fontWeight = on ? 'bold' : 'normal'; }); }
+        function head(root, q) { if (q) { var p = document.createElement('p'); p.style.margin = '0 0 8px'; p.innerHTML = q; root.appendChild(p); } }
+        function el(tag, css, html) { var e = document.createElement(tag); if (css) e.style.cssText = css; if (html !== undefined) e.innerHTML = html; return e; }
+        function n1(v) { return Math.round(v * 10) / 10; }
+        function f1(v) { return (Math.round(v * 10) / 10).toString(); }
+        function f2(v) { return (Math.round(v * 100) / 100).toString(); }
+        function tx(x, y, s, sz, c, anc) { return '<text x="' + n1(x) + '" y="' + n1(y) + '" font-size="' + sz + '" fill="' + (c || 'currentColor') + '" text-anchor="' + (anc || 'middle') + '">' + s + '</text>'; }
+        function ln(x1, y1, x2, y2, c, w, ex) { return '<line x1="' + n1(x1) + '" y1="' + n1(y1) + '" x2="' + n1(x2) + '" y2="' + n1(y2) + '" stroke="' + c + '" stroke-width="' + (w || 1) + '" ' + (ex || '') + '/>'; }
+        function svgw(vb, inner) { return '<svg viewBox="' + vb + '" style="width:100%;display:block;color:var(--text)">' + inner + '</svg>'; }
+        function slider(root, lab, min, max, step, val, fmt, k, cb) { var l = el('label', 'display:block;font-size:0.88em;margin-top:6px', lab + '：<b></b>'); var s = document.createElement('input');
+          s.type = 'range'; s.min = min; s.max = max; s.step = step; s.value = val; s.style.cssText = 'width:100%;display:block'; if (k) s.setAttribute('data-k', k); l.appendChild(s); root.appendChild(l);
+          function u() { l.querySelector('b').textContent = fmt(+s.value); cb(+s.value); } s.addEventListener('input', u); return u; }
+        function nice(lo, hi, n) { var span = hi - lo || 1, st = Math.pow(10, Math.floor(Math.log10(span / n))), e = span / n / st; st *= e >= 5 ? 5 : e >= 2 ? 2 : 1; var t = [], v = Math.ceil(lo / st - 1e-9) * st; for (; v <= hi + 1e-9; v += st) t.push(Math.round(v / st) * st); return t; }
+        function fmtT(v) { var a = Math.abs(v); return a >= 1e6 ? f1(v / 1e6) + 'M' : a >= 1e4 ? f1(v / 1e3) + 'k' : (Math.round(v * 100) / 100).toString(); }
+        var CID = 0;
+        function chart(W, H, S, o) { o = o || {}; var L = 48, R = 12, T = 22, B = 34, xs = [], ys = [];
+          S.forEach(function (s) { s.d.forEach(function (p) { xs.push(p[0]); if (isFinite(p[1])) ys.push(p[1]); }); });
+          var x0 = o.x0 !== undefined ? o.x0 : Math.min.apply(null, xs), x1 = o.x1 !== undefined ? o.x1 : Math.max.apply(null, xs);
+          var y0 = o.y0 !== undefined ? o.y0 : Math.min(0, Math.min.apply(null, ys)), y1 = o.y1 !== undefined ? o.y1 : Math.max.apply(null, ys) * 1.08 || 1;
+          function sx(v) { return L + (v - x0) / (x1 - x0 || 1) * (W - L - R); } function sy(v) { return H - B - (v - y0) / (y1 - y0 || 1) * (H - T - B); }
+          var id = 'qc' + (++CID), g = '<clipPath id="' + id + '"><rect x="' + L + '" y="' + (T - 2) + '" width="' + (W - L - R) + '" height="' + (H - T - B + 4) + '"/></clipPath>';
+          nice(y0, y1, 4).forEach(function (v) { g += ln(L, sy(v), W - R, sy(v), 'var(--border)', 0.6, 'stroke-dasharray="2 3"') + tx(L - 5, sy(v) + 3, fmtT(v), 9, 'var(--text-muted)', 'end'); });
+          nice(x0, x1, 6).forEach(function (v) { g += tx(sx(v), H - B + 14, fmtT(v), 9, 'var(--text-muted)'); });
+          g += ln(L, T - 4, L, H - B, '#999') + ln(L, H - B, W - R, H - B, '#999');
+          if (o.xl) g += tx((L + W - R) / 2, H - 4, o.xl, 9.5, 'var(--text-muted)');
+          if (o.yl) g += tx(L - 40, T - 8, o.yl, 9.5, 'var(--text-muted)', 'start');
+          (o.hl || []).forEach(function (h) { g += ln(L, sy(h.y), W - R, sy(h.y), h.c, 1, 'stroke-dasharray="5 4"') + tx(W - R - 2, sy(h.y) - 4, h.n, 9, h.c, 'end'); });
+          (o.vl || []).forEach(function (h) { g += ln(sx(h.x), T, sx(h.x), H - B, h.c, 1, 'stroke-dasharray="5 4"') + tx(sx(h.x) + 3, H - B - 6, h.n, 9, h.c, 'start'); });
+          S.forEach(function (s) { var d = '', m = 'M'; s.d.forEach(function (p) { if (!isFinite(p[1])) { m = 'M'; return; } d += m + n1(sx(p[0])) + ' ' + n1(sy(Math.max(Math.min(p[1], y1 + (y1 - y0)), y0 - (y1 - y0)))); m = 'L'; });
+            g += '<path clip-path="url(#' + id + ')" d="' + d + '" fill="none" stroke="' + s.c + '" stroke-width="' + (s.w || 2) + '"' + (s.dash ? ' stroke-dasharray="' + s.dash + '"' : '') + '/>'; });
+          (o.pts || []).forEach(function (p) { g += '<circle cx="' + n1(sx(p.x)) + '" cy="' + n1(sy(Math.min(p.y, y1))) + '" r="5" fill="' + p.c + '"/>' + (p.n ? tx(sx(p.x) + 8, sy(Math.min(p.y, y1)) - 6, p.n, 10, p.c, 'start') : ''); });
+          var lx = L + 8, ly = T + 2; S.forEach(function (s) { if (!s.n) return; g += ln(lx, ly, lx + 16, ly, s.c, 2.5, s.dash ? 'stroke-dasharray="' + s.dash + '"' : '') + tx(lx + 20, ly + 4, s.n, 9.5, 'currentColor', 'start'); lx += 34 + s.n.length * 10.5; if (lx > W - 120) { lx = L + 8; ly += 15; } });
+          return svgw('0 0 ' + W + ' ' + H, g); }
+        function rexp(m) { return -Math.log(1 - Math.random()) * m; }
+
+        var BL = '#3a6ea5', OR = '#d9822b', RD = '#d0564f', GN = '#4a9a5e', GY = '#9aa3ad', PU = '#8a5bb5', TL = '#2a9d8f', YL = '#c9a227';
+        function info(root) { var p = el('div', 'margin-top:8px;padding:10px 12px;border-radius:8px;background:var(--accent-soft);line-height:1.7;font-size:0.93em'); root.appendChild(p); return p; }
+        function bar(root) { var b = el('div', 'margin:4px 0'); root.appendChild(b); return b; }
+        function small(s) { return '<br><span style="font-size:0.88em;color:var(--text-muted)">' + s + '</span>'; }
+        function presets(root, list, cb, k0) { var b = bar(root); list.forEach(function (o, i) { var x = btn(o, i); x.onclick = function () { mark(b, i); cb(i); }; b.appendChild(x); }); mark(b, k0 === undefined ? 0 : k0); return b; }
+        function setS(root, k, v) { var s = root.querySelector('input[data-k="' + k + '"]'); if (s) s.value = v; }
+        function rc(x, y, w, h, f, st, rx) { return '<rect x="' + n1(x) + '" y="' + n1(y) + '" width="' + n1(Math.max(w, 0)) + '" height="' + n1(Math.max(h, 0)) + '" rx="' + (rx === undefined ? 4 : rx) + '" fill="' + f + '"' + (st ? ' stroke="' + st + '"' : '') + '/>'; }
+        function ci(x, y, r, f, st, sw) { return '<circle cx="' + n1(x) + '" cy="' + n1(y) + '" r="' + n1(r) + '" fill="' + f + '"' + (st ? ' stroke="' + st + '" stroke-width="' + (sw || 1.5) + '"' : '') + '/>'; }
+        function pa(d, c, w, f, ex) { return '<path d="' + d + '" fill="' + (f || 'none') + '" stroke="' + c + '" stroke-width="' + (w || 1.5) + '" ' + (ex || '') + '/>'; }
+        function poly(pts) { return pts.map(function (p, i) { return (i ? 'L' : 'M') + n1(p[0]) + ' ' + n1(p[1]); }).join(' '); }
+        function tbl(h, rows) { var s = '<table style="border-collapse:collapse;width:100%;font-size:0.86em;margin-top:6px"><tr>' + h.map(function (x) { return '<th style="border:1px solid var(--border);padding:3px 5px;background:var(--accent-soft)">' + x + '</th>'; }).join('') + '</tr>';
+          rows.forEach(function (r) { s += '<tr>' + r.map(function (c, j) { return '<td style="border:1px solid var(--border);padding:3px 5px;text-align:' + (j ? 'center' : 'left') + '">' + c + '</td>'; }).join('') + '</tr>'; }); return s + '</table>'; }
+        function rng(seed) { var a = (seed || 1) >>> 0; return function () { a = (a + 0x6D2B79F5) >>> 0; var t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+        function gauss(r) { var u = Math.max(r(), 1e-9), v = r(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); }
+        function pct(v) { return f1(v * 100) + '%'; }
+        function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
+
+        /* 生平時間軸 */
+        function initTimeline(root, cfg) { head(root, cfg.q);
+          var E = cfg.ev, cats = cfg.cats, sel = -1, cg = 0, view = el('div'), u1;
+          var CC = [BL, OR, GN, RD, PU, TL, YL];
+          presets(root, ['全部'].concat(cats), function (i) { cg = i; draw(); }, 0);
+          u1 = slider(root, '移動到第幾個事件', 0, E.length - 1, 1, 0, function (v) { return (v + 1) + '／' + E.length; }, 'i', function (v) { sel = v; draw(); });
+          root.appendChild(view); var inf = info(root);
+          function draw() { var y0 = E[0][0], y1 = E[E.length - 1][0], W = 600, o = '', X = function (y) { return 20 + (y - y0) / Math.max(1, y1 - y0) * W; };
+            o += ln(20, 60, 620, 60, '#99a', 2);
+            var step = Math.max(1, Math.round((y1 - y0) / 8 / 5) * 5) || 5; for (var y = Math.ceil(y0 / step) * step; y <= y1; y += step) o += ln(X(y), 56, X(y), 64, '#99a', 1) + tx(X(y), 80, y, 10, 'var(--text-muted)');
+            E.forEach(function (e, i) { var on = !cg || e[3] === cg - 1, c = CC[e[3] % CC.length], yy = 60 - 12 - (i % 3) * 12;
+              if (!on) return; o += ln(X(e[0]), 60, X(e[0]), yy, c, 1) + ci(X(e[0]), yy, i === sel ? 6 : 3.5, i === sel ? RD : c, i === sel ? '#fff' : '', 1.5); });
+            view.innerHTML = svgw('0 0 640 92', o);
+            var e = E[sel < 0 ? 0 : sel];
+            inf.innerHTML = '<b>' + e[0] + ' 年｜' + e[1] + '</b><br>' + e[2] + '<br><span style="font-size:0.88em;color:var(--text-muted)">類別：' + cats[e[3]] + '。拖動滑桿逐一瀏覽，或用上面的按鈕只看某一類事件。</span>'; }
+          u1();
+        }
+
+        /* 問答小測驗：cfg.qs = [[題目, [選項...], 正解索引, 說明], ...] */
+        function initQuiz(root, cfg) { head(root, cfg.q);
+          var Q = cfg.qs, k = 0, got = 0, done = {}, box = el('div'), nav = el('div', 'margin-top:8px');
+          root.appendChild(box); root.appendChild(nav); var inf = info(root);
+          var bp = btn('上一題', 'qp'), bn = btn('下一題', 'qn'), br = btn('重新開始', 'qr'); nav.appendChild(bp); nav.appendChild(bn); nav.appendChild(br);
+          bp.onclick = function () { k = (k + Q.length - 1) % Q.length; draw(); };
+          bn.onclick = function () { k = (k + 1) % Q.length; draw(); };
+          br.onclick = function () { k = 0; got = 0; done = {}; draw(); };
+          function draw() { var q = Q[k]; box.innerHTML = '<div style="margin:6px 0 8px;font-weight:600">第 ' + (k + 1) + '／' + Q.length + ' 題：' + q[0] + '</div>';
+            var g = el('div', 'display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:6px'); box.appendChild(g);
+            q[1].forEach(function (o, i) { var b = btn(o, 'q' + i); b.style.textAlign = 'left';
+              if (k in done) { if (i === q[2]) b.style.background = 'rgba(60,160,90,0.25)'; else if (i === done[k]) b.style.background = 'rgba(210,70,60,0.22)'; }
+              b.onclick = function () { if (!(k in done)) { done[k] = i; if (i === q[2]) got++; } draw(); }; g.appendChild(b); });
+            var n = Object.keys(done).length;
+            inf.innerHTML = (k in done ? (done[k] === q[2] ? '✅ 答對了！' : '❌ 正確答案是「' + q[1][q[2]] + '」。') + '<br>' + q[3] + '<br>' : '點選一個答案。<br>') +
+              '<span style="font-size:0.88em;color:var(--text-muted)">已作答 ' + n + '／' + Q.length + ' 題，答對 ' + got + ' 題。</span>'; }
+          draw();
+        }
+
+        /* 1. 切塊大小 */
+        function initChunk(root, cfg) { head(root, cfg.q);
+          var C = 500, O = 10, us = [];
+          var view = el('div'); root.appendChild(view); var inf = info(root);
+          us.push(slider(root, '每塊長度', 50, 3000, 50, C, function (v) { return v + ' 字'; }, 'c', function (v) { C = v; draw(); }));
+          us.push(slider(root, '相鄰塊重疊', 0, 40, 5, O, function (v) { return v + '%'; }, 'o', function (v) { O = v; draw(); }));
+          function draw() { var d1 = [], d2 = [], d3 = [], best = 0, bx = 0;
+            for (var c = 50; c <= 3000; c += 50) { var cut = 300 / (c + 300) * (1 - O / 100 * 0.8), whole = 1 - cut * 0.9; var focus = 1 / (1 + Math.pow(c / 900, 1.6)); var q = whole * (0.35 + 0.65 * focus); d1.push([c, whole * 100]); d2.push([c, focus * 100]); d3.push([c, q * 100]); if (q > best) { best = q; bx = c; } }
+            var cut0 = 300 / (C + 300) * (1 - O / 100 * 0.8), w0 = 1 - cut0 * 0.9, f0 = 1 / (1 + Math.pow(C / 900, 1.6)), q0 = w0 * (0.35 + 0.65 * f0);
+            view.innerHTML = chart(620, 250, [{ d: d1, c: BL, n: '答案沒被切斷的機率', dash: '5 4' }, { d: d2, c: OR, n: '塊內容夠聚焦', dash: '5 4' }, { d: d3, c: GN, n: '整體找得到正確段落', w: 3 }], { x0: 50, x1: 3000, y0: 0, y1: 100, xl: '每塊字數', vl: [{ x: C, c: RD, n: '目前' }] });
+            inf.innerHTML = '目前每塊 ' + C + ' 字、重疊 ' + O + '%，整體檢索品質約 <b>' + Math.round(q0 * 100) + '</b>（滿分 100）。' +
+              '<br>切太小：一個答案被切成兩半，每塊又缺少上下文。切太大：一塊裡混了很多主題，向量變得「什麼都有一點」，和問題的相似度反而下降，塞進提示詞也比較貴。適度<b>重疊</b>可以減少答案被切斷。這個模型的最佳點在 ' + bx + ' 字附近，但真實的最佳值要拿自己的文件與問題測出來。' + small('曲線是示意模型：假設答案平均長 300 字、主題在約 900 字後開始混雜。');
+          }
+          us.forEach(function (u) { u(); });
+        }
+
+        /* 2. 向量空間與 top-k */
+        function initVec(root, cfg) { head(root, cfg.q);
+          var QI = 0, K = 3, us = [];
+          var DOCS = [['請假規定', 15, 0], ['特休天數', 30, 0], ['加班費計算', 46, 0], ['員工旅遊', 62, 3], ['差旅補助', 80, 1], ['報帳流程', 97, 1], ['發票規定', 114, 1], ['印表機故障', 135, 2], ['VPN 設定', 151, 2], ['密碼重設', 167, 2]];
+          var Q = [['我還有幾天年假？', 24], ['出差住宿能報多少？', 76], ['忘記密碼怎麼辦？', 162]], COL = [BL, OR, PU, GN];
+          var view = el('div'); root.appendChild(view);
+          presets(root, Q.map(function (q) { return q[0]; }), function (i) { QI = i; draw(); }, 0);
+          var inf = info(root);
+          us.push(slider(root, '取回前幾名（top-k）', 1, 6, 1, K, function (v) { return v + ' 段'; }, 'k', function (v) { K = v; draw(); }));
+          function draw() { var q = Q[QI], cx = 320, cy = 205, R = 150, o = '', rad = Math.PI / 180;
+            var sc = DOCS.map(function (d, i) { return [i, Math.cos((d[1] - q[1]) * rad)]; }).sort(function (a, b) { return b[1] - a[1]; }), top = {}; sc.slice(0, K).forEach(function (s) { top[s[0]] = 1; });
+            o += pa('M' + (cx - R) + ' ' + cy + ' A' + R + ' ' + R + ' 0 0 1 ' + (cx + R) + ' ' + cy, 'var(--border)', 1, 'none') + ln(cx - R - 10, cy, cx + R + 10, cy, 'var(--border)', 0.6);
+            DOCS.forEach(function (d, i) { var c = Math.cos(d[1] * rad), s = Math.sin(d[1] * rad), x = cx + c * R, y = cy - s * R; if (top[i]) o += ln(cx, cy, x, y, COL[d[2]], 1.5, 'stroke-dasharray="3 3"'); o += ci(x, y, top[i] ? 7 : 5, COL[d[2]], top[i] ? '#000' : 'none', 1.5) + tx(cx + c * (R + 12), cy - s * (R + 12) + 4, d[0], 9.5, 'var(--text)', c > 0.2 ? 'start' : c < -0.2 ? 'end' : 'middle'); });
+            var qc = Math.cos(q[1] * rad), qs = Math.sin(q[1] * rad);
+            o += ln(cx, cy, cx + qc * R * 0.8, cy - qs * R * 0.8, RD, 3) + tx(cx + qc * R * 0.62 + (qc > 0 ? -14 : 14), cy - qs * R * 0.62 - 6, '問題', 11, RD);
+            view.innerHTML = svgw('0 0 640 220', o);
+            inf.innerHTML = '問題：「' + q[0] + '」。取回的段落（依餘弦相似度）：<br>' + sc.slice(0, K).map(function (s, j) { return (j + 1) + '. ' + DOCS[s[0]][0] + '（相似度 ' + s[1].toFixed(3) + '）'; }).join('<br>') +
+              '<br>嵌入模型把每段文字變成一個向量（這裡畫成半圓上的方向）。意思相近的段落方向接近，<b>餘弦相似度</b>就是兩個方向夾角的餘弦值。k 太大，會撈進不相干的段落；k 太小，可能漏掉答案。' + small('真實的嵌入向量有數百到數千維，這裡壓成二維只是示意。');
+          }
+          us.forEach(function (u) { u(); });
+        }
+
+        /* 3. 混合檢索與重排序 */
+        function initHybrid(root, cfg) { head(root, cfg.q);
+          var A = 50, RR = 0, us = [];
+          var D = [['員工手冊 4.2 節：特別休假依年資計算', 0.55, 0.8, 1], ['公告：2025 年度特休結算方式', 0.9, 0.55, 1], ['論壇閒聊：大家都怎麼請假？', 0.2, 0.75, 0], ['表單代碼 HR-07 特休申請', 0.95, 0.3, 0.6], ['薪資條說明（含未休特休折現）', 0.4, 0.6, 0.8], ['公司旅遊報名辦法', 0.1, 0.5, 0]];
+          var view = el('div'); root.appendChild(view);
+          presets(root, ['只用關鍵字', '各半', '只用向量'], function (i) { A = [100, 50, 0][i]; setS(root, 'a', A); us.forEach(function (u) { u(); }); }, 1);
+          var inf = info(root);
+          us.push(slider(root, '關鍵字（BM25）權重', 0, 100, 5, A, function (v) { return v + '%'; }, 'a', function (v) { A = v; draw(); }));
+          var b = bar(root), bo = btn('開啟重排序'); b.appendChild(bo); bo.onclick = function () { RR = 1 - RR; bo.textContent = RR ? '關閉重排序' : '開啟重排序'; draw(); };
+          function draw() { var a = A / 100, s = D.map(function (d, i) { var h = a * d[1] + (1 - a) * d[2]; return [i, RR ? 0.3 * h + 0.7 * d[3] : h]; }).sort(function (x, y) { return y[1] - x[1]; }), o = '';
+            s.forEach(function (r, j) { var d = D[r[0]], y = 22 + j * 28, good = d[3] >= 0.8; o += tx(14, y + 4, (j + 1) + '.', 11, 'var(--text)', 'start') + rc(36, y - 10, r[1] * 200, 18, good ? GN : '#b0bec5', '', 3) + tx(244, y + 4, d[0], 10.5, good ? 'var(--text)' : '#78909c', 'start'); });
+            view.innerHTML = svgw('0 0 640 180', o);
+            var hit = s.slice(0, 2).filter(function (r) { return D[r[0]][3] >= 0.8; }).length;
+            inf.innerHTML = '問題：「今年特休怎麼算？」前兩名裡有 <b>' + hit + ' / 2</b> 段是真正有用的（綠色）。' +
+              '<br><b>關鍵字檢索（BM25）</b>擅長精確字詞與代碼（如 HR-07），<b>向量檢索</b>擅長同義改寫（「年假」對到「特休」）。兩者加權混合通常比單用一種穩。最後再用<b>重排序模型</b>逐一比對「問題＋段落」，把真正回答問題的段落排到前面。' + small('各段的分數為示意數字。');
+          }
+          us.forEach(function (u) { u(); });
+        }
+
+        function initAll() { document.querySelectorAll('.krag-w').forEach(function (w) { if (w.__d) return; w.__d = 1; var cfg = JSON.parse(w.getAttribute('data-cfg'));
+          ({ chunk: initChunk, vec: initVec, hybrid: initHybrid, timeline: initTimeline, quiz: initQuiz })[cfg.t](w, cfg); }); }
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initAll); else initAll();
+      })();
+      </script>
+
+      <div class="krag-w content-figure" style="text-align:left;max-width:680px;margin-left:auto;margin-right:auto" data-cfg="{&quot;t&quot;: &quot;hybrid&quot;, &quot;q&quot;: &quot;關鍵字＋向量＋重排序&quot;}"></div>
+
+      <p>
+        英文維基百科：<strong>Okapi BM25</strong> 是搜尋引擎估計文件與查詢相關程度的排序函數，BM 是「最佳匹配」的意思。它源自 Robertson、Spärck Jones 等人在 1970～80 年代建立的機率檢索架構，Okapi 是倫敦城市大學在 1980～90 年代的檢索系統。它是<strong>詞袋</strong>模型：只看字詞出現的頻率，不管順序。
+      </p>
+
+      <p>
+        向量檢索很聰明，但會在這些地方失手：產品型號（A-1032）、人名、表單代碼、精確的法條編號。英文維基百科〈RAG〉：向量搜尋可能漏掉關鍵事實，<strong>混合搜尋</strong>（向量加全文檢索）是緩解方法之一。
+      </p>
+
+      <p>
+        <strong>重排序</strong>：先用便宜的方法撈出前 50～100 段，再用比較貴、比較準的重排序模型逐一判斷「這段到底有沒有回答這個問題」，挑出前幾段給模型（依記憶整理）。搜尋排序的一般原理見<a href="../search-recommend/index.html">〈搜尋與推薦〉</a>。
+      </p>
+
+      <div class="callout">
+        <h3>🧭 這一課的重點</h3>
+        <p>
+          英文維基百科：BM25 為搜尋引擎相關性排序函數（BM＝最佳匹配），源自 Robertson、Spärck Jones 等 1970–80 年代機率檢索架構，Okapi 是倫敦城市大學 1980–90 年代系統，詞袋只看頻率不管順序；向量檢索在型號、人名、代碼、法條編號會失手，英文維基百科：混合搜尋可緩解；重排序先撈 50–100 段再用較準的模型逐一判斷（依記憶）。
+        </p>
+      </div>
+
+      <p style="color:var(--text-muted);font-size:0.9em">📚 本課的數據主要依英文維基百科整理（資料時間點：2026 年 12 月）；標示「依記憶整理」的內容（特別是切塊大小、top-k、評估指標的經驗值與各工具的細節）尚未逐字查證。最佳參數要用自己的文件與問題測出來。互動元件是簡化示意。</p>
+
+      <div class="self-check">
+        <h3>檢查你的理解</h3>
+        <ol>
+          <li>BM25 是怎麼判斷相關性的？</li>
+          <li>向量檢索在哪些情況容易失手？</li>
+          <li>重排序為什麼要分兩階段？</li>
+        </ol>
+      </div>
+
+      <h2>下一課預告</h2>
+
+      <p>
+        下一課：<strong>引用、權限與更新</strong>。
+      </p>
+
+    </article>
+
+    <nav class="lesson-nav">
+      <a href="lesson-05.html">← 上一課：切塊</a>
+      <a href="index.html">回主題頁</a>
+      <a href="lesson-07.html">下一課：引用、權限與更新 →</a>
+    </nav>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; <span id="year"></span> 博雅書院</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
