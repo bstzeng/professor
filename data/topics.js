@@ -55588,6 +55588,55 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "finetune-multimodal",
+      category: "ai",
+      title: "圖像、語音與嵌入模型的微調",
+      description:
+        "微調不只用在聊天模型。圖像：用文字反轉、LoRA、DreamBooth 讓模型學會你的貓、你的吉祥物或品牌畫風，學會挑照片、寫標註、避開過擬合；語音：從 15 秒聲音複製到用數小時錄音微調語音合成與辨識，以及同意與防濫用的倫理底線；最後是讓 RAG 找得更準的嵌入與重排序模型微調、小型分類模型，和讓模型看懂發票與瑕疵影像的視覺語言模型微調。是〈微調實戰〉的延伸。附圖像 LoRA 步數、嵌入模型微調、各模態資料量互動實驗。",
+      icon: "🎛️",
+      url: "topics/finetune-multimodal/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/finetune-multimodal/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/finetune-multimodal/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜圖像模型的微調",
+          courses: [
+            { title: "為什麼要微調圖像模型", url: "topics/finetune-multimodal/lesson-01.html" },
+            { title: "DreamBooth：幾張照片學會一個主體", url: "topics/finetune-multimodal/lesson-02.html" },
+            { title: "圖像 LoRA 實作", url: "topics/finetune-multimodal/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜語音模型的微調",
+          courses: [
+            { title: "聲音複製與語音合成", url: "topics/finetune-multimodal/lesson-04.html" },
+            { title: "語音辨識的微調", url: "topics/finetune-multimodal/lesson-05.html" },
+            { title: "聲音的倫理與法律", url: "topics/finetune-multimodal/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 C｜嵌入、重排序與視覺模型",
+          courses: [
+            { title: "微調嵌入模型", url: "topics/finetune-multimodal/lesson-07.html" },
+            { title: "重排序模型與分類器", url: "topics/finetune-multimodal/lesson-08.html" },
+            { title: "視覺語言模型的微調", url: "topics/finetune-multimodal/lesson-09.html" },
+          ],
+        },
+      ],
     }
   ]
 };

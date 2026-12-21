@@ -12,7 +12,7 @@ JS = r"""
     function fx(s) { var per = s / N; return 1 / (1 + Math.exp(-(per - 150) / 30)); }
     function draw() { var d1 = [], d2 = [], d3 = []; for (var s = 0; s <= 6000; s += 50) { var a = lk(s), b = fx(s); d1.push([s, a * 100]); d2.push([s, b * 100]); d3.push([s, a * (1 - b) * 100]); }
       var a0 = lk(ST), b0 = fx(ST), o = '';
-      view.innerHTML = chart(620, 230, [{ d: d1, c: BL, n: '像不像本人' }, { d: d2, c: RD, n: '過擬合（只會照原圖擺姿勢）' }, { d: d3, c: GN, n: '好用程度', w: 3 }], { x0: 0, x1: 6000, y0: 0, y1: 100, xl: '步數', vl: [{ x: ST, c: GY, n: '目前' }] });
+      view.innerHTML = chart(620, 230, [{ d: d1, c: BL, n: '像不像本人' }, { d: d2, c: RD, n: '過擬合（只會照原圖擺姿勢）' }, { d: d3, c: GN, n: '好用程度', w: 3 }], { x0: 0, x1: 6000, y0: 0, y1: 118, xl: '步數', vl: [{ x: ST, c: GY, n: '目前' }] });
       var cx = [80, 220, 360, 500], m = '';
       for (var i = 0; i < 4; i++) { var x = cx[i] + 50, sc = 1 - b0 * 0.85, ang = (i - 1.5) * 25 * sc, hue = a0;
         m += '<g transform="translate(' + x + ',60) rotate(' + ang + ')">' + ci(0, -18, 16, 'rgba(255,183,77,' + (0.3 + 0.7 * hue) + ')', '#795548', 1.5) + rc(-16, 0, 32, 36, 'rgba(66,133,244,' + (0.3 + 0.7 * hue) + ')', '', 6) + '</g>';
@@ -44,13 +44,13 @@ JS = r"""
   function initData(root, cfg) { head(root, cfg.q);
     var M = [['圖像：人物或物品 LoRA', 3, 50, '張照片', 'DreamBooth 約 3～5 張；風格 LoRA 常用數十到上百張。'], ['圖像：畫風 LoRA', 20, 300, '張圖', '風格需要更多樣的例子（依記憶整理）。'], ['語音：聲音複製（零樣本）', 0.1, 1, '分鐘錄音', '新一代模型只要幾秒到一分鐘參考音檔（不必訓練）。2020 年 15.ai 的展示只用約 15 秒。'], ['語音：高品質 TTS 微調', 30, 600, '分鐘錄音', '要乾淨、單一說話者的錄音與逐字稿（依記憶整理）。'], ['嵌入／重排序模型', 1000, 50000, '組問答配對', '可用大模型從文件自動產生問題來做訓練配對（依記憶整理）。'], ['大型語言模型的指令微調', 500, 50000, '筆對話', '品質比數量重要；Self-Instruct 從 175 筆種子生成 52,000 筆。']];
     var K = 0, view = el('div'); root.appendChild(view);
-    presets(root, M.map(function (m) { return m[0].split('：')[0] + (m[0].indexOf('：') > 0 ? '·' + m[0].split('：')[1].slice(0, 6) : ''); }), function (i) { K = i; draw(); }, 0);
+    presets(root, ['人物 LoRA', '畫風 LoRA', '聲音複製', 'TTS 微調', '嵌入／重排序', 'LLM 指令微調'], function (i) { K = i; draw(); }, 0);
     var inf = info(root);
     function draw() { var o = '', X = function (v) { return 40 + (Math.log10(v) + 1) / 6 * 560; };
       for (var e = -1; e <= 5; e++) o += ln(X(Math.pow(10, e)), 20, X(Math.pow(10, e)), 30 + M.length * 26, 'var(--border)', 0.6) + tx(X(Math.pow(10, e)), 44 + M.length * 26, e < 0 ? '0.1' : Math.pow(10, e).toLocaleString(), 9, '#78909c');
       M.forEach(function (m, i) { var y = 30 + i * 26, on = i === K; o += rc(X(m[1]), y - 8, Math.max(4, X(m[2]) - X(m[1])), 16, on ? OR : '#b0bec5', '', 8) + (X(m[2]) > 420 ? tx(X(m[1]) - 6, y + 4, m[0], 9.5, on ? 'var(--text)' : '#90a4ae', 'end') : tx(X(m[2]) + 6, y + 4, m[0], 9.5, on ? 'var(--text)' : '#90a4ae', 'start')); });
       view.innerHTML = svgw('0 0 640 ' + (54 + M.length * 26), o);
-      inf.innerHTML = '<b>' + M[K][0] + '</b>：大約 ' + M[K][1].toLocaleString() + '～' + M[K][2].toLocaleString() + ' ' + M[K][3] + '。' + M[K][4] + small('橫軸是對數刻度；範圍是常見的經驗值，不是硬性規定。');
+      inf.innerHTML = '<b>' + M[K][0] + '</b>：大約 ' + M[K][1].toLocaleString() + '～' + M[K][2].toLocaleString() + ' ' + M[K][3] + '。' + M[K][4] + small('橫軸是對數刻度，各列的單位不同（張、分鐘、組、筆），只適合比較數量級；範圍是常見的經驗值，不是硬性規定。');
     }
     draw();
   }
