@@ -55531,6 +55531,63 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "llm-finetuning",
+      category: "ai",
+      title: "微調實戰：從資料到上線",
+      description:
+        "已經懂 LoRA 的原理，接下來怎麼真的做一個微調專案？先判斷該用提示詞、RAG 還是微調，估算顯示記憶體與成本；再花最多力氣在資料：JSONL 對話格式、真實紀錄與合成資料、模型崩潰的風險、品質比數量重要與繁體中文用語；接著用 LoRA／QLoRA、TRL／Unsloth／LLaMA-Factory 等工具訓練，讀懂損失曲線、避開過擬合與災難性遺忘；最後評估成果、用 GGUF／Ollama／vLLM 部署，並注意授權與隱私，附一個完整的電商客服案例。附決策流程、顯示記憶體、LoRA 參數量、損失曲線互動實驗。",
+      icon: "🔧",
+      url: "topics/llm-finetuning/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/llm-finetuning/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/llm-finetuning/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜該不該微調",
+          courses: [
+            { title: "微調是什麼", url: "topics/llm-finetuning/lesson-01.html" },
+            { title: "提示詞、RAG、微調", url: "topics/llm-finetuning/lesson-02.html" },
+            { title: "成本與硬體", url: "topics/llm-finetuning/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜資料是一切",
+          courses: [
+            { title: "資料格式", url: "topics/llm-finetuning/lesson-04.html" },
+            { title: "資料從哪裡來", url: "topics/llm-finetuning/lesson-05.html" },
+            { title: "品質比數量重要", url: "topics/llm-finetuning/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 C｜訓練",
+          courses: [
+            { title: "LoRA 與 QLoRA", url: "topics/llm-finetuning/lesson-07.html" },
+            { title: "訓練工具與超參數", url: "topics/llm-finetuning/lesson-08.html" },
+            { title: "讀懂損失曲線", url: "topics/llm-finetuning/lesson-09.html" },
+          ],
+        },
+        {
+          title: "模組 D｜評估與上線",
+          courses: [
+            { title: "評估微調的成果", url: "topics/llm-finetuning/lesson-10.html" },
+            { title: "部署：讓模型跑起來", url: "topics/llm-finetuning/lesson-11.html" },
+            { title: "授權、隱私與一個完整案例", url: "topics/llm-finetuning/lesson-12.html" },
+          ],
+        },
+      ],
     }
   ]
 };

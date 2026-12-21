@@ -46,15 +46,15 @@ JS = r"""
   function initLoss(root, cfg) { head(root, cfg.q);
     var LR = 2, EP = 3, N = 1000, us = [];
     var view = el('div'); root.appendChild(view);
-    presets(root, ['合理設定', '學習率太大', '資料太少練太久'], function (i) { var p = [[2, 3, 1000], [30, 3, 1000], [2, 15, 100]][i]; LR = p[0]; EP = p[1]; N = p[2]; setS(root, 'l', LR); setS(root, 'e', EP); setS(root, 'n', N); us.forEach(function (u) { u(); }); }, 0);
+    presets(root, ['合理設定', '學習率太大', '資料太少練太久'], function (i) { var p = [[2, 3, 1000], [10, 3, 1000], [2, 15, 100]][i]; LR = p[0]; EP = p[1]; N = p[2]; setS(root, 'l', LR); setS(root, 'e', EP); setS(root, 'n', N); us.forEach(function (u) { u(); }); }, 0);
     var inf = info(root);
-    us.push(slider(root, '學習率（×10⁻⁵）', 0.5, 50, 0.5, LR, function (v) { return f1(v); }, 'l', function (v) { LR = v; draw(); }));
+    us.push(slider(root, '學習率（×10⁻⁴）', 0.1, 10, 0.1, LR, function (v) { return f1(v); }, 'l', function (v) { LR = v; draw(); }));
     us.push(slider(root, '訓練幾輪（epoch）', 1, 20, 1, EP, function (v) { return v + ' 輪'; }, 'e', function (v) { EP = v; draw(); }));
     us.push(slider(root, '訓練資料筆數', 50, 20000, 50, N, function (v) { return v.toLocaleString() + ' 筆'; }, 'n', function (v) { N = v; draw(); }));
-    function draw() { var tr = [], va = [], r = rng(3), best = 9, bx = 0, unstable = LR > 15, mem = 300 / Math.sqrt(N), sp = Math.min(1, LR / 4);
-      for (var e = 0; e <= EP; e += 0.05) { var base = 0.6 + 1.6 * Math.exp(-e * 2.2 * sp * Math.sqrt(Math.max(1, N / 1000) * 0 + 1)), noise = unstable ? (r() - 0.5) * 0.06 * LR / 10 + 0.25 * Math.sin(e * 9) * LR / 30 : (r() - 0.5) * 0.04;
-        var t = Math.max(0.02, base - e * mem * 0.06 * sp + noise), v = base + Math.max(0, e - 1.2 / sp) * mem * 0.06 + (unstable ? 0.3 * LR / 30 : 0) + noise * 0.5; tr.push([e, t]); va.push([e, v]); if (v < best) { best = v; bx = e; } }
-      view.innerHTML = chart(620, 250, [{ d: tr, c: BL, n: '訓練損失' }, { d: va, c: OR, n: '驗證損失', w: 2.5 }], { x0: 0, x1: EP, y0: 0, xl: '訓練輪數', vl: [{ x: bx, c: GN, n: '驗證最低點' }] });
+    function draw() { var tr = [], va = [], r = rng(3), best = 9, bx = 0, kk = clamp((LR - 6) / 4, 0, 1), unstable = kk > 0, mem = 100 / Math.sqrt(N), sp = Math.min(1, LR / 4), onset = 2.5 * Math.sqrt(N / 1000) / Math.sqrt(sp);
+      for (var e = 0; e <= EP + 0.001; e += 0.05) { var base = 0.6 + 1.6 * Math.exp(-e * 2.2 * sp), noise = (r() - 0.5) * (0.04 + 0.15 * kk) + 0.3 * kk * Math.sin(e * 9);
+        var t = Math.max(0.02, base - e * mem * 0.06 * sp + noise), v = base + 1.6 * (1 - Math.exp(-Math.max(0, e - onset) * mem * 0.05)) + 0.4 * kk + noise * 0.5; tr.push([e, t]); va.push([e, v]); if (v < best) { best = v; bx = e; } }
+      view.innerHTML = chart(620, 250, [{ d: tr, c: BL, n: '訓練損失' }, { d: va, c: OR, n: '驗證損失', w: 2.5 }], { x0: 0, x1: EP, y0: 0, xl: '訓練輪數', vl: [{ x: bx, c: GN, n: bx < EP * 0.85 ? '驗證最低點' : '' }] });
       var last = va[va.length - 1][1], gap = last - best;
       inf.innerHTML = (unstable ? '<b>學習率太大</b>：損失劇烈震盪，模型可能把原本的能力也「洗掉」。' : gap > 0.08 ? '<b>過擬合了</b>：訓練損失一直降，驗證損失卻在第 ' + f1(bx) + ' 輪後回升。模型在背訓練資料，而不是學會規律。' : '曲線健康：訓練和驗證損失一起下降。') +
         '<br>英文維基百科：驗證誤差上升而訓練誤差下降，可能就是過擬合。對策：保留一份驗證集、在驗證損失最低時停止（提早停止）、增加資料、降低學習率或輪數。' + small('曲線是示意模型，不是真實訓練紀錄。');
