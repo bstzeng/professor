@@ -55283,6 +55283,56 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "rag-knowledge-base",
+      category: "ai",
+      title: "RAG 與企業知識庫實作",
+      description:
+        "怎麼讓 AI 回答公司內部文件的問題？從 RAG（檢索增強生成）的四個步驟、把意思變成數字的嵌入、HNSW 向量資料庫談起；再學切塊、BM25 關鍵字加向量的混合檢索與重排序，以及企業最在意的引用出處、權限控管、文件更新與提示注入；最後看 RAG 為什麼還是會答錯、怎麼分開評估檢索與回答，和從原型到上線的實作清單。附切塊大小、向量與 top-k、混合檢索互動實驗。",
+      icon: "📚",
+      url: "topics/rag-knowledge-base/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/rag-knowledge-base/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/rag-knowledge-base/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜RAG 的原理",
+          courses: [
+            { title: "為什麼需要 RAG", url: "topics/rag-knowledge-base/lesson-01.html" },
+            { title: "RAG 的四個步驟", url: "topics/rag-knowledge-base/lesson-02.html" },
+            { title: "嵌入：把意思變成數字", url: "topics/rag-knowledge-base/lesson-03.html" },
+            { title: "向量資料庫", url: "topics/rag-knowledge-base/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜實作的關鍵選擇",
+          courses: [
+            { title: "切塊", url: "topics/rag-knowledge-base/lesson-05.html" },
+            { title: "混合檢索與重排序", url: "topics/rag-knowledge-base/lesson-06.html" },
+            { title: "引用、權限與更新", url: "topics/rag-knowledge-base/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜評估與進階",
+          courses: [
+            { title: "RAG 為什麼還是會答錯", url: "topics/rag-knowledge-base/lesson-08.html" },
+            { title: "怎麼評估 RAG", url: "topics/rag-knowledge-base/lesson-09.html" },
+            { title: "從原型到上線", url: "topics/rag-knowledge-base/lesson-10.html" },
+          ],
+        },
+      ],
     }
   ]
 };
