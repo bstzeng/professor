@@ -21,11 +21,11 @@ JS = r"""
 
   /* 2. 推論越來越便宜 */
   function initCost(root, cfg) { head(root, cfg.q);
-    var R = 10, U = 1, us = [];
+    var R = 10, U = 15, us = [];
     var view = el('div'); root.appendChild(view); var inf = info(root);
     us.push(slider(root, '每年價格降為幾分之一', 1, 40, 1, R, function (v) { return '1/' + v; }, 'r', function (v) { R = v; draw(); }));
     us.push(slider(root, '價格降低時用量放大倍數（每年）', 1, 40, 1, U, function (v) { return v + ' 倍'; }, 'u', function (v) { U = v; draw(); }));
-    function draw() { var d1 = [], d2 = [], d3 = []; for (var t = 0; t <= 4; t += 0.1) { var p = Math.pow(R, -t), u = Math.pow(U, t); d1.push([t, Math.log10(p)]); d2.push([t, Math.log10(u)]); d3.push([t, Math.log10(p * u)]); }
+    function draw() { var d1 = [], d2 = [], d3 = []; for (var t = 0; t <= 4.001; t += 0.1) { var p = Math.pow(R, -t), u = Math.pow(U, t); d1.push([t, Math.log10(p)]); d2.push([t, Math.log10(u)]); d3.push([t, Math.log10(p * u)]); }
       var tot = Math.pow(U / R, 4);
       view.innerHTML = chart(620, 250, [{ d: d1, c: GN, n: '單價' }, { d: d2, c: BL, n: '用量' }, { d: d3, c: RD, n: '總花費', w: 3 }], { x0: 0, x1: 4, y0: -6, y1: 6, xl: '年', yl: '相對值（10 的次方）', hl: [{ y: 0, c: GY, n: '起點' }] });
       inf.innerHTML = '四年後，同樣能力的單價剩 1/' + Math.round(Math.pow(R, 4)).toLocaleString() + '；用量放大 ' + Math.round(Math.pow(U, 4)).toLocaleString() + ' 倍；總花費變成起點的 <b>' + (tot >= 1 ? Math.round(tot).toLocaleString() + ' 倍' : '1/' + Math.round(1 / tot).toLocaleString()) + '</b>。' +

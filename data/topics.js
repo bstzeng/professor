@@ -55382,6 +55382,55 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "ai-industry-economics",
+      category: "ai",
+      title: "AI 的產業與經濟學",
+      description:
+        "AI 的錢從哪裡來、流到哪裡去？從晶片、代工封裝、雲端資料中心、模型到應用的五層產業鏈談起，看輝達為什麼是「賣鏟子的人」、台灣在供應鏈的位置；再看訓練與推論成本、DeepSeek 讓輝達單日重挫 18% 的衝擊、推論越來越便宜的傑文斯悖論，以及開源讓模型商品化；最後看星際之門與資料中心的電力競賽、AI 泡沫論的正反論點，和 AI 對工作與經濟的影響。附價值鏈、傑文斯悖論、資本支出回本互動實驗。",
+      icon: "💹",
+      url: "topics/ai-industry-economics/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/ai-industry-economics/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/ai-industry-economics/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜AI 產業鏈",
+          courses: [
+            { title: "從晶片到應用", url: "topics/ai-industry-economics/lesson-01.html" },
+            { title: "輝達：賣鏟子的人", url: "topics/ai-industry-economics/lesson-02.html" },
+            { title: "台灣在 AI 供應鏈的位置", url: "topics/ai-industry-economics/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜成本與價格",
+          courses: [
+            { title: "訓練一次要多少錢", url: "topics/ai-industry-economics/lesson-04.html" },
+            { title: "越來越便宜的推論", url: "topics/ai-industry-economics/lesson-05.html" },
+            { title: "開源與封閉", url: "topics/ai-industry-economics/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 C｜資本、泡沫與影響",
+          courses: [
+            { title: "巨額資本支出", url: "topics/ai-industry-economics/lesson-07.html" },
+            { title: "是泡沫嗎", url: "topics/ai-industry-economics/lesson-08.html" },
+            { title: "對工作與經濟的影響", url: "topics/ai-industry-economics/lesson-09.html" },
+          ],
+        },
+      ],
     }
   ]
 };
