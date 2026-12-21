@@ -20,17 +20,18 @@ JS = r"""
 
   /* 2. 罰款計算 */
   function initFine(root, cfg) { head(root, cfg.q);
-    var R = 500, K = 0, us = [];
+    var E = 3.7, K = 0, us = [];
     var TI = [['違反禁止條款', 35, 7], ['違反其他義務', 15, 3], ['提供錯誤資訊', 7.5, 1]];
+    function money(m) { var w = m * 100; return w >= 10000 ? (w / 10000 >= 100 ? Math.round(w / 10000).toLocaleString() : f1(w / 10000)) + ' 億歐元' : (w >= 100 ? Math.round(w).toLocaleString() : f1(w)) + ' 萬歐元'; }
     var view = el('div'); root.appendChild(view);
     presets(root, TI.map(function (t) { return t[0]; }), function (i) { K = i; draw(); }, 0);
     var inf = info(root);
-    us.push(slider(root, '公司全球年營業額', 1, 100000, 1, R, function (v) { return v >= 1000 ? f1(v / 1000) + ' 十億歐元' : v + ' 百萬歐元'; }, 'r', function (v) { R = v; draw(); }));
-    function draw() { var t = TI[K], fixed = t[1], pct = R * t[2] / 100, big = Math.max(fixed, pct), d1 = [], d2 = [];
-      for (var x = 0; x <= 5; x += 0.05) { var r = Math.pow(10, x); d1.push([x, Math.log10(Math.max(t[1], r * t[2] / 100))]); d2.push([x, Math.log10(Math.min(t[1], r * t[2] / 100))]); }
-      view.innerHTML = chart(620, 240, [{ d: d1, c: RD, n: '大型企業：取較高者', w: 3 }, { d: d2, c: BL, n: '中小企業：取較低者', dash: '5 4' }], { x0: 0, x1: 5, y0: -2, y1: 4, xl: '年營業額（10 的次方，百萬歐元）', yl: '罰款上限（10 的次方，百萬歐元）', vl: [{ x: Math.log10(R), c: GY, n: '目前' }] });
-      inf.innerHTML = '「' + t[0] + '」的罰款上限是 <b>' + fixed + ' 百萬歐元</b>或<b>全球年營業額的 ' + t[2] + '%</b>。營業額 ' + (R >= 1000 ? f1(R / 1000) + ' 十億' : R + ' 百萬') + '歐元時，' + t[2] + '% 是 ' + f1(pct) + ' 百萬歐元，所以上限是 <b>' + f1(big) + ' 百萬歐元</b>（中小企業則取較低的 ' + f1(Math.min(fixed, pct)) + ' 百萬）。' +
-        '<br>用「營業額百分比」計罰，是為了讓大公司也會痛。歐盟的 GDPR 也用同樣的設計。' + small('金額依英文維基百科摘要所載的歐盟《人工智慧法》條文；實際罰款由主管機關依情節裁量，這是上限。');
+    us.push(slider(root, '公司全球年營業額', 0, 5.5, 0.1, E, function (v) { return money(Math.pow(10, v)); }, 'r', function (v) { E = v; draw(); }));
+    function draw() { var t = TI[K], R = Math.pow(10, E), fixed = t[1], pct = R * t[2] / 100, big = Math.max(fixed, pct), sm = Math.min(fixed, pct), mx = big * 1.15, o = '', W = 330;
+      [['固定金額上限', fixed, BL], ['營業額 ' + t[2] + '%', pct, OR]].forEach(function (r, i) { var y = 30 + i * 46, w = Math.max(2, r[1] / mx * W), win = r[1] === big; o += tx(20, y + 17, r[0], 11, 'var(--text)', 'start') + rc(130, y, w, 26, r[2], win ? '#000' : 'none', 3) + tx(136 + w, y + 18, money(r[1]) + (win ? '  ← 大企業適用' : '  ← 中小企業適用'), 10.5, 'var(--text)', 'start'); });
+      view.innerHTML = svgw('0 0 640 120', o);
+      inf.innerHTML = '「' + t[0] + '」的罰款上限是 <b>' + money(fixed) + '</b>或<b>全球年營業額的 ' + t[2] + '%</b>，取較高者。營業額 ' + money(R) + ' 時，上限是 <b>' + money(big) + '</b>（中小企業則取較低的 ' + money(sm) + '）。' +
+        '<br>用「營業額百分比」計罰，是為了讓大公司也會痛：營業額上兆的公司，3,500 萬歐元只是零頭，7% 卻是天文數字。歐盟的 GDPR 也用同樣的設計。' + small('金額依英文維基百科摘要所載的歐盟《人工智慧法》條文；實際罰款由主管機關依情節裁量，這是上限。');
     }
     us.forEach(function (u) { u(); });
   }

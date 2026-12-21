@@ -55333,6 +55333,55 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "ai-law-governance",
+      category: "ai",
+      title: "AI 的法規與治理",
+      description:
+        "AI 該怎麼管？從歐盟《人工智慧法》的四級風險、通用目的 AI 模型的特別規定與以營業額計算的罰款談起；比較美國、中國、英國的不同路線，認識台灣的《人工智慧基本法》與布萊切利以來的國際峰會；最後看 AI 訓練資料與生成作品的著作權爭議、個資與深偽、律師引用捏造判例被罰的責任問題，以及公司該怎麼訂 AI 使用政策。附風險分級練習、罰款計算、各國路線互動實驗。",
+      icon: "⚖️",
+      url: "topics/ai-law-governance/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/ai-law-governance/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/ai-law-governance/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜歐盟《人工智慧法》",
+          courses: [
+            { title: "為什麼要管 AI", url: "topics/ai-law-governance/lesson-01.html" },
+            { title: "依風險分級", url: "topics/ai-law-governance/lesson-02.html" },
+            { title: "通用目的 AI 與罰則", url: "topics/ai-law-governance/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜各國的做法",
+          courses: [
+            { title: "美國、中國、英國", url: "topics/ai-law-governance/lesson-04.html" },
+            { title: "台灣的《人工智慧基本法》", url: "topics/ai-law-governance/lesson-05.html" },
+            { title: "國際合作與峰會", url: "topics/ai-law-governance/lesson-06.html" },
+          ],
+        },
+        {
+          title: "模組 C｜著作權、個資與企業治理",
+          courses: [
+            { title: "AI 與著作權", url: "topics/ai-law-governance/lesson-07.html" },
+            { title: "個資、深偽與責任", url: "topics/ai-law-governance/lesson-08.html" },
+            { title: "公司的 AI 使用政策", url: "topics/ai-law-governance/lesson-09.html" },
+          ],
+        },
+      ],
     }
   ]
 };
