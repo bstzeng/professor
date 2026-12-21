@@ -55431,6 +55431,56 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "ai-literacy",
+      category: "ai",
+      title: "一般人的 AI 素養",
+      description:
+        "不需要懂技術，也能聰明地用 AI。先弄懂聊天機器人是「預測下一個字」，所以會一本正經地胡說八道，知道它擅長和不擅長什麼；再學怎麼問得好、哪些資料不能貼給 AI、查證回答的三個步驟，以及學生、上班族、長輩怎麼用 AI 幫自己學而不是替自己想；最後學會辨識深偽、防範聲音複製與視訊詐騙，並給自己訂一份 AI 使用守則。適合作為 AI 系列的入門。附出錯風險、隱私分類、查證效果互動練習。",
+      icon: "🧭",
+      url: "topics/ai-literacy/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/ai-literacy/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/ai-literacy/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜AI 是什麼、不是什麼",
+          courses: [
+            { title: "聊天機器人是怎麼回答的", url: "topics/ai-literacy/lesson-01.html" },
+            { title: "幻覺：一本正經地胡說八道", url: "topics/ai-literacy/lesson-02.html" },
+            { title: "AI 擅長和不擅長的事", url: "topics/ai-literacy/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜好好地用",
+          courses: [
+            { title: "怎麼問得好", url: "topics/ai-literacy/lesson-04.html" },
+            { title: "什麼不能貼給 AI", url: "topics/ai-literacy/lesson-05.html" },
+            { title: "查證三步驟", url: "topics/ai-literacy/lesson-06.html" },
+            { title: "學習與工作中的 AI", url: "topics/ai-literacy/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜假的越來越真",
+          courses: [
+            { title: "辨識 AI 生成的內容", url: "topics/ai-literacy/lesson-08.html" },
+            { title: "當 AI 被拿來詐騙", url: "topics/ai-literacy/lesson-09.html" },
+            { title: "在 AI 時代保持判斷力", url: "topics/ai-literacy/lesson-10.html" },
+          ],
+        },
+      ],
     }
   ]
 };
