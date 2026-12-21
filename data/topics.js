@@ -55181,6 +55181,57 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "ai-coding",
+      category: "ai",
+      title: "用 AI 寫程式：從補全到程式代理",
+      description:
+        "從 2021 年 GitHub Copilot 的自動補全、聊天機器人除錯，到會自己讀檔、修改、跑測試的程式代理（Claude Code、Cursor 等）；認識 Karpathy 提出的 vibe coding、非工程師怎麼用 AI 做小工具，以及 METR 研究「自認快 20%、實際慢 19%」的落差；最後學會審查 AI 程式碼、用測試當安全網、注意資安與授權，並思考工程師的工作會怎麼變。附三種協作方式、找出程式問題、測試安全網互動實驗。",
+      icon: "💻",
+      url: "topics/ai-coding/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/ai-coding/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/ai-coding/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜從補全到代理",
+          courses: [
+            { title: "AI 寫程式的三個階段", url: "topics/ai-coding/lesson-01.html" },
+            { title: "主要的工具", url: "topics/ai-coding/lesson-02.html" },
+            { title: "代理是怎麼工作的", url: "topics/ai-coding/lesson-03.html" },
+            { title: "怎麼交代任務", url: "topics/ai-coding/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜vibe coding 與非工程師",
+          courses: [
+            { title: "什麼是 vibe coding", url: "topics/ai-coding/lesson-05.html" },
+            { title: "非工程師也能做小工具", url: "topics/ai-coding/lesson-06.html" },
+            { title: "真的變快了嗎", url: "topics/ai-coding/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜品質、安全與職涯",
+          courses: [
+            { title: "看懂並審查 AI 的程式碼", url: "topics/ai-coding/lesson-08.html" },
+            { title: "測試是安全網", url: "topics/ai-coding/lesson-09.html" },
+            { title: "資安與授權", url: "topics/ai-coding/lesson-10.html" },
+            { title: "工程師的工作會怎麼變", url: "topics/ai-coding/lesson-11.html" },
+          ],
+        },
+      ],
     }
   ]
 };
