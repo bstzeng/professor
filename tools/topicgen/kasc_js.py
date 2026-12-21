@@ -33,13 +33,12 @@ JS = r"""
 
   /* 3. AI 讓釣魚信更便宜 */
   function initPhish(root, cfg) { head(root, cfg.q);
-    var N = 10000, AI = 0, us = [];
+    var N = 10000, us = [];
     var view = el('div'); root.appendChild(view);
-    presets(root, ['傳統群發信', 'AI 個人化信件'], function (i) { AI = i; draw(); }, 0);
     var inf = info(root);
     us.push(slider(root, '寄出幾封', 100, 100000, 100, N, function (v) { return v.toLocaleString() + ' 封'; }, 'n', function (v) { N = v; draw(); }));
-    function draw() { var cr = AI ? 0.36 : 0.12, cost = AI ? 0.03 : 0.002, hand = 0.36, handc = 5, clicks = N * cr, o = '', W = 520, mx = N * hand;
-      [['傳統群發', N * 0.12, N * 0.002, BL], ['AI 個人化', N * 0.36, N * 0.03, RD], ['真人手工客製', N * hand, N * handc, PU]].forEach(function (r, i) { var y = 25 + i * 42; o += tx(20, y + 15, r[0], 11, 'var(--text)', 'start') + rc(110, y, r[1] / mx * W, 22, r[3], '', 3) + tx(116 + r[1] / mx * W, y + 15, Math.round(r[1]).toLocaleString() + ' 次點擊，成本約 ' + Math.round(r[2]).toLocaleString() + ' 美元', 9.5, 'var(--text)', 'start'); });
+    function draw() { var hand = 0.36, o = '', W = 300, mx = N * hand;
+      [['傳統群發', N * 0.12, N * 0.002, BL], ['AI 個人化', N * 0.36, N * 0.03, RD], ['真人手工客製', N * hand, N * 5, PU]].forEach(function (r, i) { var y = 25 + i * 42; o += tx(20, y + 15, r[0], 11, 'var(--text)', 'start') + rc(110, y, r[1] / mx * W, 22, r[3], '', 3) + tx(116 + r[1] / mx * W, y + 15, Math.round(r[1]).toLocaleString() + ' 次點擊｜成本約 ' + Math.round(r[2]).toLocaleString() + ' 美元', 9.5, 'var(--text)', 'start'); });
       view.innerHTML = svgw('0 0 640 150', o);
       inf.innerHTML = '以前，「針對個人量身打造」的釣魚信要真人花時間研究目標，很貴，只用在少數大目標。英文維基百科：2026 年一項有 7,700 人參與的實驗發現，LLM 個人化的信件點擊率約為一般信件的<b>三倍</b>，每封成本約 0.03 美元。<br>結果是：精準詐騙變成可以大量寄送。' +
         '<b>防禦重點</b>：不要從信裡的連結登入；開啟多因素認證，最好用通行金鑰或實體金鑰；任何「改匯款帳戶」的要求都用電話確認。' + small('點擊率與成本中，「三倍」與「0.03 美元」依維基百科；傳統群發 12% 與手工 5 美元為示意。');

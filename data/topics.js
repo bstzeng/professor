@@ -55481,6 +55481,56 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "ai-security-scams",
+      category: "ai",
+      title: "AI 資安與 AI 詐騙",
+      description:
+        "AI 讓詐騙全面升級：15 秒錄音就能複製聲音、香港 Arup 員工在全員深偽的視訊會議中匯出 2 億港元、AI 寫的釣魚信點擊率高出三倍、殺豬盤詐騙園區用 AI 同時跟多國受害者「談戀愛」。再看攻擊 AI 系統本身的提示注入、越獄與資料外洩，以及「假設 AI 會被騙」的防禦原則；最後學會看詐騙流程而不是看臉、家庭防護清單，和被騙後該怎麼做。附詐騙紅旗、聲音複製來電、AI 釣魚信互動練習。",
+      icon: "🛡️",
+      url: "topics/ai-security-scams/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/ai-security-scams/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/ai-security-scams/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜AI 讓詐騙升級",
+          courses: [
+            { title: "聲音複製詐騙", url: "topics/ai-security-scams/lesson-01.html" },
+            { title: "深偽視訊會議", url: "topics/ai-security-scams/lesson-02.html" },
+            { title: "AI 寫的釣魚信", url: "topics/ai-security-scams/lesson-03.html" },
+            { title: "殺豬盤與詐騙園區", url: "topics/ai-security-scams/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜攻擊 AI 系統本身",
+          courses: [
+            { title: "提示注入", url: "topics/ai-security-scams/lesson-05.html" },
+            { title: "資料外洩與越獄", url: "topics/ai-security-scams/lesson-06.html" },
+            { title: "怎麼讓 AI 系統更安全", url: "topics/ai-security-scams/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜保護自己",
+          courses: [
+            { title: "詐騙的共同模式", url: "topics/ai-security-scams/lesson-08.html" },
+            { title: "家庭與個人的防護", url: "topics/ai-security-scams/lesson-09.html" },
+            { title: "如果已經被騙了", url: "topics/ai-security-scams/lesson-10.html" },
+          ],
+        },
+      ],
     }
   ]
 };
