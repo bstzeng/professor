@@ -55232,6 +55232,57 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "ai-evaluation",
+      category: "ai",
+      title: "怎麼評估 AI：看懂排行榜與自己做測試",
+      description:
+        "新模型總說在某某測驗「超越對手」，該怎麼看？認識 MMLU、HumanEval、SWE-bench、人類最後的考試、ARC-AGI 等基準測驗，以及分數飽和、題目出錯；再看分數為什麼會騙人：抽樣誤差、考古題外洩的資料污染、古德哈特定律，和 Arena 人類投票排行榜的優缺點；最後學會用 LLM 當評審、做一份自己的 20 題測試、上線後持續評估，以及看懂發表會的檢查清單。附誤差、資料污染、投票排名互動實驗。",
+      icon: "📏",
+      url: "topics/ai-evaluation/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/ai-evaluation/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/ai-evaluation/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜基準測驗是什麼",
+          courses: [
+            { title: "為什麼要考試", url: "topics/ai-evaluation/lesson-01.html" },
+            { title: "常見的基準測驗", url: "topics/ai-evaluation/lesson-02.html" },
+            { title: "分數飽和", url: "topics/ai-evaluation/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜分數為什麼會騙人",
+          courses: [
+            { title: "誤差：題目夠多嗎", url: "topics/ai-evaluation/lesson-04.html" },
+            { title: "資料污染", url: "topics/ai-evaluation/lesson-05.html" },
+            { title: "古德哈特定律", url: "topics/ai-evaluation/lesson-06.html" },
+            { title: "人類投票的排行榜", url: "topics/ai-evaluation/lesson-07.html" },
+          ],
+        },
+        {
+          title: "模組 C｜自己動手評估",
+          courses: [
+            { title: "LLM 當評審", url: "topics/ai-evaluation/lesson-08.html" },
+            { title: "做一份自己的測試題", url: "topics/ai-evaluation/lesson-09.html" },
+            { title: "上線之後的評估", url: "topics/ai-evaluation/lesson-10.html" },
+            { title: "看懂模型發表會", url: "topics/ai-evaluation/lesson-11.html" },
+          ],
+        },
+      ],
     }
   ]
 };

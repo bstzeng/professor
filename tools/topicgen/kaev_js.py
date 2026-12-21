@@ -9,8 +9,8 @@ JS = r"""
     us.push(slider(root, '題目數量', 20, 5000, 10, N, function (v) { return v + ' 題'; }, 'n', function (v) { N = v; draw(); }));
     us.push(slider(root, '模型甲答對率', 30, 99, 0.5, A, function (v) { return f1(v) + '%'; }, 'a', function (v) { A = v; draw(); }));
     us.push(slider(root, '模型乙答對率', 30, 99, 0.5, B, function (v) { return f1(v) + '%'; }, 'b', function (v) { B = v; draw(); }));
-    function ci(p) { return 1.96 * Math.sqrt(p * (1 - p) / N) * 100; }
-    function draw() { var ea = ci(A / 100), eb = ci(B / 100), o = '', X = function (v) { return 40 + (v - 30) / 70 * 560; }, sd = Math.sqrt(ea * ea + eb * eb), sig = Math.abs(A - B) > sd;
+    function cie(p) { return 1.96 * Math.sqrt(p * (1 - p) / N) * 100; }
+    function draw() { var ea = cie(A / 100), eb = cie(B / 100), o = '', X = function (v) { return 40 + (v - 30) / 70 * 560; }, sd = Math.sqrt(ea * ea + eb * eb), sig = Math.abs(A - B) > sd;
       for (var v = 30; v <= 100; v += 10) o += ln(X(v), 20, X(v), 150, 'var(--border)', 0.6) + tx(X(v), 166, v + '%', 9, '#78909c');
       [[A, ea, BL, '模型甲', 55], [B, eb, OR, '模型乙', 110]].forEach(function (m) { o += ln(X(m[0] - m[1]), m[4], X(m[0] + m[1]), m[4], m[2], 3) + ln(X(m[0] - m[1]), m[4] - 8, X(m[0] - m[1]), m[4] + 8, m[2], 2) + ln(X(m[0] + m[1]), m[4] - 8, X(m[0] + m[1]), m[4] + 8, m[2], 2) + ci(X(m[0]), m[4], 6, m[2]) + tx(X(m[0]), m[4] - 14, m[3] + ' ' + f1(m[0]) + '% ± ' + f1(m[1]), 10, m[2]); });
       view.innerHTML = svgw('0 0 640 175', o);
@@ -22,7 +22,7 @@ JS = r"""
 
   /* 2. 考古題外洩 */
   function initContam(root, cfg) { head(root, cfg.q);
-    var T = 60, LK = 0, us = [];
+    var T = 60, LK = 30, us = [];
     var view = el('div'); root.appendChild(view); var inf = info(root);
     us.push(slider(root, '模型真正的能力（新題目的答對率）', 20, 95, 1, T, function (v) { return v + '%'; }, 't', function (v) { T = v; draw(); }));
     us.push(slider(root, '測驗題目外洩進訓練資料的比例', 0, 100, 5, LK, function (v) { return v + '%'; }, 'l', function (v) { LK = v; draw(); }));
@@ -41,15 +41,15 @@ JS = r"""
     var view = el('div'); root.appendChild(view); var inf = info(root);
     us.push(slider(root, '總投票數', 20, 5000, 20, V, function (v) { return v + ' 票'; }, 'v', function (v) { V = v; draw(); }));
     us.push(slider(root, '換一批投票者', 1, 9, 1, SEED, function (v) { return '#' + v; }, 's', function (v) { SEED = v; draw(); }));
-    function run(seed) { var r = rng(seed * 97 + 5), R = [1000, 1000, 1000, 1000]; for (var k = 0; k < V; k++) { var i = Math.floor(r() * 4), j = (i + 1 + Math.floor(r() * 3)) % 4, p = 1 / (1 + Math.pow(10, (TRUE[j] - TRUE[i]) / 400)), w = r() < p, e = 1 / (1 + Math.pow(10, (R[j] - R[i]) / 400)), K = 16; R[i] += K * ((w ? 1 : 0) - e); R[j] -= K * ((w ? 1 : 0) - e); } return R; }
-    function draw() { var R = run(SEED), o = '', runs = [], k; for (k = 1; k <= 6; k++) runs.push(run(SEED * 10 + k));
+    function run(seed) { var r = rng(seed * 97 + 5), R = [1000, 1000, 1000, 1000]; for (var k = 0; k < V; k++) { var i = Math.floor(r() * 4), j = (i + 1 + Math.floor(r() * 3)) % 4, p = 1 / (1 + Math.pow(10, (TRUE[j] - TRUE[i]) / 400)), w = r() < p, e = 1 / (1 + Math.pow(10, (R[j] - R[i]) / 400)), K = Math.max(1.5, 32 / Math.sqrt(1 + k / 20)); R[i] += K * ((w ? 1 : 0) - e); R[j] -= K * ((w ? 1 : 0) - e); } return R; }
+    function draw() { var R = run(SEED), o = '', runs = [], k; for (k = 1; k <= 6; k++) runs.push(run(SEED * 10 + k)); runs.push(R);
       var ord = [0, 1, 2, 3].sort(function (a, b) { return R[b] - R[a]; });
       ord.forEach(function (m, i) { var y = 30 + i * 40, lo = Math.min.apply(null, runs.map(function (x) { return x[m]; })), hi = Math.max.apply(null, runs.map(function (x) { return x[m]; })), X = function (v) { return 160 + (v - 850) / 300 * 440; };
         o += tx(20, y + 5, (i + 1) + '. ' + NM[m], 11, COL[m], 'start') + ln(X(lo), y, X(hi), y, COL[m], 6, 'opacity="0.3"') + ci(X(R[m]), y, 6, COL[m]) + tx(X(R[m]), y - 10, Math.round(R[m]), 9.5, COL[m]); });
       view.innerHTML = svgw('0 0 640 190', o);
       var right = ord.join('') === '0123';
       inf.innerHTML = '使用者看到兩個匿名模型的回答，投票選比較好的那一個，系統用類似棋賽的 Elo 分數排出名次。四個模型真正的實力是 A > B > C > D，其中 A 和 B 非常接近。' +
-        '<br>' + V + ' 票之後的名次' + (right ? '<b>剛好正確</b>' : '<b>和真實實力不一樣</b>') + '。淡色的橫條是換六批投票者的分數範圍：票太少時範圍重疊，名次就不可靠。' + small('模擬以 Elo 更新（K=16），真實排行榜多用 Bradley-Terry 模型與信賴區間；投票者偏好（例如喜歡長答案）也會影響結果。');
+        '<br>' + V + ' 票之後的名次' + (right ? '<b>剛好正確</b>' : '<b>和真實實力不一樣</b>') + '。淡色的橫條是另外再換六批投票者時，分數可能落在的範圍：票太少時範圍重疊，名次就不可靠。' + small('模擬以 Elo 更新（K 值隨票數遞減），真實排行榜多用 Bradley-Terry 模型與信賴區間；投票者偏好（例如喜歡長答案）也會影響結果。');
     }
     us.forEach(function (u) { u(); });
   }

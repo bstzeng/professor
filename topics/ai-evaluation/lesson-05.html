@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 5 課：資料污染 ｜ 怎麼評估 AI ｜ 博雅書院</title>
+<meta name="description" content="考古題外洩">
+<link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../../index.html" class="brand">🏛 博雅書院</a>
+    <nav class="site-nav">
+      <a href="../../index.html">首頁</a>
+      <a href="../../index.html#topics">主題</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <nav class="breadcrumb">
+      <a href="../../index.html">首頁</a>
+      <span class="sep">/</span>
+      <a href="index.html">怎麼評估 AI</a>
+      <span class="sep">/</span>
+      <span>第 5 課</span>
+    </nav>
+
+    <header class="lesson-header">
+      <div class="eyebrow">模組 B｜分數為什麼會騙人 · 第 5 課</div>
+      <h1>資料污染</h1>
+    </header>
+
+    <article class="lesson-content">
+
+      <div class="callout">
+        <h3>這一課的目標</h3>
+        <ul>
+          <li>能回答：什麼是資料污染？</li>
+          <li>能回答：金絲雀字串怎麼幫忙偵測污染？</li>
+          <li>能回答：怎麼判斷一個模型是不是背了考古題？</li>
+        </ul>
+      </div>
+
+      <script>
+      (function () {
+        if (window.__kaevLib) return; window.__kaevLib = 1;
+
+        function btn(t, k) { var b = document.createElement('button'); b.type = 'button'; b.textContent = t; if (k !== undefined) b.setAttribute('data-k', k);
+          b.style.cssText = 'padding:4px 10px;margin:4px 6px 0 0;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer;font:inherit;font-size:0.9em'; return b; }
+        function mark(bar, k) { bar.querySelectorAll('button').forEach(function (b) { var on = b.getAttribute('data-k') === String(k); b.style.background = on ? 'var(--accent-soft)' : 'var(--surface)'; b.style.fontWeight = on ? 'bold' : 'normal'; }); }
+        function head(root, q) { if (q) { var p = document.createElement('p'); p.style.margin = '0 0 8px'; p.innerHTML = q; root.appendChild(p); } }
+        function el(tag, css, html) { var e = document.createElement(tag); if (css) e.style.cssText = css; if (html !== undefined) e.innerHTML = html; return e; }
+        function n1(v) { return Math.round(v * 10) / 10; }
+        function f1(v) { return (Math.round(v * 10) / 10).toString(); }
+        function f2(v) { return (Math.round(v * 100) / 100).toString(); }
+        function tx(x, y, s, sz, c, anc) { return '<text x="' + n1(x) + '" y="' + n1(y) + '" font-size="' + sz + '" fill="' + (c || 'currentColor') + '" text-anchor="' + (anc || 'middle') + '">' + s + '</text>'; }
+        function ln(x1, y1, x2, y2, c, w, ex) { return '<line x1="' + n1(x1) + '" y1="' + n1(y1) + '" x2="' + n1(x2) + '" y2="' + n1(y2) + '" stroke="' + c + '" stroke-width="' + (w || 1) + '" ' + (ex || '') + '/>'; }
+        function svgw(vb, inner) { return '<svg viewBox="' + vb + '" style="width:100%;display:block;color:var(--text)">' + inner + '</svg>'; }
+        function slider(root, lab, min, max, step, val, fmt, k, cb) { var l = el('label', 'display:block;font-size:0.88em;margin-top:6px', lab + '：<b></b>'); var s = document.createElement('input');
+          s.type = 'range'; s.min = min; s.max = max; s.step = step; s.value = val; s.style.cssText = 'width:100%;display:block'; if (k) s.setAttribute('data-k', k); l.appendChild(s); root.appendChild(l);
+          function u() { l.querySelector('b').textContent = fmt(+s.value); cb(+s.value); } s.addEventListener('input', u); return u; }
+        function nice(lo, hi, n) { var span = hi - lo || 1, st = Math.pow(10, Math.floor(Math.log10(span / n))), e = span / n / st; st *= e >= 5 ? 5 : e >= 2 ? 2 : 1; var t = [], v = Math.ceil(lo / st - 1e-9) * st; for (; v <= hi + 1e-9; v += st) t.push(Math.round(v / st) * st); return t; }
+        function fmtT(v) { var a = Math.abs(v); return a >= 1e6 ? f1(v / 1e6) + 'M' : a >= 1e4 ? f1(v / 1e3) + 'k' : (Math.round(v * 100) / 100).toString(); }
+        var CID = 0;
+        function chart(W, H, S, o) { o = o || {}; var L = 48, R = 12, T = 22, B = 34, xs = [], ys = [];
+          S.forEach(function (s) { s.d.forEach(function (p) { xs.push(p[0]); if (isFinite(p[1])) ys.push(p[1]); }); });
+          var x0 = o.x0 !== undefined ? o.x0 : Math.min.apply(null, xs), x1 = o.x1 !== undefined ? o.x1 : Math.max.apply(null, xs);
+          var y0 = o.y0 !== undefined ? o.y0 : Math.min(0, Math.min.apply(null, ys)), y1 = o.y1 !== undefined ? o.y1 : Math.max.apply(null, ys) * 1.08 || 1;
+          function sx(v) { return L + (v - x0) / (x1 - x0 || 1) * (W - L - R); } function sy(v) { return H - B - (v - y0) / (y1 - y0 || 1) * (H - T - B); }
+          var id = 'qc' + (++CID), g = '<clipPath id="' + id + '"><rect x="' + L + '" y="' + (T - 2) + '" width="' + (W - L - R) + '" height="' + (H - T - B + 4) + '"/></clipPath>';
+          nice(y0, y1, 4).forEach(function (v) { g += ln(L, sy(v), W - R, sy(v), 'var(--border)', 0.6, 'stroke-dasharray="2 3"') + tx(L - 5, sy(v) + 3, fmtT(v), 9, 'var(--text-muted)', 'end'); });
+          nice(x0, x1, 6).forEach(function (v) { g += tx(sx(v), H - B + 14, fmtT(v), 9, 'var(--text-muted)'); });
+          g += ln(L, T - 4, L, H - B, '#999') + ln(L, H - B, W - R, H - B, '#999');
+          if (o.xl) g += tx((L + W - R) / 2, H - 4, o.xl, 9.5, 'var(--text-muted)');
+          if (o.yl) g += tx(L - 40, T - 8, o.yl, 9.5, 'var(--text-muted)', 'start');
+          (o.hl || []).forEach(function (h) { g += ln(L, sy(h.y), W - R, sy(h.y), h.c, 1, 'stroke-dasharray="5 4"') + tx(W - R - 2, sy(h.y) - 4, h.n, 9, h.c, 'end'); });
+          (o.vl || []).forEach(function (h) { g += ln(sx(h.x), T, sx(h.x), H - B, h.c, 1, 'stroke-dasharray="5 4"') + tx(sx(h.x) + 3, H - B - 6, h.n, 9, h.c, 'start'); });
+          S.forEach(function (s) { var d = '', m = 'M'; s.d.forEach(function (p) { if (!isFinite(p[1])) { m = 'M'; return; } d += m + n1(sx(p[0])) + ' ' + n1(sy(Math.max(Math.min(p[1], y1 + (y1 - y0)), y0 - (y1 - y0)))); m = 'L'; });
+            g += '<path clip-path="url(#' + id + ')" d="' + d + '" fill="none" stroke="' + s.c + '" stroke-width="' + (s.w || 2) + '"' + (s.dash ? ' stroke-dasharray="' + s.dash + '"' : '') + '/>'; });
+          (o.pts || []).forEach(function (p) { g += '<circle cx="' + n1(sx(p.x)) + '" cy="' + n1(sy(Math.min(p.y, y1))) + '" r="5" fill="' + p.c + '"/>' + (p.n ? tx(sx(p.x) + 8, sy(Math.min(p.y, y1)) - 6, p.n, 10, p.c, 'start') : ''); });
+          var lx = L + 8, ly = T + 2; S.forEach(function (s) { if (!s.n) return; g += ln(lx, ly, lx + 16, ly, s.c, 2.5, s.dash ? 'stroke-dasharray="' + s.dash + '"' : '') + tx(lx + 20, ly + 4, s.n, 9.5, 'currentColor', 'start'); lx += 34 + s.n.length * 10.5; if (lx > W - 120) { lx = L + 8; ly += 15; } });
+          return svgw('0 0 ' + W + ' ' + H, g); }
+        function rexp(m) { return -Math.log(1 - Math.random()) * m; }
+
+        var BL = '#3a6ea5', OR = '#d9822b', RD = '#d0564f', GN = '#4a9a5e', GY = '#9aa3ad', PU = '#8a5bb5', TL = '#2a9d8f', YL = '#c9a227';
+        function info(root) { var p = el('div', 'margin-top:8px;padding:10px 12px;border-radius:8px;background:var(--accent-soft);line-height:1.7;font-size:0.93em'); root.appendChild(p); return p; }
+        function bar(root) { var b = el('div', 'margin:4px 0'); root.appendChild(b); return b; }
+        function small(s) { return '<br><span style="font-size:0.88em;color:var(--text-muted)">' + s + '</span>'; }
+        function presets(root, list, cb, k0) { var b = bar(root); list.forEach(function (o, i) { var x = btn(o, i); x.onclick = function () { mark(b, i); cb(i); }; b.appendChild(x); }); mark(b, k0 === undefined ? 0 : k0); return b; }
+        function setS(root, k, v) { var s = root.querySelector('input[data-k="' + k + '"]'); if (s) s.value = v; }
+        function rc(x, y, w, h, f, st, rx) { return '<rect x="' + n1(x) + '" y="' + n1(y) + '" width="' + n1(Math.max(w, 0)) + '" height="' + n1(Math.max(h, 0)) + '" rx="' + (rx === undefined ? 4 : rx) + '" fill="' + f + '"' + (st ? ' stroke="' + st + '"' : '') + '/>'; }
+        function ci(x, y, r, f, st, sw) { return '<circle cx="' + n1(x) + '" cy="' + n1(y) + '" r="' + n1(r) + '" fill="' + f + '"' + (st ? ' stroke="' + st + '" stroke-width="' + (sw || 1.5) + '"' : '') + '/>'; }
+        function pa(d, c, w, f, ex) { return '<path d="' + d + '" fill="' + (f || 'none') + '" stroke="' + c + '" stroke-width="' + (w || 1.5) + '" ' + (ex || '') + '/>'; }
+        function poly(pts) { return pts.map(function (p, i) { return (i ? 'L' : 'M') + n1(p[0]) + ' ' + n1(p[1]); }).join(' '); }
+        function tbl(h, rows) { var s = '<table style="border-collapse:collapse;width:100%;font-size:0.86em;margin-top:6px"><tr>' + h.map(function (x) { return '<th style="border:1px solid var(--border);padding:3px 5px;background:var(--accent-soft)">' + x + '</th>'; }).join('') + '</tr>';
+          rows.forEach(function (r) { s += '<tr>' + r.map(function (c, j) { return '<td style="border:1px solid var(--border);padding:3px 5px;text-align:' + (j ? 'center' : 'left') + '">' + c + '</td>'; }).join('') + '</tr>'; }); return s + '</table>'; }
+        function rng(seed) { var a = (seed || 1) >>> 0; return function () { a = (a + 0x6D2B79F5) >>> 0; var t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+        function gauss(r) { var u = Math.max(r(), 1e-9), v = r(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); }
+        function pct(v) { return f1(v * 100) + '%'; }
+        function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
+
+        /* 生平時間軸 */
+        function initTimeline(root, cfg) { head(root, cfg.q);
+          var E = cfg.ev, cats = cfg.cats, sel = -1, cg = 0, view = el('div'), u1;
+          var CC = [BL, OR, GN, RD, PU, TL, YL];
+          presets(root, ['全部'].concat(cats), function (i) { cg = i; draw(); }, 0);
+          u1 = slider(root, '移動到第幾個事件', 0, E.length - 1, 1, 0, function (v) { return (v + 1) + '／' + E.length; }, 'i', function (v) { sel = v; draw(); });
+          root.appendChild(view); var inf = info(root);
+          function draw() { var y0 = E[0][0], y1 = E[E.length - 1][0], W = 600, o = '', X = function (y) { return 20 + (y - y0) / Math.max(1, y1 - y0) * W; };
+            o += ln(20, 60, 620, 60, '#99a', 2);
+            var step = Math.max(1, Math.round((y1 - y0) / 8 / 5) * 5) || 5; for (var y = Math.ceil(y0 / step) * step; y <= y1; y += step) o += ln(X(y), 56, X(y), 64, '#99a', 1) + tx(X(y), 80, y, 10, 'var(--text-muted)');
+            E.forEach(function (e, i) { var on = !cg || e[3] === cg - 1, c = CC[e[3] % CC.length], yy = 60 - 12 - (i % 3) * 12;
+              if (!on) return; o += ln(X(e[0]), 60, X(e[0]), yy, c, 1) + ci(X(e[0]), yy, i === sel ? 6 : 3.5, i === sel ? RD : c, i === sel ? '#fff' : '', 1.5); });
+            view.innerHTML = svgw('0 0 640 92', o);
+            var e = E[sel < 0 ? 0 : sel];
+            inf.innerHTML = '<b>' + e[0] + ' 年｜' + e[1] + '</b><br>' + e[2] + '<br><span style="font-size:0.88em;color:var(--text-muted)">類別：' + cats[e[3]] + '。拖動滑桿逐一瀏覽，或用上面的按鈕只看某一類事件。</span>'; }
+          u1();
+        }
+
+        /* 問答小測驗：cfg.qs = [[題目, [選項...], 正解索引, 說明], ...] */
+        function initQuiz(root, cfg) { head(root, cfg.q);
+          var Q = cfg.qs, k = 0, got = 0, done = {}, box = el('div'), nav = el('div', 'margin-top:8px');
+          root.appendChild(box); root.appendChild(nav); var inf = info(root);
+          var bp = btn('上一題', 'qp'), bn = btn('下一題', 'qn'), br = btn('重新開始', 'qr'); nav.appendChild(bp); nav.appendChild(bn); nav.appendChild(br);
+          bp.onclick = function () { k = (k + Q.length - 1) % Q.length; draw(); };
+          bn.onclick = function () { k = (k + 1) % Q.length; draw(); };
+          br.onclick = function () { k = 0; got = 0; done = {}; draw(); };
+          function draw() { var q = Q[k]; box.innerHTML = '<div style="margin:6px 0 8px;font-weight:600">第 ' + (k + 1) + '／' + Q.length + ' 題：' + q[0] + '</div>';
+            var g = el('div', 'display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:6px'); box.appendChild(g);
+            q[1].forEach(function (o, i) { var b = btn(o, 'q' + i); b.style.textAlign = 'left';
+              if (k in done) { if (i === q[2]) b.style.background = 'rgba(60,160,90,0.25)'; else if (i === done[k]) b.style.background = 'rgba(210,70,60,0.22)'; }
+              b.onclick = function () { if (!(k in done)) { done[k] = i; if (i === q[2]) got++; } draw(); }; g.appendChild(b); });
+            var n = Object.keys(done).length;
+            inf.innerHTML = (k in done ? (done[k] === q[2] ? '✅ 答對了！' : '❌ 正確答案是「' + q[1][q[2]] + '」。') + '<br>' + q[3] + '<br>' : '點選一個答案。<br>') +
+              '<span style="font-size:0.88em;color:var(--text-muted)">已作答 ' + n + '／' + Q.length + ' 題，答對 ' + got + ' 題。</span>'; }
+          draw();
+        }
+
+        /* 1. 分數差距是真的嗎 */
+        function initNoise(root, cfg) { head(root, cfg.q);
+          var N = 200, A = 82, B = 85, us = [];
+          var view = el('div'); root.appendChild(view); var inf = info(root);
+          us.push(slider(root, '題目數量', 20, 5000, 10, N, function (v) { return v + ' 題'; }, 'n', function (v) { N = v; draw(); }));
+          us.push(slider(root, '模型甲答對率', 30, 99, 0.5, A, function (v) { return f1(v) + '%'; }, 'a', function (v) { A = v; draw(); }));
+          us.push(slider(root, '模型乙答對率', 30, 99, 0.5, B, function (v) { return f1(v) + '%'; }, 'b', function (v) { B = v; draw(); }));
+          function cie(p) { return 1.96 * Math.sqrt(p * (1 - p) / N) * 100; }
+          function draw() { var ea = cie(A / 100), eb = cie(B / 100), o = '', X = function (v) { return 40 + (v - 30) / 70 * 560; }, sd = Math.sqrt(ea * ea + eb * eb), sig = Math.abs(A - B) > sd;
+            for (var v = 30; v <= 100; v += 10) o += ln(X(v), 20, X(v), 150, 'var(--border)', 0.6) + tx(X(v), 166, v + '%', 9, '#78909c');
+            [[A, ea, BL, '模型甲', 55], [B, eb, OR, '模型乙', 110]].forEach(function (m) { o += ln(X(m[0] - m[1]), m[4], X(m[0] + m[1]), m[4], m[2], 3) + ln(X(m[0] - m[1]), m[4] - 8, X(m[0] - m[1]), m[4] + 8, m[2], 2) + ln(X(m[0] + m[1]), m[4] - 8, X(m[0] + m[1]), m[4] + 8, m[2], 2) + ci(X(m[0]), m[4], 6, m[2]) + tx(X(m[0]), m[4] - 14, m[3] + ' ' + f1(m[0]) + '% ± ' + f1(m[1]), 10, m[2]); });
+            view.innerHTML = svgw('0 0 640 175', o);
+            inf.innerHTML = '只有 ' + N + ' 題時，答對率的 95% 信賴區間大約是 ±' + f1(ea) + ' 個百分點。兩個模型相差 ' + f1(Math.abs(A - B)) + ' 分，' + (sig ? '<b>大致可以說有差別</b>。' : '<b>還在誤差範圍內</b>，換一批題目名次可能就反過來。') +
+              '<br>看排行榜時，先問：考了幾題？差距有沒有超過誤差？同一個模型重跑一次，分數會不會變？' + small('以二項分布的常態近似計算，忽略題目難度差異與模型本身的隨機性。');
+          }
+          us.forEach(function (u) { u(); });
+        }
+
+        /* 2. 考古題外洩 */
+        function initContam(root, cfg) { head(root, cfg.q);
+          var T = 60, LK = 30, us = [];
+          var view = el('div'); root.appendChild(view); var inf = info(root);
+          us.push(slider(root, '模型真正的能力（新題目的答對率）', 20, 95, 1, T, function (v) { return v + '%'; }, 't', function (v) { T = v; draw(); }));
+          us.push(slider(root, '測驗題目外洩進訓練資料的比例', 0, 100, 5, LK, function (v) { return v + '%'; }, 'l', function (v) { LK = v; draw(); }));
+          function draw() { var meas = T + (100 - T) * LK / 100 * 0.9, o = '', W = 500;
+            [['公開基準測驗的分數', meas, OR], ['從沒公開過的新題目', T, BL]].forEach(function (r, i) { var y = 30 + i * 60; o += tx(20, y - 6, r[0], 11, 'var(--text)', 'start') + rc(20, y, W, 26, '#eceff1', '', 4) + rc(20, y, r[1] / 100 * W, 26, r[2], '', 4) + tx(30 + r[1] / 100 * W, y + 18, f1(r[1]) + '%', 11, 'var(--text)', 'start'); });
+            view.innerHTML = svgw('0 0 640 150', o);
+            inf.innerHTML = (LK === 0 ? '沒有外洩時，兩個分數一樣。' : '有 ' + LK + '% 的題目在訓練時「看過答案」，公開測驗的分數被灌高了 <b>' + f1(meas - T) + ' 分</b>，但面對新問題的能力沒有變。') +
+              '<br>這叫<b>資料污染</b>：網路上的題目和解答很容易混進訓練資料。古德哈特定律說：「當一個指標變成目標，它就不再是好指標。」所以研究者不斷推出新的、不公開的測驗，你自己也最好準備一份私房測試題。' + small('「外洩題目答對率提高 90%」是教學假設。');
+          }
+          us.forEach(function (u) { u(); });
+        }
+
+        /* 3. 投票排行榜 */
+        function initElo(root, cfg) { head(root, cfg.q);
+          var V = 200, SEED = 1, us = [], TRUE = [1250, 1230, 1200, 1100], NM = ['模型 A', '模型 B', '模型 C', '模型 D'], COL = [BL, OR, GN, PU];
+          var view = el('div'); root.appendChild(view); var inf = info(root);
+          us.push(slider(root, '總投票數', 20, 5000, 20, V, function (v) { return v + ' 票'; }, 'v', function (v) { V = v; draw(); }));
+          us.push(slider(root, '換一批投票者', 1, 9, 1, SEED, function (v) { return '#' + v; }, 's', function (v) { SEED = v; draw(); }));
+          function run(seed) { var r = rng(seed * 97 + 5), R = [1000, 1000, 1000, 1000]; for (var k = 0; k < V; k++) { var i = Math.floor(r() * 4), j = (i + 1 + Math.floor(r() * 3)) % 4, p = 1 / (1 + Math.pow(10, (TRUE[j] - TRUE[i]) / 400)), w = r() < p, e = 1 / (1 + Math.pow(10, (R[j] - R[i]) / 400)), K = Math.max(1.5, 32 / Math.sqrt(1 + k / 20)); R[i] += K * ((w ? 1 : 0) - e); R[j] -= K * ((w ? 1 : 0) - e); } return R; }
+          function draw() { var R = run(SEED), o = '', runs = [], k; for (k = 1; k <= 6; k++) runs.push(run(SEED * 10 + k)); runs.push(R);
+            var ord = [0, 1, 2, 3].sort(function (a, b) { return R[b] - R[a]; });
+            ord.forEach(function (m, i) { var y = 30 + i * 40, lo = Math.min.apply(null, runs.map(function (x) { return x[m]; })), hi = Math.max.apply(null, runs.map(function (x) { return x[m]; })), X = function (v) { return 160 + (v - 850) / 300 * 440; };
+              o += tx(20, y + 5, (i + 1) + '. ' + NM[m], 11, COL[m], 'start') + ln(X(lo), y, X(hi), y, COL[m], 6, 'opacity="0.3"') + ci(X(R[m]), y, 6, COL[m]) + tx(X(R[m]), y - 10, Math.round(R[m]), 9.5, COL[m]); });
+            view.innerHTML = svgw('0 0 640 190', o);
+            var right = ord.join('') === '0123';
+            inf.innerHTML = '使用者看到兩個匿名模型的回答，投票選比較好的那一個，系統用類似棋賽的 Elo 分數排出名次。四個模型真正的實力是 A > B > C > D，其中 A 和 B 非常接近。' +
+              '<br>' + V + ' 票之後的名次' + (right ? '<b>剛好正確</b>' : '<b>和真實實力不一樣</b>') + '。淡色的橫條是另外再換六批投票者時，分數可能落在的範圍：票太少時範圍重疊，名次就不可靠。' + small('模擬以 Elo 更新（K 值隨票數遞減），真實排行榜多用 Bradley-Terry 模型與信賴區間；投票者偏好（例如喜歡長答案）也會影響結果。');
+          }
+          us.forEach(function (u) { u(); });
+        }
+
+        function initAll() { document.querySelectorAll('.kaev-w').forEach(function (w) { if (w.__d) return; w.__d = 1; var cfg = JSON.parse(w.getAttribute('data-cfg'));
+          ({ noise: initNoise, contam: initContam, elo: initElo, timeline: initTimeline, quiz: initQuiz })[cfg.t](w, cfg); }); }
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initAll); else initAll();
+      })();
+      </script>
+
+      <div class="kaev-w content-figure" style="text-align:left;max-width:680px;margin-left:auto;margin-right:auto" data-cfg="{&quot;t&quot;: &quot;contam&quot;, &quot;q&quot;: &quot;考古題外洩：分數被灌水&quot;}"></div>
+
+      <p>
+        英文維基百科：「有些基準題目的答案可能已經出現在訓練資料中。」這叫<strong>資料污染</strong>，也被戲稱為「在測驗集上訓練」。模型讀遍整個網路，而熱門測驗的題目與解答常被貼在網路上、寫進論文、放進 GitHub。
+      </p>
+
+      <p>
+        後果是分數被灌高，但面對沒看過的新問題，能力並沒有變。這和學生背了考古題一樣。
+      </p>
+
+      <p>
+        對策：
+      </p>
+
+      <ul>
+        <li><strong>金絲雀字串</strong>：英文維基百科：有些測驗在題目檔裡放一段特殊字串，要求不要拿來訓練；如果模型能背出這串字，就知道它看過。</li>
+        <li><strong>不公開的題目</strong>：保留一部分題目不公開，只在官方評測時使用。</li>
+        <li><strong>持續出新題</strong>：用模型訓練截止日之後才出現的新題目來考。</li>
+        <li><strong>改寫題目</strong>：把數字、名稱換掉，看分數會不會掉很多。</li>
+      </ul>
+
+      <div class="callout">
+        <h3>🧭 這一課的重點</h3>
+        <p>
+          英文維基百科：基準題目答案可能已在訓練資料中＝資料污染（在測驗集上訓練）；熱門測驗題解散布網路、論文、GitHub；分數灌高、新問題能力不變（像背考古題）；對策：金絲雀字串（英文維基百科）、不公開題組、用訓練截止後的新題、改寫題目看分數掉不掉。
+        </p>
+      </div>
+
+      <p style="color:var(--text-muted);font-size:0.9em">📏 本課的數據主要依英文維基百科整理（資料時間點：2026 年 12 月）；標示「依記憶整理」的內容（特別是 SWE-bench、HumanEval、GPQA 等基準的細節）尚未逐字查證。排行榜的名次變化極快，本課只談看懂排行榜的方法，不列即時名次。互動元件是簡化示意。</p>
+
+      <div class="self-check">
+        <h3>檢查你的理解</h3>
+        <ol>
+          <li>什麼是資料污染？</li>
+          <li>金絲雀字串怎麼幫忙偵測污染？</li>
+          <li>怎麼判斷一個模型是不是背了考古題？</li>
+        </ol>
+      </div>
+
+      <h2>下一課預告</h2>
+
+      <p>
+        下一課：<strong>古德哈特定律</strong>。
+      </p>
+
+    </article>
+
+    <nav class="lesson-nav">
+      <a href="lesson-04.html">← 上一課：誤差：題目夠多嗎</a>
+      <a href="index.html">回主題頁</a>
+      <a href="lesson-06.html">下一課：古德哈特定律 →</a>
+    </nav>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; <span id="year"></span> 博雅書院</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
