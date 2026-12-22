@@ -55637,6 +55637,58 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "pain-science",
+      category: "biomed",
+      title: "痛覺：從受傷到感覺痛",
+      description:
+        "撞到腳趾為什麼先刺痛、後悶痛？從痛的定義、偵測危險的傷害感受器與辣椒素受體 TRPV1、有髓鞘的 Aδ 與無髓鞘的 C 纖維、發炎讓傷口一碰就痛談起；再沿著脊髓背角、縮手反射、脊髓丘腦徑走到大腦，看痛的感覺與情緒、揉一揉就比較不痛的閘門控制理論、腦內啡與安慰劑；最後看心肌梗塞為什麼手臂痛的轉移痛、慢性痛與中樞敏感化、神經病變痛、幻肢痛、先天無痛症，以及各種止痛藥在路徑的哪裡擋住痛。附快痛慢痛、閘門控制、轉移痛地圖互動實驗。",
+      icon: "⚡",
+      url: "topics/pain-science/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "數據與年表",
+          icon: "📋",
+          url: "topics/pain-science/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/pain-science/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜從受傷到訊號",
+          courses: [
+            { title: "痛是什麼", url: "topics/pain-science/lesson-01.html" },
+            { title: "傷害感受器", url: "topics/pain-science/lesson-02.html" },
+            { title: "快痛與慢痛", url: "topics/pain-science/lesson-03.html" },
+            { title: "發炎讓痛更敏感", url: "topics/pain-science/lesson-04.html" },
+          ],
+        },
+        {
+          title: "模組 B｜從脊髓到大腦",
+          courses: [
+            { title: "脊髓：第一站", url: "topics/pain-science/lesson-05.html" },
+            { title: "往上走：痛覺的路徑", url: "topics/pain-science/lesson-06.html" },
+            { title: "閘門控制理論", url: "topics/pain-science/lesson-07.html" },
+            { title: "大腦自己的止痛系統", url: "topics/pain-science/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜當痛出了問題",
+          courses: [
+            { title: "轉移痛", url: "topics/pain-science/lesson-09.html" },
+            { title: "慢性痛與中樞敏感化", url: "topics/pain-science/lesson-10.html" },
+            { title: "神經病變痛、幻肢痛與無痛症", url: "topics/pain-science/lesson-11.html" },
+            { title: "止痛藥怎麼作用", url: "topics/pain-science/lesson-12.html" },
+          ],
+        },
+      ],
     }
   ]
 };
