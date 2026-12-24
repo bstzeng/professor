@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>第 12 課：電池為什麼會沒電、變老 ｜ 電池的原理 ｜ 博雅書院</title>
-<meta name="description" content="自放電、衰退與安全">
+<title>第 12 課：為什麼不要充太滿 ｜ 電池的原理 ｜ 博雅書院</title>
+<meta name="description" content="電位、析鋰與保存的學問">
 <link rel="stylesheet" href="../../css/style.css">
 </head>
 <body>
@@ -31,7 +31,7 @@
 
     <header class="lesson-header">
       <div class="eyebrow">模組 C｜各種電池怎麼運作 · 第 12 課</div>
-      <h1>電池為什麼會沒電、變老</h1>
+      <h1>為什麼不要充太滿</h1>
     </header>
 
     <article class="lesson-content">
@@ -39,9 +39,9 @@
       <div class="callout">
         <h3>這一課的目標</h3>
         <ul>
-          <li>能回答：什麼是自放電？</li>
-          <li>能回答：充電電池為什麼會越用容量越小？</li>
-          <li>能回答：為什麼電池短路很危險？</li>
+          <li>能回答：為什麼電量越高，鋰電池老化越快？</li>
+          <li>能回答：什麼是析鋰？哪些情況容易發生？</li>
+          <li>能回答：為什麼鉛酸電池反而要保持充飽？</li>
         </ul>
       </div>
 
@@ -216,66 +216,103 @@
           us.forEach(function (u) { u(); });
         }
 
+        /* 4. 充太滿：電位窗口 */
+        function initFull(root, cfg) { head(root, cfg.q);
+          var S = 100, us = [];
+          var view = el('div'); root.appendChild(view);
+          presets(root, ['充到 100%', '充到 80%', '保存 50%', '放到 0%'], function (i) { S = [100, 80, 50, 0][i]; setS(root, 's', S); us.forEach(function (u) { u(); }); }, 0);
+          var inf = info(root);
+          us.push(slider(root, '電量（充電狀態）', 0, 100, 5, S, function (v) { return v + '%'; }, 's', function (v) { S = v; draw(); }));
+          function cat(s) { return 3.83 + 0.44 * Math.pow(s / 100, 1.5); }
+          function an(s) { return 0.07 + 0.68 * Math.exp(-s / 5) + 0.08 * (1 - s / 100); }
+          function y(v) { return 250 - v / 4.6 * 220; }
+          function draw() { var o = '', vc = cat(S), va = an(S), V = vc - va;
+            o += rc(70, y(4.6), 460, y(4.25) - y(4.6), 'rgba(208,86,79,0.10)', '', 0) + tx(300, y(4.45), '正極電位太高：副反應變快（示意）', 10, RD);
+            o += rc(70, y(0.1), 460, y(0) - y(0.1), 'rgba(208,86,79,0.25)', '', 0) + tx(300, y(0) + 14, '↑ 負極電位接近鋰金屬（0 V）：低溫、快充時容易析鋰', 10, RD);
+            o += rc(70, y(4.25), 460, y(0.1) - y(4.25), 'rgba(97,163,94,0.06)', '', 0) + tx(80, y(2.2), '比較安全的範圍（示意）', 10, GN, 'start');
+            [0, 1, 2, 3, 4].forEach(function (v) { o += ln(64, y(v), 70, y(v), '#90a4ae', 1) + tx(60, y(v) + 3, v + ' V', 9, '#78909c', 'end'); });
+            o += tx(40, 18, '相對於鋰金屬的電位', 10, 'var(--text)', 'start');
+            o += ln(200, y(vc), 400, y(vc), RD, 4) + tx(196, y(vc) + 4, '正極 ' + f2(vc) + ' V', 11, RD, 'end');
+            o += ln(200, y(va), 400, y(va), BL, 4) + tx(196, y(va) + 4, '負極（石墨）' + f2(va) + ' V', 11, BL, 'end');
+            o += ln(420, y(vc), 420, y(va), PU, 2) + tx(426, (y(vc) + y(va)) / 2 + 4, '電池電壓 ' + f2(V) + ' V', 12, PU, 'start');
+            view.innerHTML = svgw('0 0 640 270', o);
+            var msg = S >= 95 ? '電量接近 100%：正極被抽走很多鋰，電位升到 4 V 以上，貼近電解液會被氧化的上限，副反應變快；負極石墨裝滿鋰，電位接近 0 V，低溫或快充時鋰容易直接長在表面（析鋰）。<b>停在這裡越久、溫度越高，老化越快。</b>' : (S >= 70 ? '電量約七八成：正極電位稍低，副反應明顯減緩，這就是手機「最佳化充電」、電動車建議日常充到 80～90% 的原因。' : (S >= 30 ? '電量約一半：兩極都離危險邊界很遠，最適合長期<b>保存</b>。' : (S > 5 ? '電量偏低：還算安全，但不要長期放著，自放電會讓它繼續往下掉。' : '電量接近 0%：負極電位往上升，長期過度放電可能讓負極的銅集流體溶解，之後再充電有短路風險，所以電池管理系統會在「0%」之前就先關機保護。')));
+            inf.innerHTML = msg + small('三元鋰類電池的概念示意：曲線形狀與邊界數字都是簡化的，只用來看「兩極電位隨電量往哪裡走」（電解液氧化、正極受壓、銅溶解等機制依記憶整理；析鋰的條件依英文維基百科）。磷酸鋰鐵的正極電位低而平，行為不同（見課文）。');
+          }
+          us.forEach(function (u) { u(); });
+        }
+
         function initAll() { document.querySelectorAll('.kbp-w').forEach(function (w) { if (w.__d) return; w.__d = 1; var cfg = JSON.parse(w.getAttribute('data-cfg'));
-          ({ pair: initPair, far: initFar, load: initLoad, timeline: initTimeline, quiz: initQuiz })[cfg.t](w, cfg); }); }
+          ({ pair: initPair, far: initFar, load: initLoad, full: initFull, timeline: initTimeline, quiz: initQuiz })[cfg.t](w, cfg); }); }
         if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initAll); else initAll();
       })();
       </script>
 
-      <div class="kbp-w content-figure" style="text-align:left;max-width:680px;margin-left:auto;margin-right:auto" data-cfg="{&quot;t&quot;: &quot;quiz&quot;, &quot;q&quot;: &quot;電池原理小測驗：&quot;, &quot;qs&quot;: [[&quot;電池把什麼能量轉成電能？&quot;, [&quot;熱能&quot;, &quot;化學能&quot;, &quot;核能&quot;, &quot;光能&quot;], 1, &quot;靠氧化還原反應。&quot;], [&quot;「氧化」指的是？&quot;, [&quot;得到電子&quot;, &quot;失去電子&quot;, &quot;得到氧氣&quot;, &quot;溫度上升&quot;], 1, &quot;失去電子＝氧化，得到電子＝還原。&quot;], [&quot;電池放電時，電子在哪裡流動？&quot;, [&quot;電解質裡&quot;, &quot;外部的電路&quot;, &quot;隔離膜裡&quot;, &quot;空氣中&quot;], 1, &quot;電解質裡移動的是離子。&quot;], [&quot;鹽橋的作用是？&quot;, [&quot;讓電子通過&quot;, &quot;讓離子流動、保持兩邊電中性&quot;, &quot;增加電壓&quot;, &quot;冷卻電池&quot;], 1, &quot;沒有鹽橋，電流很快就停了。&quot;], [&quot;為什麼鋰電池電壓特別高？&quot;, [&quot;鋰很重&quot;, &quot;鋰的標準電位最低，最容易放出電子&quot;, &quot;鋰是液體&quot;, &quot;鋰會發光&quot;], 1, &quot;約 −3.04 V。&quot;], [&quot;同樣是 1.5 V，大顆的 D 電池和小顆的 AA 電池差在？&quot;, [&quot;電壓&quot;, &quot;容量（能放多少電）&quot;, &quot;化學反應種類&quot;, &quot;沒有差別&quot;], 1, &quot;電壓由材料決定，容量由材料多少決定。&quot;], [&quot;法拉第常數約是？&quot;, [&quot;9.8&quot;, &quot;96,485 庫侖／莫耳&quot;, &quot;6.02 × 10²³&quot;, &quot;3 × 10⁸&quot;], 1, &quot;一莫耳電子的電量。&quot;], [&quot;快沒電的電池，用電表量電壓還有，一接玩具就沒力，主要是因為？&quot;, [&quot;電表壞了&quot;, &quot;內電阻變大，大電流時電壓掉很多&quot;, &quot;電池太冷&quot;, &quot;玩具太新&quot;], 1, &quot;V＝E−I·r。&quot;], [&quot;汽車的 12 V 鉛酸電瓶是怎麼組成的？&quot;, [&quot;一顆 12 V 電芯&quot;, &quot;六個約 2 V 的電芯串聯&quot;, &quot;十二個 1 V 並聯&quot;, &quot;兩顆 6 V 並聯&quot;], 1, &quot;串聯電壓相加。&quot;], [&quot;可以對一般鹼性電池充電嗎？&quot;, [&quot;可以，越充越好&quot;, &quot;不建議，可能漏液或破裂&quot;, &quot;只能充一次&quot;, &quot;要用快充&quot;], 1, &quot;一次電池的反應不容易逆轉。&quot;]]}"></div>
+      <div class="kbp-w content-figure" style="text-align:left;max-width:680px;margin-left:auto;margin-right:auto" data-cfg="{&quot;t&quot;: &quot;full&quot;, &quot;q&quot;: &quot;充太滿：兩極的電位往哪裡走？&quot;}"></div>
 
       <p>
-        <strong>自放電</strong>：就算放著不用，電池內部也會慢慢發生副反應，電量一點一點流失。自放電是化學反應，溫度越高越快，放在涼爽處可以減緩。英文維基百科〈Self-discharge〉整理的典型值：
+        手機、筆電、電動車都提醒你「不要一直充到 100%」。這不是迷信，答案就藏在第 4、5 課的<strong>電位</strong>裡。
+      </p>
+
+      <p>
+        英文維基百科：常見的三元鋰（NMC）搭配石墨電池，標稱 3.7 伏特，充電時最高 <strong>4.2 伏特</strong>。充電先用固定電流充到 4.2 伏特，再固定電壓，讓電流慢慢降到接近零（約初始電流的 3% 時停止），所以最後一段特別慢（見<a href="../fast-charging/index.html">〈快充是怎麼做到的〉</a>第 5、6 課）。
+      </p>
+
+      <p>
+        <strong>充滿時兩極發生什麼事？</strong>充電把鋰從正極拉出、塞進石墨。電量越高，正極的電位越高，負極的電位越接近鋰金屬本身。兩極都被推到電解液能承受的邊緣，副反應變快：電解液在正極被氧化、正極的晶體結構因為少了太多鋰而受壓（這兩點依記憶整理）。英文維基百科：
+      </p>
+
+      <ul>
+        <li>只是在充飽的狀態下存放，容量就會逐漸減少、內電阻增加。</li>
+        <li>在高溫或高電量下存放的電池，容量流失得更快；電池壽命在<strong>中等電量</strong>時最長。</li>
+        <li>存放或使用在 35 °C 以上、5 °C 以下，性能損失會快很多。</li>
+        <li>過度充電到 5.2 伏特會生成氧化鈷(IV)，過度充電甚至可能爆炸，所以充電器和電池管理系統會嚴格限制上限。</li>
+      </ul>
+
+      <p>
+        <strong>析鋰：充滿又冷又急的危險。</strong>英文維基百科〈Lithium plating〉：鋰離子沒有嵌進石墨，而是直接變成<strong>鋰金屬</strong>沉積在負極表面，叫<strong>析鋰</strong>。<strong>低溫、大電流、高電量</strong>都會促進它。析出的鋰會長成針狀的<strong>枝晶</strong>，可能刺穿隔離膜、造成內部短路；剩下的鋰還會和電解液反應，讓 SEI 膜變厚。許多鋰離子電池不能在 0 °C 以下安全充電，5～45 °C 是比較好的充電溫度。所以冬天快充時，手機和電動車到了高電量會自動放慢。
+      </p>
+
+      <p>
+        <strong>SEI 膜慢慢長厚。</strong>英文維基百科：第一次充電時，電解液在石墨表面分解，形成一層保護膜（SEI），形成時會不可逆地消耗鋰；之後它持續緩慢增長，是容量衰退與內電阻上升的主要原因之一。
+      </p>
+
+      <p>
+        <strong>那 0% 呢？也不好。</strong>英文維基百科：過度放電會讓鈷酸鋰正極產生氧化鋰；長期閒置時，保護電路的微小耗電可能把電池拉到關機電壓以下（摘要所載）。深度過放還可能讓負極的銅集流體溶解，之後再充電有短路風險（依記憶整理）。所以你看到的「0%」其實是系統預留的緩衝，不是化學上的真正見底。
       </p>
 
       <div class="table-wrap" style="overflow-x:auto">
       <table>
         <thead>
-          <tr><th>電池</th><th>可充電</th><th>自放電或保存期限（約）</th></tr>
+          <tr><th>情況</th><th>建議</th><th>出處</th></tr>
         </thead>
         <tbody>
-          <tr><td>鋰一次電池</td><td>否</td><td>可保存 10 年</td></tr>
-          <tr><td>鹼性</td><td>否</td><td>可保存 5 年</td></tr>
-          <tr><td>碳鋅</td><td>否</td><td>可保存 2～3 年</td></tr>
-          <tr><td>鋰離子</td><td>是</td><td>每月 2～3%</td></tr>
-          <tr><td>鉛酸</td><td>是</td><td>每月 4～6%</td></tr>
-          <tr><td>鎳鎘</td><td>是</td><td>每月 15～20%</td></tr>
-          <tr><td>傳統鎳氫</td><td>是</td><td>每月約 30%</td></tr>
-          <tr><td>低自放電鎳氫</td><td>是</td><td>每月低至 0.25%</td></tr>
+          <tr><td>日常使用</td><td>避免經常充到 90% 以上或放到 10% 以下</td><td>英文維基百科（條目標注需要引證）</td></tr>
+          <tr><td>長期保存</td><td>不要滿電，也不要空電存放；維基百科寫保持 60～80% 可減少容量損失，其他資料常建議約 40～60%</td><td>60～80% 依英文維基百科；40～60% 依記憶整理</td></tr>
+          <tr><td>溫度</td><td>避免 35 °C 以上（烈日下的車內）與 5 °C 以下</td><td>英文維基百科</td></tr>
+          <tr><td>充滿之後</td><td>鋰離子電池不能無限期涓流充電，所以充滿就停止</td><td>英文維基百科〈Battery charger〉</td></tr>
+          <tr><td>手機、筆電</td><td>開啟最佳化充電或 80% 上限（見<a href="../fast-charging/index.html">〈快充是怎麼做到的〉</a>第 16 課）</td><td></td></tr>
         </tbody>
       </table>
       </div>
 
       <p>
-        <strong>衰退</strong>：充電電池每充放一次，都有一點點材料「走不回去」：
+        <strong>不同電池，規則不同。</strong>
       </p>
 
       <ul>
-        <li>電極材料在反覆膨脹收縮中裂開。</li>
-        <li>電解液在電極表面分解，消耗掉可用的鋰。</li>
-        <li>鉛酸的硫酸化、鋰電池在低溫快充時析出鋰金屬。</li>
+        <li><strong>磷酸鋰鐵（LFP）</strong>：英文維基百科：標稱 3.2 伏特，最高充電 3.60～3.65 伏特，循環壽命多在 3,000 次以上（三元鋰約 1,000～2,300 次），日曆老化較慢；它的電壓在 20%～80% 之間幾乎是平的，只看電壓很難估電量。2024 年的研究發現，讓 LFP 在較低的平均電量下運作，也能明顯減緩衰退。許多車廠仍建議定期充到 100%，讓電池管理系統重新校正電量（依記憶整理，以原廠說明為準，見<a href="../battery-ev/index.html">〈電池與電動車〉</a>第 16 課）。</li>
+        <li><strong>鉛酸電池剛好相反</strong>：要保持充飽。放電後擱著不充，硫酸鉛會結晶、充不回去（摘要所載）；電量低時電解液在寒冷中也更容易結冰（英文維基百科）。所以備用電源用<strong>浮充</strong>，以每電芯約 2.25 伏特的小電流一直維持在 100%（英文維基百科〈Battery charger〉）。</li>
       </ul>
 
       <p>
-        結果是容量變小、內電阻變大。高溫、長時間滿電、深度放電都會加速衰退。
-      </p>
-
-      <p>
-        <strong>安全</strong>：電池把大量能量裝在很小的空間裡。短路時，內外電阻都很小，電流極大，可能迅速發熱；鋰離子電池過熱時可能引發<strong>熱失控</strong>。所以不要刺穿、擠壓、加熱或短路電池，鼓起來的電池要停止使用。
-      </p>
-
-      <p>
-        <strong>回收</strong>：電池含有鋅、錳、鉛、鎳、鋰、鈷等資源，也可能含有害物質，請丟到回收點，不要丟進一般垃圾。
-      </p>
-
-      <p>
-        從伏打的鋅銅電堆到口袋裡的鋰電池，原理始終一樣：<strong>讓氧化與還原分開，逼電子走外面的路</strong>。燃料電池則是把燃料持續送進來的「不會沒電的電池」，見<a href="../hydrogen-energy/index.html">〈氫能與燃料電池〉</a>。
+        <strong>兩個迷思。</strong>「新電池要先放光再充滿來激活」是鎳鎘電池時代的觀念，鋰電池不需要，深度放電反而傷電池（依記憶整理）。「充到 100% 會爆炸」也不對：充電器和電池管理系統會在上限停止；真正的問題只是<strong>長期停在 100%</strong>，尤其在高溫下，會老得比較快。
       </p>
 
       <div class="callout">
         <h3>🧭 這一課的重點</h3>
         <p>
-          自放電：副反應讓電量流失、高溫加快；英文維基百科典型值：鋰一次保存 10 年、鹼性 5 年、碳鋅 2–3 年，鋰離子每月 2–3%、鉛酸 4–6%、鎳鎘 15–20%、傳統鎳氫約 30%、低自放電鎳氫 0.25%；衰退：電極膨脹收縮裂開、電解液分解消耗鋰、硫酸化、低溫快充析鋰，容量變小內電阻變大，高溫滿電深放加速；短路電流極大發熱、熱失控，不要刺穿擠壓加熱短路、鼓脹停用；回收；原理：讓氧化還原分開逼電子走外面；燃料電池持續送燃料。
+          NMC 石墨電池標稱 3.7 V、充電最高 4.2 V，先定電流再定電壓、電流降到約 3% 停止；高電量時正極電位高、負極接近鋰金屬，副反應變快（電解液氧化、正極受壓依記憶）；英文維基百科：滿電存放容量減少內阻增加，高溫高電量流失更快，中等電量壽命最長，35 °C 以上或 5 °C 以下損失快，過充到 5.2 V 生成氧化鈷(IV)可能爆炸；析鋰：低溫大電流高電量促進，枝晶刺穿隔離膜短路，0 °C 以下多數不能安全充電、5–45 °C 較好；SEI 持續增長是衰退主因之一；0% 也不好：過放產生氧化鋰、保護電路耗電（摘要所載）、銅溶解（依記憶）；建議：避免常充到 90% 以上或放到 10% 以下，保存維基寫 60–80%（40–60% 依記憶），避免高低溫，不能無限涓流；LFP 3.2 V、最高 3.60–3.65 V、3,000 次以上、電壓平、較低平均電量也能減緩衰退，定期充滿校正依記憶；鉛酸相反要保持充飽、浮充約 2.25 V／電芯；迷思：鋰電池不需激活、充到 100% 不會爆炸但長期停在 100% 老化快。
         </p>
       </div>
 
@@ -284,16 +321,16 @@
       <div class="self-check">
         <h3>檢查你的理解</h3>
         <ol>
-          <li>什麼是自放電？</li>
-          <li>充電電池為什麼會越用容量越小？</li>
-          <li>為什麼電池短路很危險？</li>
+          <li>為什麼電量越高，鋰電池老化越快？</li>
+          <li>什麼是析鋰？哪些情況容易發生？</li>
+          <li>為什麼鉛酸電池反而要保持充飽？</li>
         </ol>
       </div>
 
       <h2>下一課預告</h2>
 
       <p>
-        這是這門課的最後一課。
+        下一課：<strong>電池為什麼會沒電、變老</strong>。
       </p>
 
     </article>
@@ -301,7 +338,7 @@
     <nav class="lesson-nav">
       <a href="lesson-11.html">← 上一課：鋰電池：搖椅裡的鋰離子</a>
       <a href="index.html">回主題頁</a>
-      <span class="disabled">下一課 →</span>
+      <a href="lesson-13.html">下一課：電池為什麼會沒電、變老 →</a>
     </nav>
   </div>
 </main>
