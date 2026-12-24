@@ -55689,6 +55689,58 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "battery-principles",
+      category: "science",
+      title: "電池的原理：從伏打電堆到鋰電池",
+      description:
+        "電池怎麼把化學能變成電？從負極、正極、電解質三個部分與氧化還原反應談起，看伏打電堆、丹尼爾電池與鹽橋；用標準電位排行榜估算電壓，理解自由能與能斯特方程式；再用法拉第定律算容量、用內電阻解釋電池為什麼會「沒力」，看懂串並聯與 V、mAh、Wh；最後拆解檸檬電池、碳鋅與鹼性電池、鈕扣電池、鉛酸、鎳氫與鋰離子電池，以及自放電、衰退與安全。附電極配對、法拉第容量、內電阻三個互動實驗。",
+      icon: "🔋",
+      url: "topics/battery-principles/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "公式、數據與年表",
+          icon: "📋",
+          url: "topics/battery-principles/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的五個互動練習",
+          icon: "🧪",
+          url: "topics/battery-principles/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜電從哪裡來",
+          courses: [
+            { title: "電池是什麼", url: "topics/battery-principles/lesson-01.html" },
+            { title: "氧化還原：電子的搬家", url: "topics/battery-principles/lesson-02.html" },
+            { title: "伏打電堆與丹尼爾電池", url: "topics/battery-principles/lesson-03.html" },
+            { title: "標準電位：誰比較想要電子", url: "topics/battery-principles/lesson-04.html" },
+            { title: "電壓從哪裡來", url: "topics/battery-principles/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 B｜容量、內電阻與規格",
+          courses: [
+            { title: "法拉第定律：容量從哪裡來", url: "topics/battery-principles/lesson-06.html" },
+            { title: "內電阻：電池為什麼會沒力", url: "topics/battery-principles/lesson-07.html" },
+            { title: "串聯、並聯與電池的規格", url: "topics/battery-principles/lesson-08.html" },
+          ],
+        },
+        {
+          title: "模組 C｜各種電池怎麼運作",
+          courses: [
+            { title: "檸檬電池與一次電池", url: "topics/battery-principles/lesson-09.html" },
+            { title: "鉛酸與鎳氫", url: "topics/battery-principles/lesson-10.html" },
+            { title: "鋰電池：搖椅裡的鋰離子", url: "topics/battery-principles/lesson-11.html" },
+            { title: "電池為什麼會沒電、變老", url: "topics/battery-principles/lesson-12.html" },
+          ],
+        },
+      ],
     }
   ]
 };
