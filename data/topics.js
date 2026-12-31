@@ -55742,6 +55742,67 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "memory-types",
+      category: "tech",
+      title: "記憶體種類大全：DRAM、SRAM、快閃記憶體各用在哪裡",
+      description:
+        "手機的 12 GB 和 256 GB 差在哪？從記憶體與儲存的差別、比較記憶體的六個指標與記憶體金字塔談起；再逐一介紹 CPU 快取用的 SRAM、主記憶體 DRAM 與它的四個家族：電腦用的 DDR4／DDR5、手機用的 LPDDR、顯示卡用的 GDDR、AI 晶片用的 HBM；接著是斷電不忘的 ROM、EEPROM、NOR 與 NAND 快閃記憶體、SLC 到 QLC、3D NAND，DRAM 與 NAND 正面比較，FRAM、MRAM、Optane 與 CXL；最後拆開手機、筆電、顯示卡、AI 伺服器與電動車看裡面的記憶體，附總比較表、選購建議與記憶體產業的景氣循環。附記憶體比較器、時間放大鏡、裝置拆解地圖、一格存幾個位元四個互動實驗。",
+      icon: "🧠",
+      url: "topics/memory-types/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "種類、用途與年表",
+          icon: "📋",
+          url: "topics/memory-types/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/memory-types/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜基本觀念",
+          courses: [
+            { title: "記憶體和儲存有什麼不同", url: "topics/memory-types/lesson-01.html" },
+            { title: "比較記憶體的六個指標", url: "topics/memory-types/lesson-02.html" },
+            { title: "記憶體金字塔", url: "topics/memory-types/lesson-03.html" },
+          ],
+        },
+        {
+          title: "模組 B｜揮發性記憶體：斷電就忘",
+          courses: [
+            { title: "SRAM：CPU 裡的快取", url: "topics/memory-types/lesson-04.html" },
+            { title: "DRAM：電腦的工作桌", url: "topics/memory-types/lesson-05.html" },
+            { title: "DDR：桌機、筆電與伺服器", url: "topics/memory-types/lesson-06.html" },
+            { title: "LPDDR：手機與輕薄筆電", url: "topics/memory-types/lesson-07.html" },
+            { title: "GDDR：顯示卡與遊戲機", url: "topics/memory-types/lesson-08.html" },
+            { title: "HBM：AI 晶片的記憶體", url: "topics/memory-types/lesson-09.html" },
+          ],
+        },
+        {
+          title: "模組 C｜非揮發性記憶體：斷電還記得",
+          courses: [
+            { title: "ROM、EEPROM 與 NOR 快閃記憶體", url: "topics/memory-types/lesson-10.html" },
+            { title: "NAND 快閃記憶體", url: "topics/memory-types/lesson-11.html" },
+            { title: "NAND 與 DRAM 正面比較", url: "topics/memory-types/lesson-12.html" },
+            { title: "特殊用途與新型記憶體", url: "topics/memory-types/lesson-13.html" },
+          ],
+        },
+        {
+          title: "模組 D｜實戰比較",
+          courses: [
+            { title: "拆開裝置看記憶體", url: "topics/memory-types/lesson-14.html" },
+            { title: "總比較表與怎麼選", url: "topics/memory-types/lesson-15.html" },
+            { title: "記憶體產業", url: "topics/memory-types/lesson-16.html" },
+          ],
+        },
+      ],
     }
   ]
 };
