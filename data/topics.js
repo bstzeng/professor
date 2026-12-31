@@ -55803,6 +55803,91 @@ window.SITE_DATA = {
           ],
         },
       ],
+    },
+    {
+      id: "ancient-civ-life",
+      category: "history",
+      title: "古文明的一天：埃及、兩河、希臘、羅馬與美洲的日常生活",
+      description:
+        "四千年前的學生為什麼挨打？蓋王陵的工匠怎麼請假、為什麼罷工？從兩河的泥磚屋、寫字學校與最古老的客訴，古埃及的農夫、工匠村、醫生與木乃伊，印度河的下水道，雅典的公民、女性與奴隸，斯巴達、奧運與劇場，羅馬的公寓、浴場與龐貝，到馬雅的可可與球賽、阿茲特克的湖上市集、印加的繩結與倉庫：重建八個文明裡一般人從早到晚的生活，並分清楚哪些有證據、哪些是推測。附文明時間軸、一天的時鐘、生活比較器、數字換算器四個互動元件。",
+      icon: "🏺",
+      url: "topics/ancient-civ-life/index.html",
+      resources: [
+        {
+          title: "速查表",
+          description: "食衣住行、錢與文字的比較，附年表",
+          icon: "📋",
+          url: "topics/ancient-civ-life/table.html"
+        },
+        {
+          title: "互動實驗室",
+          description: "本課程的六個互動練習",
+          icon: "🧪",
+          url: "topics/ancient-civ-life/guide.html"
+        }
+      ],
+      modules: [
+        {
+          title: "模組 A｜開場",
+          courses: [
+            { title: "我們怎麼知道他們怎麼生活", url: "topics/ancient-civ-life/lesson-01.html" },
+            { title: "時間與地圖：誰和誰同時存在", url: "topics/ancient-civ-life/lesson-02.html" },
+          ],
+        },
+        {
+          title: "模組 B｜兩河流域",
+          courses: [
+            { title: "一天：烏爾城的一戶人家", url: "topics/ancient-civ-life/lesson-03.html" },
+            { title: "一天：學寫楔形文字的學生", url: "topics/ancient-civ-life/lesson-04.html" },
+            { title: "市場、借貸與法典裡的生活糾紛", url: "topics/ancient-civ-life/lesson-05.html" },
+          ],
+        },
+        {
+          title: "模組 C｜古埃及",
+          courses: [
+            { title: "一天：尼羅河畔的農夫", url: "topics/ancient-civ-life/lesson-06.html" },
+            { title: "一天：蓋王陵的工匠村", url: "topics/ancient-civ-life/lesson-07.html" },
+            { title: "吃、穿、化妝、貓與看醫生", url: "topics/ancient-civ-life/lesson-08.html" },
+            { title: "為死後做準備", url: "topics/ancient-civ-life/lesson-09.html" },
+          ],
+        },
+        {
+          title: "模組 D｜印度河",
+          courses: [
+            { title: "摩亨佐達羅：四千多年前的下水道", url: "topics/ancient-civ-life/lesson-10.html" },
+          ],
+        },
+        {
+          title: "模組 E｜古希臘",
+          courses: [
+            { title: "一天：雅典的公民", url: "topics/ancient-civ-life/lesson-11.html" },
+            { title: "雅典的女性、奴隸與孩子", url: "topics/ancient-civ-life/lesson-12.html" },
+            { title: "斯巴達、奧運與劇場", url: "topics/ancient-civ-life/lesson-13.html" },
+          ],
+        },
+        {
+          title: "模組 F｜古羅馬",
+          courses: [
+            { title: "一天：羅馬公寓裡的平民", url: "topics/ancient-civ-life/lesson-14.html" },
+            { title: "龐貝：停在那一天的城市", url: "topics/ancient-civ-life/lesson-15.html" },
+          ],
+        },
+        {
+          title: "模組 G｜美洲",
+          courses: [
+            { title: "馬雅：玉米、可可、球賽與曆法", url: "topics/ancient-civ-life/lesson-16.html" },
+            { title: "阿茲特克：湖上的首都", url: "topics/ancient-civ-life/lesson-17.html" },
+            { title: "印加：沒有文字和市場的帝國", url: "topics/ancient-civ-life/lesson-18.html" },
+          ],
+        },
+        {
+          title: "模組 H｜放在一起看",
+          courses: [
+            { title: "大比較：同樣一天，差在哪裡", url: "topics/ancient-civ-life/lesson-19.html" },
+            { title: "常見誤解與總結", url: "topics/ancient-civ-life/lesson-20.html" },
+          ],
+        },
+      ],
     }
   ]
 };

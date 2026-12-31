@@ -12,12 +12,12 @@ TL_JS = r"""
     root.appendChild(view); var inf = info(root);
     function draw() { var y0 = E[0][0], y1 = E[E.length - 1][0], W = 600, o = '', X = function (y) { return 20 + (y - y0) / Math.max(1, y1 - y0) * W; };
       o += ln(20, 60, 620, 60, '#99a', 2);
-      var step = Math.max(1, Math.round((y1 - y0) / 8 / 5) * 5) || 5; for (var y = Math.ceil(y0 / step) * step; y <= y1; y += step) o += ln(X(y), 56, X(y), 64, '#99a', 1) + tx(X(y), 80, y, 10, 'var(--text-muted)');
+      var step = Math.max(1, Math.round((y1 - y0) / 8 / 5) * 5) || 5; for (var y = Math.ceil(y0 / step) * step; y <= y1; y += step) o += ln(X(y), 56, X(y), 64, '#99a', 1) + tx(X(y), 80, y < 0 ? '前' + (-y) : y, 10, 'var(--text-muted)');
       E.forEach(function (e, i) { var on = !cg || e[3] === cg - 1, c = CC[e[3] % CC.length], yy = 60 - 12 - (i % 3) * 12;
         if (!on) return; o += ln(X(e[0]), 60, X(e[0]), yy, c, 1) + ci(X(e[0]), yy, i === sel ? 6 : 3.5, i === sel ? RD : c, i === sel ? '#fff' : '', 1.5); });
       view.innerHTML = svgw('0 0 640 92', o);
       var e = E[sel < 0 ? 0 : sel];
-      inf.innerHTML = '<b>' + e[0] + ' 年｜' + e[1] + '</b><br>' + e[2] + '<br><span style="font-size:0.88em;color:var(--text-muted)">類別：' + cats[e[3]] + '。拖動滑桿逐一瀏覽，或用上面的按鈕只看某一類事件。</span>'; }
+      inf.innerHTML = '<b>' + (e[0] < 0 ? '西元前 ' + (-e[0]) : e[0]) + ' 年｜' + e[1] + '</b><br>' + e[2] + '<br><span style="font-size:0.88em;color:var(--text-muted)">類別：' + cats[e[3]] + '。拖動滑桿逐一瀏覽，或用上面的按鈕只看某一類事件。</span>'; }
     u1();
   }
 
@@ -60,4 +60,4 @@ def timeline(W, events, cats, q=u"生平時間軸："):
 
 
 def tl_table(events, cats):
-    return [[str(e[0]), e[1], cats[e[3]]] for e in events]
+    return [[u"前 %d" % -e[0] if e[0] < 0 else str(e[0]), e[1], cats[e[3]]] for e in events]
